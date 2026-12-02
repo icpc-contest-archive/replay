@@ -201,13 +201,14 @@ def signed_in(cap: dict, src: Path) -> bool:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--archive", default=str(ROOT.parent / "archive"))
-    ap.add_argument("--exclude-artifacts", default="problemset,problem,editorial,judge-*,report",
+    ap.add_argument("--exclude-artifacts", default="problemset,problem,editorial,judge-*",
                     help="comma list of capture artifacts NOT published on this Pages shard; a trailing * matches a "
                          "prefix (2026-11-02 decision: problem-set captures stay private in the archive — "
                          "1.7 GB of PDFs do not fit a Pages repo; served locally via serve.py. Pages on an online "
                          "judge, single problems and editorials likewise, on every judge: the default names the "
                          "kinds, not four judges, so that a newly registered judge is not published by accident. "
-                         "Team lists are public (ruling of 2026-11-16); reports stay out until ruled on.)")
+                         "Team lists are public (ruling of 2026-11-16), and so are reports (ruling of 2026-12-02: every "
+                         "one was fetched from a public address, none in a signed-in session).)")
     ap.add_argument("--only-shard", type=int, default=0,
                     help="bake the pages of one shard only (the others keep what they have; the index of every "
                          "shard, in shard 1, is brought up to date). For a machine where a whole bake takes too long.")
