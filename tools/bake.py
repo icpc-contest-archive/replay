@@ -45,6 +45,16 @@ def redact_tokens(raw: bytes) -> bytes:
     return TOKEN_RE.sub(b"token-removed-by-icpc-contest-archive", raw)
 
 
+# The standings pages we rendered ourselves say in their first line where their rows were fetched.
+# That is not published (ruling of 2026-12-02): the line keeps the contest, year and team count.
+RENDERED_FROM_RE = re.compile(rb" \xe2\x80\x94 rendered \d{4}-\d{2}-\d{2} from the icpc\.global public API archive "
+                              rb"\(contest id \d+, DB fetch [0-9-]+\)\.")
+
+
+def strip_rendered_from(raw: bytes) -> bytes:
+    return RENDERED_FROM_RE.sub(b"", raw, count=1)
+
+
 def shard_root(repo: str) -> Path:
     return ROOT.parent / repo
 
@@ -287,6 +297,8 @@ def main() -> int:
             contest_link = (f'<a href="https://icpc-contest-archive.github.io/contests/contest/'
                             f'{cap["contest"]}.html">{cap["contest"]}</a>')
             live = f' · <a href="{html.escape(url, True)}">live</a>' if url else ""
+            if cap.get("source") == "icpc-api-archive":
+                raw = strip_rendered_from(raw)
             raw = inject(raw, BANNER.format(
                 charset='<meta charset="utf-8">\n' if _enc else "", canonical=canonical),
                          BANNER_BODY.format(url_link=url_link, fetched=fetched,
