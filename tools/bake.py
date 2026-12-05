@@ -27,8 +27,9 @@ ROOT = Path(__file__).resolve().parent.parent
 # index.html, replay-index.json) and is served at https://icpc-contest-archive.github.io/<repository>/.
 # A contest never moves: when the last shard fills, give it an end year and add a new last one.
 # This repository (shard 1) also carries the tool and the index of every shard.
-# Editorials (published from 2026-12-05) are a shard of their own, every year in one: 616 MB that fit
-# none of the year shards, whose contests never move. Its "last year" is None: it is not a year shard.
+# Editorials (published from 2026-12-05) and online judges' pages that show a contest's problem list
+# (2026-12-06) are a shard of their own, every year in one: they fit none of the year shards, whose
+# contests never move. Its "last year" is None: it is not a year shard. Problem pages are never published.
 SHARDS = ((1, "replay", 2018), (2, "replay-2", 2022), (3, "replay-3", 9999), (4, "replay-4", None))
 EDITORIAL_SHARD = (4, "replay-4")
 
@@ -203,6 +204,49 @@ def inject(raw: bytes, head_extra: str, body_extra: str) -> bytes:
 SIGNED_IN_HOSTS = {"codeforces.com", "qoj.ac", "spoj.com", "www.spoj.com", "br.spoj.com", "dmoj.ca"}
 
 
+MAIL_RE = re.compile(r"([A-Za-z0-9._%+-]{1,3})[A-Za-z0-9._%+-]*@([A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+)")
+
+
+def usenet_page(raw: bytes, cap: dict, manifest: dict) -> bytes:
+    """A Usenet message (archive/tools/usenet_from_mbox.py: headers and body as posted) as a page: the
+    headers a reader needs, the body as it was typed, the banner and noindex every baked page carries.
+    A bare .txt could carry neither. Mail addresses are shortened the way Google Groups shows them
+    (abc...@host): the archive keeps the message whole, the public copy need not hand out addresses."""
+    m = re.search(r"charset=([A-Za-z0-9_.:-]+)", cap.get("content_type") or "", re.I)
+    try:
+        text = raw.decode(m.group(1) if m else "ascii")
+    except (UnicodeDecodeError, LookupError):
+        text = raw.decode("latin-1")
+    head, _, body = text.partition("\n\n")
+    head = re.sub(r"\n[ \t]+", " ", head)       # unfold continued header lines
+    hdr = {}
+    for line in head.split("\n"):
+        k, sep, v = line.partition(":")
+        if sep and k.lower() not in hdr:
+            hdr[k.lower()] = v.strip()
+    mask = lambda s: MAIL_RE.sub(r"\1...@\2", s)
+    rows = "".join(f"<tr><th>{html.escape(label)}</th><td>{html.escape(v)}</td></tr>\n"
+                   for label, v in (("From", mask(hdr.get("from", ""))), ("Newsgroups", hdr.get("newsgroups", "")),
+                                    ("Subject", hdr.get("subject", "")), ("Date", hdr.get("date", "")),
+                                    ("Message-ID", hdr.get("message-id", ""))) if v)
+    url = cap.get("url") or ""
+    title = html.escape(hdr.get("subject") or "Usenet message")
+    page = (f"<!doctype html>\n<html><head>\n<title>{title}</title>\n"
+            "<style>body{font:15px/1.45 system-ui,sans-serif;margin:0}main{padding:12px 16px}"
+            "table{border-collapse:collapse;margin:0 0 14px}th{text-align:left;padding:1px 12px 1px 0;color:#555;font-weight:600}"
+            "pre{font:13px/1.4 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap}</style>\n"
+            f"</head><body>\n<main>\n<table>\n{rows}</table>\n<pre>{html.escape(mask(body))}</pre>\n</main>\n</body></html>\n")
+    url_link = f'<a href="{html.escape(url, True)}">{html.escape(url[:80])}</a>' if url else "a Usenet message"
+    contest_link = (f'<a href="https://icpc-contest-archive.github.io/contests/contest/'
+                    f'{cap["contest"]}.html">{cap["contest"]}</a>')
+    return inject(page.encode("utf-8"),
+                  BANNER.format(charset='<meta charset="utf-8">\n',
+                                canonical=f'<link rel="canonical" href="{html.escape(url, True)}">' if url else ""),
+                  BANNER_BODY.format(url_link=url_link, fetched=f" (the Usenet message; copy of {str(cap.get('fetched', ''))[:10]})",
+                                     contest_link=contest_link, wayback="",
+                                     live=f' · <a href="{html.escape(url, True)}">live</a>' if url else ""))
+
+
 def signed_in(cap: dict, src: Path) -> bool:
     from urllib.parse import urlsplit
     if urlsplit(cap.get("url") or "").netloc.lower() not in SIGNED_IN_HOSTS or cap.get("source") == "wayback":
@@ -260,7 +304,8 @@ def main() -> int:
         if signed_in(cap, src):
             stats["not published: fetched in a signed-in session"] = stats.get("not published: fetched in a signed-in session", 0) + 1
             continue
-        shard, repo = shard_of(cap["contest"], cap.get("artifact"))
+        shard, repo = (EDITORIAL_SHARD if (cap.get("artifact") or "").startswith("judge-")
+                       else shard_of(cap["contest"], cap.get("artifact")))   # judges' problem lists: shard 4 (2026-12-06)
         if args.only_shard and shard != args.only_shard:
             continue
         sroot = shard_root(repo)
@@ -271,6 +316,20 @@ def main() -> int:
             manifest = json.loads((src.parent / "manifest.json").read_text())
         except Exception:
             manifest = {}
+        if cap.get("source") == "usenet-mbox":
+            # published as a page beside the path of the message; `at` tells the catalogue where it is
+            page = usenet_page(raw, cap, manifest)
+            hdest = dest.with_suffix(".html")
+            hdest.write_bytes(page)
+            if dest.exists():
+                dest.unlink()
+            total += len(page)
+            stats["Usenet messages as pages"] = stats.get("Usenet messages as pages", 0) + 1
+            pages.append({"contest": cap["contest"], "artifact": cap["artifact"], "shard": shard, "repo": repo,
+                          "path": "a/" + cap["path"], "url": cap.get("url"), "fetched": cap.get("fetched"),
+                          "sha256_source": cap["sha256"], "_size": len(page),
+                          "at": "a/" + str(Path(cap["path"]).with_suffix(".html"))})
+            continue
         is_html = (cap.get("content_type") or "").startswith("text/html") or \
             src.suffix.lower() in (".html", ".htm")
         if is_html:
@@ -383,7 +442,7 @@ if (document.referrer) { document.getElementById('wb').href =
 via the <a href="https://icpc-contest-archive.github.io/contests/">contest catalogue</a>,
 where every archived page is linked from its contest.</p></body></html>""")
         if shard != 1 and not (sroot / "README.md").exists():
-            years = ("editorials of every year" if last is None else
+            years = ("editorials and online judges' problem lists of every year" if last is None else
                      f"contests of {SHARDS[shard - 2][2] + 1} to {last}" if last < 9999 else f"contests from {SHARDS[shard - 2][2] + 1} on")
             (sroot / "README.md").write_text(f"""# ICPC contest archive — replay (shard {shard})
 
