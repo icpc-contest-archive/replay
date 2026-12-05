@@ -255,7 +255,7 @@ def signed_in(cap: dict, src: Path) -> bool:
         tool = json.loads((src.parent / "manifest.json").read_text()).get("tool") or ""
     except (OSError, ValueError):
         return False
-    return "browser-bundle" in tool and "rendered" not in tool
+    return "browser-bundle" in tool and "rendered" not in tool and "signed-out" not in tool
 
 
 def main() -> int:
