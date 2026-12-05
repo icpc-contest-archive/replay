@@ -301,6 +301,12 @@ def main() -> int:
             contest_link = (f'<a href="https://icpc-contest-archive.github.io/contests/contest/'
                             f'{cap["contest"]}.html">{cap["contest"]}</a>')
             live = f' · <a href="{html.escape(url, True)}">live</a>' if url else ""
+            shot = manifest.get("screenshot") or {}
+            if shot.get("file") and (src.parent / shot["file"]).exists():
+                # a page saved by a browser with a picture of it (capture_browser.py --screenshot, 2026-12-05)
+                (dest.parent / "screenshot.png").write_bytes((src.parent / shot["file"]).read_bytes())
+                live += ' · <a href="screenshot.png">screenshot</a>'
+                stats["with a screenshot"] = stats.get("with a screenshot", 0) + 1
             if cap.get("source") == "icpc-api-archive":
                 raw = strip_rendered_from(raw)
             raw = inject(raw, BANNER.format(
