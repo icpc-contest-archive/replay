@@ -232,6 +232,10 @@ def main() -> int:
     excluded = _Excluded()
     arch = Path(args.archive)
     index = json.loads((arch / "index.json").read_text())
+    # captures filed under a left-out artifact that a contest cites as a result, report or team list
+    # (ruling of 2026-12-05; written by contests/tools/publish_by_role.py)
+    pbr = ROOT.parent / "contests" / "data" / "publish-by-role.json"
+    by_role = {x["path"] for x in json.loads(pbr.read_text())["captures"]} if pbr.exists() else set()
 
     pages, total = [], 0
     stats: dict = {}
@@ -239,7 +243,7 @@ def main() -> int:
     for cap in index["captures"]:
         if cap.get("content_caveat"):
             continue  # junk-flagged captures stay in the archive but are not published
-        if cap.get("artifact") in excluded:
+        if cap.get("artifact") in excluded and cap["path"] not in by_role:
             stats["excluded artifact: " + cap["artifact"]] = stats.get("excluded artifact: " + cap["artifact"], 0) + 1
             continue
         src = arch / cap["path"]
