@@ -1,0 +1,63 @@
+.modal__overlay {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: rgba(0,0,0,0.6);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	z-index: 10;
+}
+
+.modal__container {
+	background-color: #fff;
+	padding: 20px;
+	max-width: 700px;
+	max-height: 100vh;
+	border-radius: 3px;
+	overflow-y: auto;
+	box-sizing: border-box;
+	position: relative;
+}
+.modal__container h3 { margin-top: 0px; }
+.modal__close {
+	background: transparent;
+	border: 0;
+	position: absolute;
+	padding: 0;
+	right: 5px;
+	top: 2px;
+}
+.modal__close:before {
+	content: "\2715";
+	cursor: pointer;
+}
+
+.modal__container .loading { text-align: center; margin-top: 20px; }
+.modal__container .loading i { color: #ccc; }
+
+@keyframes fadeIn {
+	from { opacity: 0; }
+	to { opacity: 1; }
+}
+
+@keyframes slideIn {
+	from { transform: translateY(5%); }
+	to { transform: translateY(0); }
+}
+
+.micromodal-slide { display: none; }
+.micromodal-slide.is-open { display: block; }
+
+.micromodal-slide[aria-hidden="false"] .modal__overlay {
+	animation: fadeIn .3s cubic-bezier(0.0, 0.0, 0.2, 1);
+}
+.micromodal-slide[aria-hidden="false"] .modal__container {
+	animation: slideIn .3s cubic-bezier(0, 0, .2, 1);
+}
+.micromodal-slide .modal__container,
+.micromodal-slide .modal__overlay {
+	will-change: transform;
+}

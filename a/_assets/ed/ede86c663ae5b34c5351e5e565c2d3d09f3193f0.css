@@ -1,0 +1,32 @@
+body {
+	margin-left: 0;
+	margin-right: 0;
+	box-shadow: none;
+}
+
+#head, #headbar, #inline-login, #left-panel, #right-panel, #discussion, footer {
+	display: none;
+}
+
+main > .content, #content {
+	margin: 0;
+}
+
+h1#title {
+	margin: 8px 0 25px 0;
+	padding: 0px;
+	font-size: 2em;
+	font-family: garamond, serif;
+	text-align: center;
+	border-bottom: solid #113372 2px;
+}
+
+h2, h3, h4 {
+	font-family: garamond, serif;
+}
+h2 {
+	font-size: 1.5em;
+}
+h3 {
+	font-size: 1.3em;
+}

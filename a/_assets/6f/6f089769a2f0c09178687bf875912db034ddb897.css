@@ -1,0 +1,107 @@
+:root {
+	--upm-primary: #b70012;
+	--upm-secondary: #424a43;
+	--menu-width: 180px;
+	--panel-accent: var(--upm-secondary);
+	--panel-header-color: var(--upm-secondary);
+	--panel-details-color: #6b726c;
+	--panel-admin-accent: var(--upm-primary);
+	--panel-admin-color: var(--upm-primary);
+}
+
+body {
+	margin: 0 16px;
+	background-color: #fff;
+	min-height: 100vh;
+	box-shadow: 8px -5px 8px -2px #aaa, -8px -5px 8px -2px #aaa;
+}
+
+header {
+	height: 128px;
+	background: linear-gradient(to bottom, var(--upm-primary), 70%, #cc111f);
+	border-bottom: none;
+}
+#header-content { margin-right: 0px; }
+#header-content #head-right { position: absolute; top: 0px; right: 0px; }
+#header-content #logo { width: 225px; height: 128px; margin: 0; }
+#header-content #inline-login { top: 108px; right: 5px; color: #fff; }
+#header-content #inline-login #inline-login-form { margin-top: -8px; display: none; }
+#header-content #inline-login #inline-login-form .gumb {
+	background: none;
+	border: solid white 1px;
+	color: white;
+	padding: 2px 5px;
+	vertical-align: bottom;
+}
+#header-content #inline-login a,
+#header-content #inline-login #inline-login-form a,
+#header-content #inline-login .logout-form button { color: #fff; }
+#headbar { margin-top: 4px; background-color: var(--upm-secondary); height: 19px; }
+#headbar #breadcrumbs { color: #fff; font-size: 11px; padding: 2px 2px; }
+
+main { margin: 0; }
+main #content { padding-left: 30px; }
+main #content h1#title { margin: 10px 0 20px 0; }
+#right-panel { margin-top: 15px; }
+footer { clear: both; margin-right: 15px; }
+
+.landing-body { background-color: #eeeeee; height: 100vh; }
+.landing-body #landing {
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	width: 350px;
+	min-height: 390px;
+	margin-left: -155px;
+	margin-top: -259px;
+	box-shadow: 2px 2px 5px #888888;
+	border: 1px solid #888888;
+	background-color: white;
+}
+.landing-body #landing #landing-login { padding: 10px; }
+.landing-body #landing #landing-login h4 { font-weight: normal; font-size: 20px; margin: 0px 0px 1em; }
+.landing-body #landing #landing-login h4 + p { margin: 0px 0px 1.5em; }
+.landing-body #landing #landing-login form { margin-bottom: 20px; }
+.landing-body #landing #landing-login form .login-form li { min-height: 26px; }
+.landing-body #landing #landing-login form .login-form li label { width: 100px; text-align: left; }
+.landing-body #landing #landing-login form .login-form input[type="submit"] { border: solid white 1px; background: none; }
+.landing-body #landing #landing-login .anonymous { margin-bottom: 30px; }
+.landing-body #landing #landing-login .anonymous i { margin-right: 15px; }
+.landing-body #landing #landing-login .additional-login-actions { margin: 85px 0 6px 0; }
+.landing-body #landing #landing-login .additional-login-actions .question { font-size: 14px; font-style: italic; }
+.landing-body #landing #landing-login > .errorlist { margin-bottom: -50px; }
+
+/* menu */
+#left-panel { width: var(--menu-width); }
+menu { background-color: var(--upm-secondary); padding: 5px 0 8px; font-size: 15px; }
+menu li a { padding: 3px 15px; color: #fff; }
+menu li a i.fa { opacity: 0.7; }
+menu li a.selected { background: linear-gradient(to right, var(--upm-primary) 8px, var(--upm-secondary) 8px); font-weight: bold; }
+menu li a:hover, menu li a.selected:hover { background: var(--upm-primary); }
+menu li.menu-label {
+	--menu-label-rule: rgba(255, 255, 255, 0.14);
+	margin-top: 10px;
+	padding: 10px 15px 3px;
+	color: rgba(255, 255, 255, 0.72);
+	border-top: 1px solid var(--menu-label-rule);
+}
+menu li.menu-label.admin { color: #ff9ea8; }
+#left-panel .menu-box { margin: 10px; }
+
+/* right menu */
+
+/** small screens */
+@media only screen and (max-width: 950px) {
+	#head-right { display: none; }
+	body { margin: 0; box-shadow: none; }
+	#headbar #breadcrumbs { padding: 3px 5px; }
+	header #header-content #inline-login { padding: 3px 0px; }
+	main #left-panel { background-color: var(--upm-secondary); margin: 5px 0px 0px; padding: 0px 10px 10px; }
+	main #left-panel li { width: 165px; }
+	main #left-panel li.menu-label { width: auto; }
+	main #left-panel #alerts { clear: both; }
+	main #left-panel #alerts .menu-box { margin-left: 0px; margin-bottom: 0px; }
+	#right-panel { margin-top: 0px; }
+	main #content { clear: both; padding-right: 10px; padding-left: 12px; margin-left: unset; }
+	main #content h1#title { margin: 0px 0px 10px 0px; }
+}

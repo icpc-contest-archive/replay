@@ -1,0 +1,111 @@
+
+/** small screens */
+@media only screen and (max-width: 950px) {
+	header { height: auto; }
+	#header-content, #footer-content {
+		margin-left: 10px;
+		margin-right: 10px;
+	}
+	#header-content::after { content: ""; display: table; clear: both; }
+	#header-content #logo {
+		width: auto;
+		text-align: center;
+		margin: 0;
+	}
+	#content h1#title { margin: 0; right: 0px; left: 0px; }
+	#content .tool-list { margin-left: 20px; /* space for edit controls */ }
+	#content .tool-list > li > .tools-button { visibility: visible; }
+	#header-content #breadcrumbs, #header-content #inline-login, h1#title { position: initial; }
+	#header-content #breadcrumbs { padding: 0px; margin: 12px 20px 0 0; float: left; height: auto; }
+	#header-content #inline-login {
+		float: right;
+		padding: 10px 0px 0px;
+	}
+	main { flex-direction: column; }
+	#left-panel {
+		width: auto;
+		margin: 0px;
+		padding: 10px;
+	}
+	menu li.sep { margin-top: 0px; }
+	/* The label clears the floated rows, and a top margin is absorbed by the
+	 * clearance, so the gap above the rule is padding inside the label and the
+	 * rule itself is drawn by ::before. */
+	menu li.menu-label {
+		clear: both;
+		float: none;
+		width: auto;
+		height: auto;
+		line-height: normal;
+		margin: 0;
+		padding: 0 0 2px;
+		border-top: 0;
+	}
+	menu li.menu-label::before {
+		content: "";
+		display: block;
+		height: 8px;
+		border-bottom: 1px solid var(--menu-label-rule, transparent);
+		margin-bottom: 5px;
+	}
+	menu li .selected { width: auto; border: none; }
+	menu li .selected::after, menu li .selected:hover::after { content: ""; }
+	menu li, menu li.selected {
+		width: 140px;
+		height: 30px;
+		line-height: 30px;
+		vertical-align: middle;
+		float: left;
+	}
+	/* Keep the link inside the 30px row: theme padding (UPM: 3px 15px) made the
+	 * selected link 36px tall, so its red marker painted over the label below. */
+	menu li a, menu li a.selected {
+		height: 30px;
+		line-height: 30px;
+		padding: 0 0 0 10px;
+	}
+	#content .col + .col { margin-left: 0px; }
+	.narrow_preview { clear: both; }
+	#content-wrapper { flex-direction: column; margin: 0px; border-left: none; border-right: none; }
+	#right-panel { order: initial; }
+	#right-panel .right-menu {
+		float: left;
+		width: auto;
+		margin: 15px 0px 0px 15px;
+	}
+	#right-panel .right-menu:last-child { margin-right: 15px; }
+	#right-panel .right-menu h3 {
+		padding-left: 12px;
+		padding-right: 12px;
+	}
+	.attachment-editor { clear: both; }
+	#quicksearch .searchbox input { width: 70%; }
+	#alerts::before {
+		clear: both;
+		content: "";
+		display: block;
+		height: 1px;
+		width: 100%;
+	}
+	#left-panel #alerts { margin-top: 20px; }
+	#left-panel #alerts .menu-box { float: left; width: 150px; margin-right: 10px; }
+	#testscript-form .testscript-box { margin-right: 0px; /* no more infobox on the right */ }
+	#errorpage::after { opacity: 0.25; }
+	table.data-table:not(.compact) {
+		width: 100%;
+		margin-left: 0px;
+	}
+	table.submission-results .one-line {
+		overflow: unset;
+		white-space: unset;
+	}
+}
+@media only screen and (max-width: 750px) {
+	#content .markdownx .task-content-edit, #content .markdownx .task-content-preview { width: 100%; float: none; }
+	#content .markdownx .task-content-preview { padding: 0px; }
+	#content .markdownx .task-content-preview .render-frame { border: 1px #ccc solid; padding: 0px 5px; margin-top: 20px; }
+}
+@media only screen and (max-width: 400px) {
+	/* Use full width for the post content on really small screens. */
+	.post .post-main { flex-direction: column; }
+}
