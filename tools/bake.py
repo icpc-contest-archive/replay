@@ -296,7 +296,8 @@ def site_of(host: str) -> str:
 
 
 # Session tokens a signed-in page carries (QOJ's _token, Codeforces' csrf_token, ftaa and bfaa, DMOJ's
-# csrfmiddlewaretoken): short-lived, and of throwaway accounts, but not ours to hand out (2026-12-06).
+# csrfmiddlewaretoken): short-lived, and of throwaway accounts or a visitor's session, but not ours to
+# hand out (2026-12-06).
 # Every value found is replaced wherever it occurs in the page.
 SESSION_TOKEN_RES = tuple(re.compile(r, re.I) for r in (
     rb"[?&]_token=([A-Za-z0-9]{16,})",
@@ -483,10 +484,11 @@ def main() -> int:
             raw, _enc = to_utf8(raw, cap.get("content_type") or "", url)
             raw = apply_assets(raw, manifest, src.parent, dest.parent, sroot)
             raw = redact_tokens(raw)
-            if "browser-bundle" in (manifest.get("tool") or ""):
-                raw, n_tok = redact_session(raw)
-                if n_tok:
-                    stats["session tokens redacted"] = stats.get("session tokens redacted", 0) + 1
+            # every page, not only those fetched signed in: a signed-out fetch and a Wayback snapshot carry
+            # the tokens of a visitor's session too (2026-12-06)
+            raw, n_tok = redact_session(raw)
+            if n_tok:
+                stats["session tokens redacted"] = stats.get("session tokens redacted", 0) + 1
             raw, stripped = strip_wayback(raw)
             # resource model: a wrapper URL is (url, time), never the address shown
             raw_url, inner_ts = unwrap(url)
