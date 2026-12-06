@@ -400,7 +400,12 @@ def main() -> int:
     ap.add_argument("--only-shard", type=int, default=0,
                     help="bake the pages of one shard only (the others keep what they have; the index of every "
                          "shard, in shard 1, is brought up to date). For a machine where a whole bake takes too long.")
+    ap.add_argument("--only-paths", default="",
+                    help="a JSON list of capture paths (as in the archive's index.json): bake these captures only; "
+                         "every other page stays as it is and keeps its line in the index. For a repair of some pages.")
     args = ap.parse_args()
+    only = set(json.loads(Path(args.only_paths).read_text())) if args.only_paths else None
+    was = {p["path"]: p for p in json.loads((ROOT / "replay-index.json").read_text())["pages"]} if only is not None else {}
     import fnmatch
     patterns = [x.strip() for x in args.exclude_artifacts.split(",") if x.strip()]
 
@@ -419,8 +424,29 @@ def main() -> int:
     stats: dict = {}
     once: dict = {}   # (shard, sha256 of a file) -> the baked path that holds it
     for cap in index["captures"]:
+        if only is not None and cap["path"] not in only:
+            e = was.get("a/" + cap["path"])
+            if e:
+                pages.append(dict(e, _size=0))
+                if not e["path"].endswith((".html", ".htm")) or e.get("at"):
+                    once.setdefault((e.get("shard", 1), e["sha256_source"]), e.get("at") or e["path"])
+            continue
         if cap.get("content_caveat"):
-            continue  # junk-flagged captures stay in the archive but are not published
+            # junk-flagged captures stay in the archive but are not published; a page an earlier bake
+            # made of one (it was marked since) is taken away
+            for _n, repo, _l in SHARDS:
+                old = shard_root(repo) / "a" / cap["path"]
+                if old.exists():
+                    old.unlink()
+                    stats["taken away: marked as not the document"] = stats.get("taken away: marked as not the document", 0) + 1
+                    shot = old.parent / "screenshot.png"
+                    if shot.exists():
+                        shot.unlink()
+                    try:
+                        old.parent.rmdir()
+                    except OSError:
+                        pass
+            continue
         if cap.get("artifact") in excluded and cap["path"] not in by_role:
             stats["excluded artifact: " + cap["artifact"]] = stats.get("excluded artifact: " + cap["artifact"], 0) + 1
             continue
