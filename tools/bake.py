@@ -62,6 +62,71 @@ def strip_rendered_from(raw: bytes) -> bytes:
     return RENDERED_FROM_RE.sub(b"", raw, count=1)
 
 
+# A capture's bytes are what the server sent. Wayback's id_ addresses send a page as the origin had
+# compressed it (gzip, sometimes zstd, often several gzip members one after another), and a file saved
+# as page.html is not always a page: a scoreboard published as a picture, a Word or Excel file, a
+# PostScript file. Until 2026-12-06 the bake put its banner around such bytes and published them as a
+# page, which a browser shows as binary noise (375 compressed pages, 47 files). Now a compressed body
+# is decoded first, and a file is published as the file it is, under its own extension.
+def decoded(raw: bytes):
+    """-> (bytes, what was decoded: "gzip", "zstd" or None). Bytes come back untouched when a decode fails."""
+    import zlib
+    if raw[:3] == b"\x1f\x8b\x08":
+        out, rest = b"", raw
+        try:
+            while rest[:2] == b"\x1f\x8b":
+                o = zlib.decompressobj(31)
+                out += o.decompress(rest)
+                if not o.eof:
+                    break          # cut short: keep what decoded
+                rest = o.unused_data
+        except zlib.error:
+            if not out:
+                return raw, None
+        return (out, "gzip") if out else (raw, None)
+    if raw[:4] == b"\x28\xb5\x2f\xfd":
+        try:
+            from compression import zstd   # Python 3.14
+            return zstd.decompress(raw), "zstd"
+        except ImportError:
+            pass
+        try:
+            import zstandard
+            return zstandard.ZstdDecompressor().decompressobj().decompress(raw), "zstd"
+        except ImportError:
+            pass
+        import shutil
+        import subprocess
+        if shutil.which("zstd"):
+            r = subprocess.run(["zstd", "-dc"], input=raw, capture_output=True)
+            if r.returncode == 0 and r.stdout:
+                return r.stdout, "zstd"
+        return raw, None
+    return raw, None
+
+
+FILE_MAGIC = ((b"%PDF-", ".pdf"), (b"\x89PNG\r\n", ".png"), (b"GIF8", ".gif"), (b"\xff\xd8\xff", ".jpg"),
+              (b"%!PS", ".ps"), (b"Rar!", ".rar"), (b"7z\xbc\xaf", ".7z"))
+
+
+def file_ext(raw: bytes):
+    """The extension of a file that is not a page, by its first bytes; None for a page (or unknown bytes)."""
+    for magic, ext in FILE_MAGIC:
+        if raw.startswith(magic):
+            return ext
+    if raw[:4] == b"PK\x03\x04":
+        head = raw[:4000]
+        return ".xlsx" if b"xl/" in head else ".docx" if b"word/" in head else ".pptx" if b"ppt/" in head else ".zip"
+    if raw[:8] == b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1":
+        return ".xls" if b"W\x00o\x00r\x00k\x00b\x00o\x00o\x00k" in raw else ".doc"
+    return None
+
+
+def undecoded(raw: bytes) -> bool:
+    """Still compressed (no decoder for it here): never published as a page."""
+    return raw[:3] == b"\x1f\x8b\x08" or raw[:4] == b"\x28\xb5\x2f\xfd"
+
+
 def shard_root(repo: str) -> Path:
     return ROOT.parent / repo
 
@@ -199,9 +264,59 @@ def inject(raw: bytes, head_extra: str, body_extra: str) -> bytes:
     return raw + be
 
 
-# Hosts where pages fetched from a person's own browser (capture_urls_bundle.py, tool "...+browser-bundle"
-# without "+rendered") were fetched signed in: the page shows that account, so it is not published.
-SIGNED_IN_HOSTS = {"codeforces.com", "qoj.ac", "spoj.com", "www.spoj.com", "br.spoj.com", "dmoj.ca"}
+# Only public data is published (ruling of 2026-12-06). A page fetched in a browser (capture_urls_bundle.py,
+# tool "...+browser-bundle") may have been fetched signed in: it is published when it shows no account (no
+# sign-out link), or only an account confirmed anonymous (contests/data/anonymous-accounts.json: free, open
+# to anyone, saying nothing about a person). A page signed in to any other account, or to one this cannot
+# name, is not published.
+SIGNOUT_RE = re.compile(rb"""(?:href|action)\s*=\s*["'][^"']*(?:logout|log-out|sign_out|signout|sign-out)""", re.I)
+ACCOUNT_RES = (
+    # QOJ (UOJ): the name in the menu at the top; other names on the page (a contest's authors) are not it
+    re.compile(rb'data-toggle="dropdown">\s*<span class="uoj-username"[^>]*>\s*([^<\s]+)'),
+    re.compile(rb'var handle = "([^"]+)"'),                                          # Codeforces
+    re.compile(rb'href="/status/([\w.-]+)"[^>]*>(?:(?!</a>).){0,120}?Submissions history', re.S),  # SPOJ
+    re.compile(rb'<a href="/user/([\w.-]+)"[^>]*>\s*<span[^>]*>Hello', re.I),          # DMOJ
+)
+
+
+def anonymous_accounts() -> dict:
+    f = ROOT.parent / "contests" / "data" / "anonymous-accounts.json"
+    try:
+        return {h: set(v) for h, v in json.loads(f.read_text())["accounts"].items()}
+    except (OSError, ValueError, KeyError):
+        return {}
+
+
+ANON = anonymous_accounts()
+
+
+def site_of(host: str) -> str:
+    host = host.lower().removeprefix("www.")
+    return next((s for s in ANON if host == s or host.endswith("." + s)), host)
+
+
+# Session tokens a signed-in page carries (QOJ's _token, Codeforces' csrf_token, ftaa and bfaa, DMOJ's
+# csrfmiddlewaretoken): short-lived, and of throwaway accounts, but not ours to hand out (2026-12-06).
+# Every value found is replaced wherever it occurs in the page.
+SESSION_TOKEN_RES = tuple(re.compile(r, re.I) for r in (
+    rb"[?&]_token=([A-Za-z0-9]{16,})",
+    rb"""name=["']_token["']\s+value=["']([^"']{16,})""",
+    rb"[?&]csrf_token=([0-9A-Za-z]{16,})",
+    rb"""name=["']csrf_token["']\s+value=["']([^"']{16,})""",
+    rb"""data-csrf=["']([^"']{16,})""",
+    rb"""name=["']X-Csrf-Token["']\s+content=["']([^"']{16,})""",
+    rb"""window\._(?:bfaa|ftaa)\s*=\s*["']([^"']{8,})""",
+    rb"""name=["']csrfmiddlewaretoken["']\s+value=["']([^"']{16,})""",
+    rb"""name=["']csrf-token["']\s+content=["']([^"']{16,})""",
+    rb"""name=["']authenticity_token["']\s+value=["']([^"']{16,})""",
+))
+
+
+def redact_session(raw: bytes) -> tuple[bytes, int]:
+    vals = {v for r in SESSION_TOKEN_RES for v in r.findall(raw)}
+    for v in sorted(vals, key=len, reverse=True):
+        raw = raw.replace(v, b"redacted")
+    return raw, len(vals)
 
 
 MAIL_RE = re.compile(r"([A-Za-z0-9._%+-]{1,3})[A-Za-z0-9._%+-]*@([A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+)")
@@ -248,14 +363,25 @@ def usenet_page(raw: bytes, cap: dict, manifest: dict) -> bytes:
 
 
 def signed_in(cap: dict, src: Path) -> bool:
+    """True when the copy shows an account that is not confirmed anonymous (see SIGNOUT_RE above)."""
     from urllib.parse import urlsplit
-    if urlsplit(cap.get("url") or "").netloc.lower() not in SIGNED_IN_HOSTS or cap.get("source") == "wayback":
+    if cap.get("source") == "wayback":
         return False
     try:
         tool = json.loads((src.parent / "manifest.json").read_text()).get("tool") or ""
     except (OSError, ValueError):
         return False
-    return "browser-bundle" in tool and "rendered" not in tool and "signed-out" not in tool
+    if "browser-bundle" not in tool:
+        return False   # plain fetches carry no session
+    is_html = (cap.get("content_type") or "").startswith("text/html") or src.suffix.lower() in (".html", ".htm")
+    if not is_html:
+        return False   # a file (a PDF) shows no account
+    raw = src.read_bytes()
+    if not SIGNOUT_RE.search(raw):
+        return False
+    names = {m.decode("utf-8", "replace") for r in ACCOUNT_RES for m in r.findall(raw)}
+    known = ANON.get(site_of(urlsplit(cap.get("url") or "").netloc), set())
+    return not names or not names <= known
 
 
 def main() -> int:
@@ -302,7 +428,8 @@ def main() -> int:
             print(f"missing in archive: {cap['path']}", file=sys.stderr)
             continue
         if signed_in(cap, src):
-            stats["not published: fetched in a signed-in session"] = stats.get("not published: fetched in a signed-in session", 0) + 1
+            stats["not published: signed in to an account not confirmed anonymous"] = \
+                stats.get("not published: signed in to an account not confirmed anonymous", 0) + 1
             continue
         shard, repo = (EDITORIAL_SHARD if (cap.get("artifact") or "").startswith("judge-")
                        else shard_of(cap["contest"], cap.get("artifact")))   # judges' problem lists: shard 4 (2026-12-06)
@@ -332,11 +459,34 @@ def main() -> int:
             continue
         is_html = (cap.get("content_type") or "").startswith("text/html") or \
             src.suffix.lower() in (".html", ".htm")
+        as_file = None   # the path of a file that was saved as a page (page.html), under its own extension
+        if is_html:
+            raw, how = decoded(raw)
+            if how:
+                stats[f"{how} body decoded"] = stats.get(f"{how} body decoded", 0) + 1
+            if undecoded(raw):
+                stats["not published: compressed body, no decoder here"] = stats.get("not published: compressed body, no decoder here", 0) + 1
+                print(f"not decoded, not published: {cap['path']}", file=sys.stderr)
+                if dest.exists():
+                    dest.unlink()
+                continue
+            ext = file_ext(raw)
+            if ext:
+                is_html = False
+                as_file = str(Path(cap["path"]).with_suffix(ext))
+                stats["files saved as a page, published as the file"] = stats.get("files saved as a page, published as the file", 0) + 1
+                if dest.exists():
+                    dest.unlink()   # the page of noise an earlier bake made
+                dest = sroot / "a" / as_file
         if is_html:
             url = cap.get("url") or ""
             raw, _enc = to_utf8(raw, cap.get("content_type") or "", url)
             raw = apply_assets(raw, manifest, src.parent, dest.parent, sroot)
             raw = redact_tokens(raw)
+            if "browser-bundle" in (manifest.get("tool") or ""):
+                raw, n_tok = redact_session(raw)
+                if n_tok:
+                    stats["session tokens redacted"] = stats.get("session tokens redacted", 0) + 1
             raw, stripped = strip_wayback(raw)
             # resource model: a wrapper URL is (url, time), never the address shown
             raw_url, inner_ts = unwrap(url)
@@ -385,8 +535,9 @@ def main() -> int:
         # The index still lists every capture; `at` names the path where its file is.
         at = None
         if not is_html:
-            first = once.setdefault((shard, cap["sha256"]), "a/" + cap["path"])
-            if first != "a/" + cap["path"]:
+            here = "a/" + (as_file or cap["path"])
+            first = once.setdefault((shard, cap["sha256"]), here)
+            if first != here:
                 at = first
         if at:
             stats["published once: the same file as another copy"] = stats.get("published once: the same file as another copy", 0) + 1
@@ -402,7 +553,7 @@ def main() -> int:
         pages.append({"contest": cap["contest"], "artifact": cap["artifact"], "shard": shard, "repo": repo,
                       "path": "a/" + cap["path"], "url": cap.get("url"),
                       "fetched": cap.get("fetched"), "sha256_source": cap["sha256"], "_size": 0 if at else len(raw),
-                      **({"at": at} if at else {})})
+                      **({"at": at or "a/" + as_file} if at or as_file else {})})
 
     if stats:
         print(stats)
