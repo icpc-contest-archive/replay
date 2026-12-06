@@ -1,0 +1,931 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:fb="http://www.facebook.com/2008/fbml" xml:lang="en" lang="en" dir="ltr">
+<head>
+<!-- baked by icpc-contest-archive/replay -->
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.codechef.com/AMR17ROL">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;
+color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9}
+#icpc-archive-banner a{color:#8fc1f0}</style>
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta property='og:title' content='CodeChef Contest - AMR17ROL' />
+<meta name='twitter:title' content='CodeChef Contest - AMR17ROL' />
+<meta name='twitter:site' content='www.codechef.com' />
+<meta name='twitter:card' content='summary_large_image' />
+<meta property='og:image' content='https://s3.amazonaws.com/codechef_shared/download/small-banner/AMR17ROL/1515179056.png' />
+<meta name='twitter:image' content='https://s3.amazonaws.com/codechef_shared/download/small-banner/AMR17ROL/1515179056.png' />
+<meta property='og:description' content='ACM-ICPC Asia-Amritapuri Onsite Replay Contest 2017' />
+<meta name='twitter:description' content='ACM-ICPC Asia-Amritapuri Onsite Replay Contest 2017' />
+<meta property='og:url' content='https://www.codechef.com/AMR17ROL' />
+<meta property="og:url" content="https://www.codechef.com/AMR17ROL" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="ACM-ICPC Asia-Amritapuri Onsite Replay Contest 2017 | CodeChef" />
+<meta property="og:image" content="https://www.codechef.com/sites/all/themes/abessive/logo.svg" />
+<meta property="og:description" content="ACM-ICPC Asia-Amritapuri Onsite Replay Contest 2017 | CodeChef" />
+<meta property="fb:app_id" content="191217060453" />  <!-- Errorception -->
+        <script>
+            (function(_,e,rr,s){_errs=[s];var c=_.onerror;_.onerror=function(){var a=arguments;_errs.push(a);
+              c&&c.apply(this,a)};var b=function(){var c=e.createElement(rr),b=e.getElementsByTagName(rr)[0];
+                c.src="//beacon.errorception.com/"+s+".js";c.async=!0;b.parentNode.insertBefore(c,b)};
+                _.addEventListener?_.addEventListener("load",b,!1):_.attachEvent("onload",b)})
+            (window,document,"script","4e7c8fce06a9ab05530008e5");
+          </script>
+          <!--End Errorception -->
+<!-- Google Tag Manager -->
+        <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-TV5X2M');</script>
+        <!-- End Google Tag Manager -->
+<!-- Facebook Pixel Code -->
+            <script>
+            !function(f,b,e,v,n,t,s)
+            {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+            n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+            if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+            n.queue=[];t=b.createElement(e);t.async=!0;
+            t.src=v;s=b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t,s)}(window,document,'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+             fbq('init', '2444182835820350'); 
+            fbq('track', 'PageView');
+            </script>
+            <noscript>
+             <img height="1" width="1" 
+            src="https://www.facebook.com/tr?id=2444182835820350&ev=PageView
+            &noscript=1"/>
+            </noscript>
+            <!-- End Facebook Pixel Code -->  <script type="text/javascript">var _sf_startpt=(new Date()).getTime()</script>
+  <title>ACM-ICPC Asia-Amritapuri Onsite Replay Contest 2017 | CodeChef</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="keywords" content="programming, language, algorithm, contest, contester, Java, C#, Pascal, C, C++, python, ruby, caml, ocaml, perl, haskell, lisp, prolog, fortran, assembler, asembler, functional, online, judge, problem, problemset, ACM" />
+<link rel="shortcut icon" href="../../../../_assets/6d/6dce5aec4239c190c97bb6fbaf76ac24b0d8119a.ico" type="image/x-icon" />
+  <link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/43/43e79346f5c84faddc12784bfbbe634739a2076e.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/66/66fcc699e219cc34f86a8305ed8dfcd74115c795.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/0f/0f84e1963051ab023a349e10d97e48bcc406a923.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/67/67e160a8550d17f36da76a0d3e9552ddc4447328.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/79/796a3a982d7d36f56dd72bfe14718fcab44a6973.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/48/482f04065d25a16468e17723d7449ecabc67b879.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/39/3950949b46aa55a435d5889512e2f6fcdb917621.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/b4/b445414df9a870cba0112397ce46aa38f5498074.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/14/1472008f5133ca19301bbb86facb4b9e83d5b135.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/4a/4a47233673a1c3b1f7a877cbd5988b97618247e9.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/02/02443e7af462b2fa4a9ead989537bb7f586c613f.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/04/0454c0a709b04f96b206bac9fae90b91976d483d.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/a2/a20012f72afe859bd87d265866277764cc0048bb.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/c3/c354e1907acefda45af2eb54cbfe9119b971c5af.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/c9/c9185cadb9f5e75d578fef7ccdab15b9e16de880.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/72/72194469f0e8d8b6fa50b1229f369275e5cc7a71.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/af/af0df724fa5689d99a8f962e5ae0531948451702.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/ca/cac18a5315fa42ba141bded6d444ac0fe81bf3b4.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/3e/3e072cadafde71870b144dbb839e798f0df7c946.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/05/054ef1aa9f17466ab2cf1b01eac8eb59d15934cd.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/4e/4e594dbcc38fee257ad8ba29cacf8bdb9c57178a.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/7c/7c9e0689567e7a8c7f972cf7d5461a28aa86d08f.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/e0/e08758ab309f3b465894a617df020f71e4b3f231.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/c7/c7ee42233988e5798e318476415397e674c0b275.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/4b/4b97926087f5e30521983c8599b24d23a08c3554.css" />
+  <link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/a5/a58ac393616426958df3a36e95097b3f8a59f1e1.css" />
+  <script type="text/javascript" src="/sites/all/modules/jquery_update/replace/jquery.min.js?g"></script>
+<script type="text/javascript" src="/misc/drupal.js?g"></script>
+<script type="text/javascript" src="/misc/jquery-popup-overlay/popupoverlay.js?g"></script>
+<script type="text/javascript" src="/em/libs/cryptojs/aes.js?g"></script>
+<script type="text/javascript" src="/em/libs/common/common.js?g"></script>
+<script type="text/javascript" src="/sites/all/modules/codechef_common_functions/js/localStorage.js?g"></script>
+<script type="text/javascript" src="/sites/all/modules/codechef_common_functions/js/keybinding.js?g"></script>
+<script type="text/javascript" src="/sites/all/modules/codechef_common_functions/js/codechefGenericModal.js?g"></script>
+<script type="text/javascript" src="/sites/all/modules/codechef_common_functions/codechef_common_functions.js?g"></script>
+<script type="text/javascript" src="/sites/all/modules/codechef_todo/js/todo_notification.js?g"></script>
+<script type="text/javascript" src="/sites/all/modules/fbmod/js/fb_sdk.js?g"></script>
+<script type="text/javascript" src="/sites/all/modules/nice_menus/nice_menus.js?g"></script>
+<script type="text/javascript" src="/sites/all/modules/tableofcontents/jquery.scrollTo-min.js?g"></script>
+<script type="text/javascript" src="/sites/all/modules/tableofcontents/jquery.localscroll-min.js?g"></script>
+<script type="text/javascript" src="/sites/all/modules/tableofcontents/tableofcontents.js?g"></script>
+<script type="text/javascript" src="/misc/common.js?g"></script>
+<script type="text/javascript" src="/sites/all/modules/contest_page/js/contest_page.js?g"></script>
+<script type="text/javascript" src="/misc/jquery1.7.js?g"></script>
+<script type="text/javascript" src="/misc/jquery-ui-1.10.0/js/jquery-ui-1.10.0.custom.min.js?g"></script>
+<script type="text/javascript" src="/sites/all/modules/problem_status/problemstatus.js?g"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, {"basePath":"\/","username":null});
+//--><!]]>
+</script>
+
+  <script type="text/javascript" src="/misc/jquery-carousel.js"></script>
+  <link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/a6/a614a8270419feaec09b6263e89b4d4df7af5f05.css" />
+  <script type="text/javascript" src="/misc/jquery.growl.js"></script>
+</head>
+<body  class="sidebar-right">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b>
+ archived copy of <a href="https://www.codechef.com/AMR17ROL">https://www.codechef.com/AMR17ROL (2020-06-23 18:44)</a> (Wayback snapshot 2020-06-23 18:44; fetched 2026-11-02)  catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/amritapuri-2017.html">amritapuri-2017</a>  <a href="https://web.archive.org/web/20200623184417/https://www.codechef.com/AMR17ROL">wayback</a>  <a href="https://www.codechef.com/AMR17ROL">live</a></div>
+
+  <div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="cfcd208495d565ef66e7dff9f98764da" cfcd208495d565ef66e7dff9f98764da="8ac17476aa5dd98108f8643bade67db8"> </div> <script> '(function() { var element = document.getElementById("cfcd208495d565ef66e7dff9f98764da"); window.csrfToken; element.parentNode.removeChild(element);})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="c4ca4238a0b923820dcc509a6f75849b" c4ca4238a0b923820dcc509a6f75849b="8ac17476aa5dd98108f8643bade67db8"> </div> <script> '(function() { var element = document.getElementById("c4ca4238a0b923820dcc509a6f75849b"); window.csrfToken; element.parentNode.removeChild(element);})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="c81e728d9d4c2f636f067f89cc14862c" c81e728d9d4c2f636f067f89cc14862c="8ac17476aa5dd98108f8643bade67db8"> </div> <script> '(function() { var element = document.getElementById("c81e728d9d4c2f636f067f89cc14862c"); window.csrfToken; element.parentNode.removeChild(element);})()';</script></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="eccbc87e4b5ce2fe28308fd9f2a7baf3" eccbc87e4b5ce2fe28308fd9f2a7baf3="8ac17476aa5dd98108f8643bade67db8"> </div> <script> '(function() { var element = document.getElementById("eccbc87e4b5ce2fe28308fd9f2a7baf3"); window.csrfToken; element.parentNode.removeChild(element);})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="a87ff679a2f3e71d9181a67b7542122c" a87ff679a2f3e71d9181a67b7542122c="8ac17476aa5dd98108f8643bade67db8"> </div> <script> '(function() { var element = document.getElementById("a87ff679a2f3e71d9181a67b7542122c"); window.csrfToken; element.parentNode.removeChild(element);})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="e4da3b7fbbce2345d7772b0674a318d5" e4da3b7fbbce2345d7772b0674a318d5="8ac17476aa5dd98108f8643bade67db8"> </div> <script> '(function() { var element = document.getElementById("e4da3b7fbbce2345d7772b0674a318d5"); window.csrfToken; element.parentNode.removeChild(element);})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="1679091c5a880faf6fb5e6087eb1b2dc" 1679091c5a880faf6fb5e6087eb1b2dc="8ac17476aa5dd98108f8643bade67db8"> </div> <script> '(function() { var element = document.getElementById("1679091c5a880faf6fb5e6087eb1b2dc"); window.csrfToken; element.parentNode.removeChild(element);})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="8f14e45fceea167a5a36dedd4bea2543" 8f14e45fceea167a5a36dedd4bea2543="8ac17476aa5dd98108f8643bade67db8"> </div> <script> '(function() { var element = document.getElementById("8f14e45fceea167a5a36dedd4bea2543"); window.csrfToken; element.parentNode.removeChild(element);})()';</script></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="c9f0f895fb98ab9159f51fd0297e236d" c9f0f895fb98ab9159f51fd0297e236d="8ac17476aa5dd98108f8643bade67db8"> </div> <script> '(function() { var element = document.getElementById("c9f0f895fb98ab9159f51fd0297e236d"); window.csrfToken; element.parentNode.removeChild(element);})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="45c48cce2e2d7fbdea1afc51c7c6ad26" 45c48cce2e2d7fbdea1afc51c7c6ad26="8ac17476aa5dd98108f8643bade67db8"> </div> <script> '(function() { var element = document.getElementById("45c48cce2e2d7fbdea1afc51c7c6ad26"); window.csrfToken; element.parentNode.removeChild(element);})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="d3d9446802a44259755d38e6d163e820" d3d9446802a44259755d38e6d163e820="8ac17476aa5dd98108f8643bade67db8"> </div> <script> '(function() { var element = document.getElementById("d3d9446802a44259755d38e6d163e820"); window.csrfToken; element.parentNode.removeChild(element);})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="6512bd43d9caa6e02c990b0a82652dca" 6512bd43d9caa6e02c990b0a82652dca="8ac17476aa5dd98108f8643bade67db8"> </div> <script> '(function() { var element = document.getElementById("6512bd43d9caa6e02c990b0a82652dca"); window.csrfToken; element.parentNode.removeChild(element);})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="d41d8cd98f00b204e9800998ecf8427e" d41d8cd98f00b204e9800998ecf8427e="fdb9a1ad4713abb2ab26bee4d64ea6ff"></div> <script> (function() { var element = document.getElementById("d41d8cd98f00b204e9800998ecf8427e"); window.csrfToken = element.getAttribute("d41d8cd98f00b204e9800998ecf8427e");	element.parentNode.removeChild(element);})(); </script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="c51ce410c124a10e0db5e4b97fc2af39" c51ce410c124a10e0db5e4b97fc2af39="8ac17476aa5dd98108f8643bade67db8"> </div> <script> '(function() { var element = document.getElementById("c51ce410c124a10e0db5e4b97fc2af39"); window.csrfToken; element.parentNode.removeChild(element);})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="aab3238922bcc25a6f606eb525ffdc56" aab3238922bcc25a6f606eb525ffdc56="8ac17476aa5dd98108f8643bade67db8"> </div> <script> '(function() { var element = document.getElementById("aab3238922bcc25a6f606eb525ffdc56"); window.csrfToken; element.parentNode.removeChild(element);})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TV5X2M"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->    <center>
+
+    <div class="header-container">
+      <div id="header" class="wrapper">
+        <div class="inner-wrapper">
+          <!-- Header -->
+          <div id="logo-floater" class="cols-2">
+            <a href="/" title=""><img src="../../../../_assets/d6/d6e1b2cc1e23a7a3e09489b51d6e6e24fed83acc.svg" alt="CodeChef is a non-commercial competitive programming community" id="logo" /><span></span></a>          </div>
+                    <div class="cols-2">
+            <div id="custom-login">
+              <div id="user-bar"><form action="/AMR17ROL"  accept-charset="UTF-8" method="post" id="new-login-form">
+<div><div class="form-item" id="edit-name-wrapper">
+ <label for="edit-name">Username: <span class="form-required" title="This field is required.">*</span></label>
+ <input type="text" maxlength="60" name="name" id="edit-name" size="60" value="" class="form-text required new-input" placeholder="Username" tabIndex="1" />
+</div>
+<div class="form-item" id="edit-pass-wrapper">
+ <label for="edit-pass">Password: <span class="form-required" title="This field is required.">*</span></label>
+ <input type="password" name="pass" id="edit-pass"  maxlength="128"  size="60"  class="form-text required new-input" placeholder="Password" tabIndex="2" />
+</div>
+<input type="hidden" name="csrfToken" id="edit-csrfToken" value="fdb9a1ad4713abb2ab26bee4d64ea6ff"  />
+<a href="/user/password" tabIndex="4">Forgot Password</a><input type="hidden" name="form_build_id" id="form-pkayB7GIMESK9gfZHBw6m9gTqvDO7joBqq4WnVFnqvs" value="form-pkayB7GIMESK9gfZHBw6m9gTqvDO7joBqq4WnVFnqvs"  />
+<input type="hidden" name="form_id" id="edit-new-login-form" value="new_login_form"  />
+<input type="submit" name="op" id="edit-submit" value="Login"  class="form-submit btn new-input-button" tabIndex="3" />
+
+</div></form>
+<form action="/AMR17ROL"  accept-charset="UTF-8" method="post" id="oauth-login-form">
+<div><input type="hidden" name="csrfToken" id="edit-csrfToken-1" value="fdb9a1ad4713abb2ab26bee4d64ea6ff"  />
+<input type="hidden" name="form_build_id" id="form-Bd4SF54rjnKEMii5TtVbmjnvquLxAQPqcYgzBUYHvdc" value="form-Bd4SF54rjnKEMii5TtVbmjnvquLxAQPqcYgzBUYHvdc"  />
+<input type="hidden" name="form_id" id="edit-oauth-login-form" value="oauth_login_form"  />
+
+</div></form>
+</div><div id="facebook-login"><script type="text/javascript">
+    String.prototype.capitalize = function() {
+        return this.charAt(0).toUpperCase() + this.slice(1);
+    };
+
+    disconnectOauth = function (event, account){
+        if(event!=undefined)
+        {
+            event.preventDefault();
+        }
+        var r = confirm("Are you sure you want to disconnect "+account.capitalize()+" account?");
+        if (r == true) {
+            clearUserCache();
+            $.ajax({url:'/OAuth/'+account,
+                type:'DELETE',
+                success:function(){
+                    window.location.reload();
+                },
+                error:function(){
+                    invokeGenericModal({message:"Couldn't complete your request. Please try again.",id:account+'-error-message'});
+                }
+            });
+        }
+    };
+
+    connectOauth = function (event, url){
+        if(event!=undefined)
+        {
+            event.preventDefault();
+        }
+        clearUserCache();
+        var oauthEnterForm = document.getElementById('oauth-login-form');
+        oauthEnterForm.action = url;
+        oauthEnterForm.submit();
+    };
+</script>
+<div id="oauth-buttons" class="oauth-buttons-header">
+    <li><a class='icon-social oauth_button oauth_button-small connect' title='Signup/Login with Google' id='button_google' onclick = "connectOauth(event, '/OAuth/google?state=initiate')"></a></li><li><a class='icon-social oauth_button oauth_button-small connect' title='Signup/Login with Github' id='button_github' onclick = "connectOauth(event, '/OAuth/github?state=initiate')"></a></li><li><a class='icon-social oauth_button oauth_button-small connect' title='Signup/Login with Facebook' id='button_facebook' onclick = "connectOauth(event, '/fb/auth?src=AMR17ROL');"></a></li></div></div><div class='signup'><a href='/signup' class='new-input-button btn'>New User</a></div>                          </div>
+
+            <div id="block-nice_menus-1" class="block block-nice_menus block-header">
+  <div class="content">
+    <h2><span class="nice-menu-hide-title">Site Navigation</span></h2>    <ul class="nice-menu nice-menu-down" id="nice-menu-1"><li id="menu-302" class="menuparent menu-path-https--www.codechef.com-#"><a href="https://www.codechef.com/#" title="">PRACTICE &amp; LEARN</a><ul><li id="menu-5215" class="menu-path-https--www.codechef.com-ide-itm_mediumnavmenuitm_campaignide"><a href="https://www.codechef.com/ide/?itm_medium=navmenu&amp;itm_campaign=ide" title="">Code, Compile &amp; Run (IDE)</a></li>
+<li id="menu-9424" class="menu-path-https--www.codechef.com-LEARNDSA-itm_mediumnavmenuitm_campaignlearndsa"><a href="https://www.codechef.com/LEARNDSA/?itm_medium=navmenu&amp;itm_campaign=learndsa" title="">DSA Learning Series</a></li>
+<li id="menu-2602" class="menu-path-https--www.codechef.com-tags-problems-itm_mediumnavmenuitm_campaigntagsproblems"><a href="https://www.codechef.com/tags/problems/?itm_medium=navmenu&amp;itm_campaign=tagsproblems" title="">Search Problems by Tags</a></li>
+<li id="menu-303" class="menu-path-https--www.codechef.com-problems-school-itm_mediumnavmenuitm_campaignproblems"><a href="https://www.codechef.com/problems/school/?itm_medium=navmenu&amp;itm_campaign=problems" title="">Practice Problems by Difficulty Level</a></li>
+<li id="menu-304" class="menu-path-https--www.codechef.com-wiki-itm_mediumnavmenuitm_campaignwiki"><a href="https://www.codechef.com/wiki/?itm_medium=navmenu&amp;itm_campaign=wiki" title="">CodeChef Wiki</a></li>
+</ul>
+</li>
+<li id="menu-309" class="menuparent menu-path-contests"><a href="/contests" title="">COMPETE</a><ul><li id="menu-6466" class="menu-path-https--www.codechef.com-LTIME85-itm_mediumnavmenuitm_campaignLTIME85"><a href="https://www.codechef.com/LTIME85/?itm_medium=navmenu&amp;itm_campaign=LTIME85" title="">June Lunchtime 2020</a></li>
+<li id="menu-5225" class="menu-path-https--www.codechef.com-JULY20-itm_mediumnavmenuitm_campaignJULY20"><a href="https://www.codechef.com/JULY20/?itm_medium=navmenu&amp;itm_campaign=JULY20" title="">July Challenge 2020</a></li>
+<li id="menu-5679" class="menu-path-https--www.codechef.com-COOK119-itm_mediumnavmenuitm_campaignCOOK119"><a href="https://www.codechef.com/COOK119/?itm_medium=navmenu&amp;itm_campaign=COOK119" title="">June Cook-Off 2020</a></li>
+<li id="menu-2203" class="menu-path-https--www.codechef.com-contests-itm_mediumnavmenuitm_campaignallcontests#present-contests"><a href="https://www.codechef.com/contests/?itm_medium=navmenu&amp;itm_campaign=allcontests#present-contests" title="">All Running Contests</a></li>
+<li id="menu-5224" class="menu-path-https--www.codechef.com-contests-itm_mediumnavmenuitm_campaignallcontests#future-contests"><a href="https://www.codechef.com/contests/?itm_medium=navmenu&amp;itm_campaign=allcontests#future-contests" title="">All Future Contests</a></li>
+<li id="menu-6868" class="menu-path-https--www.codechef.com-contests-itm_mediumnavmenuitm_campaignallcontests#past-contests"><a href="https://www.codechef.com/contests/?itm_medium=navmenu&amp;itm_campaign=allcontests#past-contests" title="">All Past Contests</a></li>
+<li id="menu-1820" class="menu-path-https--www.codechef.com-event-calendar-itm_mediumnavmenuitm_campaigncalendar"><a href="https://www.codechef.com/event-calendar/?itm_medium=navmenu&amp;itm_campaign=calendar" title="Event Calendar">Contest Calendar</a></li>
+<li id="menu-6689" class="menu-path-https--www.codechef.com-ratings-divisions-itm_mediumnavmenuitm_campaigndivisions"><a href="https://www.codechef.com/ratings/divisions/?itm_medium=navmenu&amp;itm_campaign=divisions" title="Rating Divisions">Contest Divisions</a></li>
+</ul>
+</li>
+<li id="menu-138" class="menuparent menu-path-discuss.codechef.com-"><a href="http://discuss.codechef.com/" title="">DISCUSS</a><ul><li id="menu-139" class="menu-path-https--discuss.codechef.com--itm_mediumnavmenuitm_campaigndiscuss"><a href="https://discuss.codechef.com//?itm_medium=navmenu&amp;itm_campaign=discuss" title="">Discussion Forum</a></li>
+<li id="menu-140" class="menu-path-https--blog.codechef.com--itm_mediumnavmenuitm_campaignblog"><a href="https://blog.codechef.com//?itm_medium=navmenu&amp;itm_campaign=blog" title="">CodeChef Blog</a></li>
+<li id="menu-9517" class="menu-path-https--www.codechef.com-webinar-conversations-itm_mediumnavmenuitm_campaignconversations"><a href="https://www.codechef.com/webinar/conversations/?itm_medium=navmenu&amp;itm_campaign=conversations" title="">Conversations with CodeChef</a></li>
+<li id="menu-2202" class="menu-path-https--www.facebook.com-CodeChef-groups-itm_mediumnavmenuitm_campaignfbgroups"><a href="https://www.facebook.com/CodeChef/groups/?itm_medium=navmenu&amp;itm_campaign=fbgroups" title="">Our Facebook Communities</a></li>
+</ul>
+</li>
+<li id="menu-143" class="menuparent menu-path-https--www.codechef.com-monthly-programming-contestsitm_campaignnavmenu"><a href="https://www.codechef.com/monthly-programming-contests?itm_campaign=navmenu" title="">OUR INITIATIVES</a><ul><li id="menu-715" class="menu-path-https--www.codechef.com-monthly-programming-contests-itm_mediumnavmenuitm_campaignmonthlycontests"><a href="https://www.codechef.com/monthly-programming-contests/?itm_medium=navmenu&amp;itm_campaign=monthlycontests" title="Programming Contests">Monthly Contests</a></li>
+<li id="menu-733" class="menu-path-https--www.codechef.com-hostyourcontest-itm_mediumnavmenuitm_campaignhyc"><a href="https://www.codechef.com/hostyourcontest/?itm_medium=navmenu&amp;itm_campaign=hyc" title="Hosting Contest on CodeChef">Host your Contest</a></li>
+<li id="menu-650" class="menu-path-https--www.codechef.com-certification-data-structures-and-algorithms-about-itm_mediumnavmenuitm_campaigncertification"><a href="https://www.codechef.com/certification/data-structures-and-algorithms/about/?itm_medium=navmenu&amp;itm_campaign=certification" title="">CodeChef Certification</a></li>
+<li id="menu-5741" class="menu-path-https--www.codechef.com-school-itm_mediumnavmenuitm_campaignschool"><a href="https://www.codechef.com/school/?itm_medium=navmenu&amp;itm_campaign=school" title="">CodeChef for Schools</a></li>
+<li id="menu-3830" class="menu-path-https--www.codechef.com-campus_chapter-about-itm_mediumnavmenuitm_campaigncampuschapters"><a href="https://www.codechef.com/campus_chapter/about/?itm_medium=navmenu&amp;itm_campaign=campuschapters" title="">Campus Chapters</a></li>
+<li id="menu-1371" class="menu-path-https--www.facebook.com-groups-womenincp-itm_mediumnavmenuitm_campaignwicp"><a href="https://www.facebook.com/groups/womenincp/?itm_medium=navmenu&amp;itm_campaign=wicp" title="">Women In Competitive Programming</a></li>
+<li id="menu-2310" class="menu-path-https--www.codechef.com-goforgold-itm_mediumnavmenuitm_campaigngoforgold"><a href="https://www.codechef.com/goforgold/?itm_medium=navmenu&amp;itm_campaign=goforgold" title="">Go for Gold</a></li>
+<li id="menu-5866" class="menu-path-https--www.codechef.com-snackdown-itm_mediumnavmenuitm_campaignsnackdown"><a href="https://www.codechef.com/snackdown/?itm_medium=navmenu&amp;itm_campaign=snackdown" title="">SnackDown</a></li>
+</ul>
+</li>
+<li id="menu-147" class="menuparent menu-path-https--www.codechef.com-corporates"><a href="https://www.codechef.com/corporates" title="">ASSOCIATE WITH US</a><ul><li id="menu-146" class="menu-path-https--www.codechef.com-corporates-itm_mediumnavmenuitm_campaigncorporates"><a href="https://www.codechef.com/corporates/?itm_medium=navmenu&amp;itm_campaign=corporates" title="">Business Partnerships</a></li>
+<li id="menu-5824" class="menu-path-https--www.codechef.com-volunteer-itm_mediumnavmenuitm_campaignvolunteer"><a href="https://www.codechef.com/volunteer/?itm_medium=navmenu&amp;itm_campaign=volunteer" title="">Volunteer with Us</a></li>
+<li id="menu-1389" class="menu-path-https--www.codechef.com-problemsetting-itm_mediumnavmenuitm_campaignproblemsetting"><a href="https://www.codechef.com/problemsetting/?itm_medium=navmenu&amp;itm_campaign=problemsetting" title="Codechef Problem Creation">Become a Problem Setter</a></li>
+<li id="menu-9149" class="menu-path-https--www.codechef.com-careers-itm_mediumnavmenuitm_campaigncareers"><a href="https://www.codechef.com/careers/?itm_medium=navmenu&amp;itm_campaign=careers" title="">Careers Opportunities</a></li>
+<li id="menu-850" class="menu-path-https--www.codechef.com-contactus-itm_mediumnavmenuitm_campaigncontactus"><a href="https://www.codechef.com/contactus/?itm_medium=navmenu&amp;itm_campaign=contactus" title="">Contact Us</a></li>
+</ul>
+</li>
+<li id="menu-5681" class="menuparent menu-path-https--www.codechef.com-ratings-all"><a href="https://www.codechef.com/ratings/all" title="">MORE</a><ul><li id="menu-708" class="menu-path-https--www.codechef.com-ratings-all-itm_mediumnavmenuitm_campaignratings"><a href="https://www.codechef.com/ratings/all/?itm_medium=navmenu&amp;itm_campaign=ratings" title="">CodeChef Ratings</a></li>
+<li id="menu-6030" class="menu-path-https--goodies.codechef.com--itm_mediumnavmenuitm_campaigngoodies"><a href="https://goodies.codechef.com//?itm_medium=navmenu&amp;itm_campaign=goodies" title="">CodeChef Goodies</a></li>
+<li id="menu-1858" class="menu-path-https--www.codechef.com-workshops-itm_mediumnavmenuitm_campaignworkshops"><a href="https://www.codechef.com/workshops/?itm_medium=navmenu&amp;itm_campaign=workshops" title="">CodeChef Workshops</a></li>
+<li id="menu-826" class="menu-path-https--www.codechef.com-icpc-itm_mediumnavmenuitm_campaignicpc"><a href="https://www.codechef.com/icpc/?itm_medium=navmenu&amp;itm_campaign=icpc" title="">ICPC</a></li>
+<li id="menu-2372" class="menu-path-https--www.codechef.com-ioi-itm_mediumnavmenuitm_campaignioi"><a href="https://www.codechef.com/ioi/?itm_medium=navmenu&amp;itm_campaign=ioi" title="">IOI</a></li>
+<li id="menu-643" class="menu-path-https--www.codechef.com-wiki-faq-itm_mediumnavmenuitm_campaignfaq"><a href="https://www.codechef.com/wiki/faq/?itm_medium=navmenu&amp;itm_campaign=faq" title="">Frequently Asked Questions</a></li>
+<li id="menu-151" class="menu-path-https--www.codechef.com-aboutus-itm_mediumnavmenuitm_campaignaboutus"><a href="https://www.codechef.com/aboutus/?itm_medium=navmenu&amp;itm_campaign=aboutus" title="">About Us</a></li>
+</ul>
+</li>
+</ul>
+  </div>
+</div>
+          </div>
+
+        </div>
+      </div>
+      <!-- /HEADER -->
+    </div><!--.header-container-->
+
+    <center>
+            <!-- BEGIN: CONTENT -->
+      <table cellspacing="0" cellpadding="10" id="maintable" class="maintable">
+        <tr>
+          <td class="content" width="99%">
+            <div class="wrapper" id="content-regions">
+              <div class="inner-wrapper rounded-cr-body">
+                <div class="rounded-cr-header">
+                  <div class="rounded-cr-footer">
+                    <div id="breadcrumb">
+                      <div class="breadcrumb"><a href="/">Home</a>&nbsp;&raquo;&nbsp;<a href="/contests/">Compete</a>&nbsp;&raquo;&nbsp;ACM-ICPC Asia-Amritapuri Onsite Replay Contest 2017</div>                    </div>
+                    <div id="primary-content" class="cols-2">
+                                            <img class="content-wrapper-header content" src="../../../../_assets/42/426a47b7905cb425a419002bb764d1c442adc8dd.gif"/>
+
+                      <div class="content-wrapper">
+                        <div id='ember-app'></div>
+                                                                        <form id="filter" name="filter" action=""method="GET">
+           <input id="sort_by" name="sort_by" type="hidden" value="All">
+           <input id="sorting_order" name="sorting_order" type="hidden" value="">
+           </form><div class='table-heading-box'><div class='table-heading'><div class="content-spacer">
+            <img width="602px" height="287px" class="content-wrapper-header" alt="Try your hand at one of the practice
+                 problems, and submit your solution in the language of your choice
+                 (our judge accepts solutions in over 35+ languages). Receive points,
+                 and move up through the CodeChef ranks. Get better, and better prepare
+                 yourself for the competitions" src="../../../../_assets/69/69244cd34727e957a9943efcd0e086a83ded409b.png" />
+            <div class="content-wrapper"></div></div>
+<div class="">
+    <table class="dataTable" width="100%">
+        <thead>
+        <tr>
+            <th align="center" style="width:60%;" ><a href="javascript: sorting('Name','asc')" style="color:white; text-decoration:underline;">Name</a></th><th align="center" style="width:20%" ><a href="javascript: sorting('Code','asc')" style="color:white; text-decoration:underline;">Code</a></th><th align="center" style="width:10%;" ><a href="javascript: sorting('SuccessfulSubmission','desc')" style="color:white; text-decoration:underline;">Successful Submission</a></th><th align="center" style="width:10%;" ><a href="javascript: sorting('Accuracy','asc')" style="color:white; text-decoration:underline;">Accuracy</a></th>        </tr>
+        </thead>
+        <tbody>
+            <tr class="problemrow"><td ><div class="problemname">
+                            <a href="/AMR17ROL/problems/CODERLIF">
+                                <b>Coder Life Matters</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >CODERLIF</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">97</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/AMR17ROL/status/CODERLIF">50.51</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/AMR17ROL/problems/QUADFUNC">
+                                <b>Quadratic Functions</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >QUADFUNC</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">23</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/AMR17ROL/status/QUADFUNC">32.86</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/AMR17ROL/problems/LAUGHMEN">
+                                <b>A Few Laughing Men</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >LAUGHMEN</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">20</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/AMR17ROL/status/LAUGHMEN">13.1</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/AMR17ROL/problems/CRYPCUR">
+                                <b>Crypto Trading</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >CRYPCUR</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">3</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/AMR17ROL/status/CRYPCUR">25</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/AMR17ROL/problems/AMMAGIC">
+                                <b>Magic Board</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >AMMAGIC</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">1</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/AMR17ROL/status/AMMAGIC">14.29</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/AMR17ROL/problems/SIMPPOLY">
+                                <b>A Simple Polygon</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >SIMPPOLY</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">0</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/AMR17ROL/status/SIMPPOLY">0</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/AMR17ROL/problems/AMRACES">
+                                <b>Longest Races</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >AMRACES</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">0</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/AMR17ROL/status/AMRACES">0</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/AMR17ROL/problems/AMDRUNK">
+                                <b>Drunk Man in Large City</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >AMDRUNK</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">0</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/AMR17ROL/status/AMDRUNK">0</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/AMR17ROL/problems/AMBOXES">
+                                <b>Nested Candy Boxes</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >AMBOXES</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">0</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/AMR17ROL/status/AMBOXES">0</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/AMR17ROL/problems/AMPUZZLE">
+                                <b>Sliding Puzzle</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >AMPUZZLE</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">0</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/AMR17ROL/status/AMPUZZLE">0</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/AMR17ROL/problems/AMLEX">
+                                <b>Poetic word</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >AMLEX</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">0</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/AMR17ROL/status/AMLEX">0</a></td></tr>        </tbody>
+    </table>
+    <br /> <div class="social-button-container" style="padding:5px 5px 20px 2px;">
+    <div class="social-button-label"><b>Liked the Contest? Hit Like Button below.</b></div>
+    <div class="social-button">
+        <!-- Facebook Social Plugin -->
+        <div class="fb-like" data-href="https://www.codechef.com/AMR17ROL" data-width="370px" data-layout="standard" data-action="like" data-show-faces="true" data-share="true"></div>
+    </div>
+    <div class="clearfix"></div>
+</div>
+<p><b class="rules-heading">About the Contest:</b></p>
+<div class="rules-body">
+<ul>
+<li><b>Organiser: </b>ACM ICPC Asia regionals Amritapuri site<br />This contest is the replay contest of ACM ICPC Asia Amritapuri Site Onsite Contest 2017.</li>
+</ul>
+</div>
+<p><b class="rules-heading">Contest Details:</b></p>
+<div class="rules-body">
+<ul>
+<li><b>Duration: </b>26 hours</li>
+<li><b>Start time: </b>3rd February 2018, 0000 hrs IST</li>
+<li><b>End time: </b>4th February 2018, 0200 hrs IST<br /> You may check your timezone <a target="_blank" href="https://www.timeanddate.com/worldclock/fixedtime.html?msg=ACM-ICPC+Asia-Amritapuri+Onsite+Replay+Contest+2017&amp;iso=20180203T00&amp;p1=44">here</a>.</li>
+</ul>
+</div>
+<p><b class="rules-heading">Registration:</b></p>
+<p><b class="rules-heading"></b><span>This is a team contest, so a seperate registration is needed for the team to participate. Go through the following steps to register your team:</span></p>
+<div class="rules-body">
+<ul>
+<li>Login with your normal CodeChef user ID.</li>
+<li>Click on the <a target="_blank" href="/teams/register/AMR17ROL"><b>Team Registration Link</b></a> and register your team for the contest.</li>
+<li>Click logout in the top right corner and login using the Team Name and password you registered with.</li>
+<li>You can get more information about team contests <a target="_blank" href="/wiki/team-contests">here</a>.</li>
+<li>If you do not have a CodeChef ID create one <a target="_blank" href="/user/register"> here</a>.</li>
+</ul>
+</div>
+<p><b class="rules-heading">Eligibility Criteria: </b><span class="rules-heading">Anyone with a knack for Programming :)</span></p>
+<div class="rules-body">
+<p>Our contests are open to all the programmers across the globe. However, all the participants are expected to abide to <a target="_blank" href="http://discuss.codechef.com/questions/18662/does-codechef-have-any-code-of-conduct">CodeChef Code Of Conduct.</a></p>
+</div>
+<p><b class="rules-heading">Rules and Regulations:</b></p>
+<ul>
+<li>Allowed languages are C, C ++, JAVA and PYTHON.</li>
+<li>Please do not discuss strategy, suggestions or tips in the comments during a live contest. Posting questions clarifying the problem statement is ok. If you are unsure, email us. </li>
+<li>Discussing CodeChef's problems or any aspect of problem, on any other platform on web, on identification, could lead to disabling of respective account and banning from the community.</li>
+<li>Please contact <a href="https://mce_host/contact feedback@codechef.com" target="_blank">feedback@codechef.com</a> for any queries during the contest.</li>
+<li>Note: The contest ranks will freeze 60 mins (1 hour) before the contest ends.</li>
+</ul>
+<p><b class="rules-heading">Judging Criteria:</b></p>
+<ul>
+<li>You will receive one point for solving a problem (passing all test cases - no partial credit), regardless of the level of difficulty of that problem. </li>
+<li>Teams are ranked according to the most problems solved. Ties will be broken by the total time for each team in ascending order of time. </li>
+<li>The total time is the sum of the time consumed for each problem solved. The time consumed for a solved problem is the time elapsed from the beginning of the contest to the submittal of the first accepted run plus 20 penalty minutes for every previously rejected run for that problem. There is no time consumed for a problem that is not solved.</li>
+<li>Compilation error will not count towards the penalty.</li>
+<li>Each program will be tested based on our critical test data. However output and input should be exactly as specified in the samples provided.</li>
+<li>The decision of the organizers in declaring the results will be final. No queries in this regard will be entertained.</li>
+<li>Any participant found to be indulging in any form of malpractice will be immediately disqualified.</li>
+</ul>
+<div><b>Note: You can now "Code, Compile, and Run" your codes on our newly launched <a target="_blank" href="/ide">Online IDE</a>.</b><br /> However, if you are using any other online development environment, make sure that other contestants don't have access to your code. As a contestant, you are responsible for making sure others don't access the code that you submit. If you use Ideone, make sure to mark your submission "private" (not secret)".</div></div></div></div><div id="block-contest_moderation-0" class="block block-contest_moderation">
+  <div class="r1 t"></div><div class="r2"></div><div class="r3"></div><div class="r4"></div><div class="r5"></div>
+  <div class="content">
+    <h3>Announcements</h3>    <div id='announce_content'>
+    </div>
+
+<script type="text/javascript">
+(function(){
+	function refresh_announce() {
+	$.ajax({
+	  type: "GET",
+	  url: "/get/announcements/AMR17ROL",
+	  success: function (data) {
+			$("#announce_content").html(data);
+	  }
+	});
+	}
+	setInterval(refresh_announce,'120000');        
+})();
+</script>  </div>
+  <div class="r5"></div><div class="r4"></div><div class="r3"></div><div class="r2"></div><div class="r1 b"></div>
+</div>
+                      </div>
+                    </div>
+                    <div id="sidebar-content" class="cols-2">
+                      <div class="content-spacer">
+                        
+                          <div class="rounded-block">
+                            <div class="rounded-b-header">
+                              <div class="rounded-b-footer"><div id="block-block-75" class="block block-block">
+  <div class="r1 t"></div><div class="r2"></div><div class="r3"></div><div class="r4"></div><div class="r5"></div>
+  <div class="content">
+        
+<div class="center topbox-small-2" style="text-align: center; width:305px; margin-bottom: 15px;"><h3>CONTEST RANKS</h3>
+</div>
+<div style="width:305px;" id="contest-ranks" >
+    <div style="text-align: center; margin:auto;">
+        Click <a href="/rankings/AMR17ROL">here</a> for the contest Ranks.
+    </div>
+</div>  </div>
+  <div class="r5"></div><div class="r4"></div><div class="r3"></div><div class="r2"></div><div class="r1 b"></div>
+</div>
+<div id="block-block-71" class="block block-block">
+  <div class="r1 t"></div><div class="r2"></div><div class="r3"></div><div class="r4"></div><div class="r5"></div>
+  <div class="content">
+        <link rel="stylesheet" href="../../../../_assets/9e/9e100b7a97c16c7d25d2b66ee11f12febaba1669.css">
+<link rel="stylesheet" href="../../../../_assets/d6/d6ef5ff33a7460ffe48f9c4f9298a6e8ee2e810c.css">
+<link rel="stylesheet" href="../../../../_assets/a4/a4cf2d618653f003f960342f634ee8ac2521087d.css">
+<style>
+    .generic-dialog-box .content{
+        max-width: 510px;
+        width: 510px;
+    }
+</style>
+<script>
+    setTimeout(function () {
+        invokeGenericModal(
+            {
+                message: "<div style='padding: 1.5rem;'><div class='ccl-margin-auto'><div class='ccl-align-c'><div class='ccl-font-h2 ccl-margin-s ' style='font-size:7rem;'> ☹</div><div class='ccl-font-h2 ccl-margin-s ccl-border-bottom ccl-padding-s'>This contest has ended</div><div><div class='ccl-font-p ccl-font-bold '>You can access the problems in the practice section <a href='/problems/easy'>here.</a></div><div class='ccl-font-p '>OR</div><div class='  cl-margin-s'></div><div class='ccl-font-p  ccl-font-bold  ccl-margin-s'>You can join in our hot &amp; sizzling contests below :</div><div class='ccl-clearfix ccl-margin-s ccl-mw-bar'><div class='ccl-float-left ccl-width-40 ccl-border-right-white'>Contest Name</div><div class='ccl-float-left ccl-width-35 ccl-border-right-white'> Date</div><div class='ccl-float-left ccl-width-25'> Duration</div></div><div style='padding:.5rem;' class='ccl-clearfix ccl-padding-m ccl-margin-s ccl-border-bottom  ccl-font-s'><div class='ccl-align-l ccl-float-left ccl-width-40 ccl-border-right'><a class='ccl-ellipsis' href='/ZCOPRAC' title='Past ZCO Problems'>Past ZCO Problems</a></div><div class='ccl-float-left ccl-width-35 ccl-border-right'>5th Nov 18, 12:00 AM IST</div><div class='ccl-float-left ccl-width-25' title='5 years 5 months 22ays days   '>48000 hours</div></div><div style='padding:.5rem;' class='ccl-clearfix ccl-padding-m ccl-margin-s ccl-border-bottom  ccl-font-s'><div class='ccl-align-l ccl-float-left ccl-width-40 ccl-border-right'><a class='ccl-ellipsis' href='/INOIPRAC' title='Past INOI Problems'>Past INOI Problems</a></div><div class='ccl-float-left ccl-width-35 ccl-border-right'>5th Jan 19, 12:00 AM IST</div><div class='ccl-float-left ccl-width-25' title='5 years 5 months 22ays days   '>48000 hours</div></div></div><div class='ccl-align-l ccl-font-p ccl-font-bold'><a href='/contests'>more... </a></div></div></div></div>",
+                oneTime: false,
+                id: 'upcoming-contest-generic-popup-id',
+                areAllAllowed: false,
+                isLoginRequired: false,
+                closeCross: true
+            })
+    }, 3000);
+</script>  </div>
+  <div class="r5"></div><div class="r4"></div><div class="r3"></div><div class="r2"></div><div class="r1 b"></div>
+</div>
+</div>
+                            </div>
+                          </div>                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </td>
+        </tr>
+      </table>
+    </center>
+  </center>
+  <footer id="cc-footer-div">
+      <style>
+    .center-desc {
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 11px !important;
+    }
+
+    #cc-footer-div {
+        background: #fff;
+        border-top: 2px solid #cbcbcb;
+        padding-top: 55px;
+        font-family: Arial, sans-serif !important;
+        text-align: left!important;
+    }
+
+    .horizontal-list {
+        display: flex;
+        margin-left: 0 !important;
+        padding: 0px !important;
+        margin-bottom: 20px;
+    }
+
+    .horizontal-list li {
+        list-style: none;
+        font-size: 11px !important;
+        padding: 0px 5px 0px 0px !important;
+        height: 12px !important;
+    }
+
+    .horizontal-list li a {
+        color: #4a4a4a !important;
+        font-size: 11px !important;
+        text-decoration: underline;
+    }
+
+    .horizontal-list li a:hover {
+        text-decoration: underline !important;
+    }
+
+    .li-hr {
+        height: 11px;
+        width: 1px;
+        background: #4a4a4a;
+        display: block;
+        align-self: center;
+        margin-right: 5px;
+        position: relative;
+        top: 0.2em;
+    }
+
+    .footer-row {
+        width: 100%;
+        margin: 0 auto;
+        max-width: 950px;
+    }
+
+    .flex-row-footer {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .flex-row-footer p {
+        font-size: 11px !important;
+        color: #4a4a4a !important;
+        margin-bottom: 5px !important;
+    }
+
+    .flex-row-footer p a {
+        color: #4a4a4a !important;
+        text-decoration: underline !important;
+    }
+
+    .flex-row-footer p a:hover {
+        text-decoration: underline !important;
+    }
+
+    .flex-row-footer span {
+        color: #4a4a4a !important;
+        font-size: 11px !important;
+    }
+
+    .footer-uniq-div {
+        color: #4a4a4a !important;
+        font-size: 11px !important;
+        text-align: right;
+    }
+
+    .para-div {
+        margin: 10px 0 0 0 !important;
+    }
+
+    .para-div article h6 {
+        font-weight: 700 !important;
+        font-size: 13px !important;
+        color: #666 !important;
+        margin-bottom: 0 !important;
+    }
+
+    .para-div article h6 a {
+        text-decoration: underline !important;
+        color: #666 !important;
+    }
+
+    .para-div article h6 a:hover {
+        text-decoration: underline !important;
+    }
+
+    .para-div article p {
+        font-size: 12px !important;
+        color: #777 !important;
+        text-align: justify !important;
+        margin-bottom: 5px;
+        line-height: 1.6 !important;
+    }
+
+    .footer-flex-list {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 10px !important;
+        width: 795px;
+    }
+
+    .footer-flex-list h6 {
+        font-size: 13px !important;
+        font-weight: 700 !important;
+        text-decoration: underline !important;
+        color: #777 !important;
+    }
+
+    .inner-footer-div ul li {
+        list-style: none !important;
+        height: 25px !important;
+        padding: 0px !important;
+    }
+
+    .inner-footer-div li a {
+        list-style: none !important;
+        font-size: 12px !important;
+        color: #666 !important;
+        padding: 0 0 5px 0 !important;
+        text-decoration: underline !important;
+    }
+
+    .inner-footer-div li a:hover {
+        text-decoration: underline !important;
+    }
+
+    .inner-footer-div ul {
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+</style>
+
+
+<script language="javascript" type="text/javascript">
+    function savedServerOffset(ts) {
+        ts = ts * 1000;
+        now = Date.now();
+        offset = now - ts;
+        return offset;
+    }
+
+    function formatTime(offset) {
+        ts = Date.now() - offset;
+        now = new Date(ts);
+        localtime = new Date();
+        hour = now.getHours();
+        min = now.getMinutes();
+        sec = now.getSeconds();
+
+        if (min <= 9) {
+            min = "0" + min;
+        }
+        if (sec <= 9) {
+            sec = "0" + sec;
+        }
+        if (hour > 12) {
+            hour = hour - 12;
+            add = " PM";
+        } else {
+            hour = hour;
+            add = " AM";
+        }
+        if (hour == 12) {
+            add = " PM";
+        }
+        if (hour == 00) {
+            hour = "12";
+        }
+
+        $('#server-time').html(((hour <= 9) ? "0" + hour : hour) + ":" + min + ":" + sec + add);
+
+        nextSec = (now.getTime() + 1000);
+
+        setTimeout("formatTime(" + offset + ")", 1000);
+    }
+
+    function getDtTimeZone() {
+        var rightNow = new Date();
+        var toDay = new Date(rightNow.getFullYear(), 0, 1, 0, 0, 0, 0);
+        var temp = toDay.toGMTString();
+        var date2 = new Date(temp.substring(0, temp.lastIndexOf(" ") - 1));
+        var stdTime = (toDay - date2) / (1000 * 60 * 60);
+        return stdTime;
+    }
+
+</script>
+<div class="footer-row">
+<p class="center-desc"><u>CodeChef is a non-profit competitive programming community</u></p>
+</div>
+<div class="footer-row flex-row-footer">
+    <div>
+        <ul class="horizontal-list">
+            <li><a href="/aboutus/">About CodeChef</a></li>
+            <div class="li-hr"></div>
+            <li><a href="/ceoscorner/">CEO's Corner</a></li>
+            <div class="li-hr"></div>
+            <li><a href="/contactus">Contact Us</a></li>
+        </ul>
+        <p>CodeChef uses SPOJ &copy; by <a href="https://www.sphere-research.com" target="_blank">Sphere Research
+                Labs</a><br>In order to report copyright violations of any kind, send in an email to <a
+                    href="mailto:copyright@codechef.com">copyright@codechef.com</a></p>
+    </div>
+
+    <div>
+        <div class="footer-uniq-div">The time now is: <span id="server-time"></span><br/>
+            <span>Your IP: <span>192.99.9.75</span></span>
+            <script language='javascript'>formatTime(savedServerOffset('1592937857'));</script>        </div>
+    </div>
+</div>
+<div class="footer-row">
+    <div class="para-div">
+        <article>
+            <h6><a href="/">CodeChef</a> - A Platform for Aspiring Programmers</h6>
+            <p>CodeChef was created as a platform to help programmers make it big in the world of
+                <strong>algorithms</strong>, <strong>computer programming</strong>, and <strong>programming
+                    contests</strong>. At CodeChef we work hard to revive the geek in you by hosting a <strong>programming
+                    contest</strong> at the start of the month and two smaller programming challenges at the middle and
+                end of the month. We also aim to have training sessions and discussions related to
+                <strong>algorithms</strong>, <strong>binary search</strong>, technicalities like <strong>array
+                    size</strong> and the likes. Apart from providing a platform for <strong>programming
+                    competitions</strong>, CodeChef also has various algorithm tutorials and forum discussions to help
+                those who are new to the world of <strong>computer programming</strong>.</p>
+        </article>
+
+        <article>
+            <h6><a href="/problems/easy">Practice Section</a> - A Place to hone your 'Computer Programming Skills'</h6>
+            <p>Try your hand at one of our many practice problems and submit your solution in the language of your
+                choice. Our <strong>programming contest</strong> judge accepts solutions in over 55+ programming
+                languages. Preparing for coding contests were never this much fun! Receive points, and move up through
+                the CodeChef ranks. Use our practice section to better prepare yourself for the multiple <strong>programming
+                    challenges</strong> that take place through-out the month on CodeChef.</p>
+        </article>
+
+        <article>
+            <h6><a href="/contests">Compete</a> - Monthly Programming Contests, Cook-off and Lunchtime</h6>
+            <p>Here is where you can show off your <strong>computer programming skills</strong>. Take part in our 10
+                days long monthly coding contest and the shorter format Cook-off and Lunchtime <strong>coding
+                    contests</strong>. Put yourself up for recognition and win great prizes. Our <strong>programming
+                    contests</strong> have prizes worth up to INR 20,000 (for Indian Community), $700 (for Global
+                Community) and lots more CodeChef goodies up for grabs.</p>
+        </article>
+    </div>
+</div>
+
+<div class="footer-row">
+    <div class="footer-flex-list">
+        <div class="inner-footer-div">
+            <h6>Programming Tools</h6>
+            <ul>
+                <li><a href="/ide">Online IDE</a></li>
+                <li><a href="/contests#future-contests">Upcoming Coding Contests</a></li>
+                <li><a href="/hostyourcontest">Contest Hosting</a></li>
+                <li><a href="/problemsetting">Problem Setting</a></li>
+                <li><a href="/wiki/tutorials">CodeChef Tutorials</a></li>
+                <li><a href="/wiki">CodeChef Wiki</a></li>
+            </ul>
+        </div>
+
+        <div class="inner-footer-div">
+            <h6>Practice Problems</h6>
+            <ul>
+                <li><a href="/problems/easy">Easy</a></li>
+                <li><a href="/problems/medium">Medium</a></li>
+                <li><a href="/problems/hard">Hard</a></li>
+                <li><a href="/problems/challenge">Challenge</a></li>
+                <li><a href="/problems/extcontest">Peer</a></li>
+                <li><a href="/problems/school">School</a></li>
+                <li><a href="/wiki/faq">FAQ's</a></li>
+            </ul>
+        </div>
+
+        <div class="inner-footer-div">
+            <h6>Initiatives</h6>
+            <ul>
+                <li><a href="/goforgold">Go for Gold</a></li>
+                <li><a href="/school">CodeChef for Schools</a></li>
+                <li><a href="/campus_chapter">Campus Chapters</a></li>
+                <li><a href="/corporates">CodeChef for Business</a></li>
+
+            </ul>
+        </div>
+
+        <div class="inner-footer-div">
+            <h6>Policy</h6>
+            <ul>
+                <li><a href="/terms">Terms of Service</a></li>
+                <li><a href="/privacy-policy">Privacy Policy</a></li>
+                <li><a href="/refund-policy">Refund Policy</a></li>
+                <li><a href="/codeofconduct">Code of Conduct</a></li>
+                <li><a href="/bug-bounty-program">Bug Bounty Program</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+<script type="text/javascript">
+    var _gaq = _gaq || [];
+    _gaq.push(['_setAccount', 'UA-53602-42']);
+    _gaq.push(['_trackPageview']);
+
+    (function () {
+        var ga = document.createElement('script');
+        ga.type = 'text/javascript';
+        ga.async = true;
+        ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+        var s = document.getElementsByTagName('script')[0];
+        s.parentNode.insertBefore(ga, s);
+    })();
+</script>
+
+<!-- Facebook Pixel Code -->
+<script>
+    !function (f, b, e, v, n, t, s) {
+        if (f.fbq) return;
+        n = f.fbq = function () {
+            n.callMethod ?
+                n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+        };
+        if (!f._fbq) f._fbq = n;
+        n.push = n;
+        n.loaded = !0;
+        n.version = '2.0';
+        n.queue = [];
+        t = b.createElement(e);
+        t.async = !0;
+        t.src = v;
+        s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '460995904241257');
+    fbq('track', 'PageView');
+
+</script>
+<noscript>
+    <img height="1" width="1" src="https://www.facebook.com/tr?id=460995904241257&ev=PageView
+   &noscript=1"/>
+</noscript>
+<!-- End Facebook Pixel Code -->
+
+<!-- Linkedin Code -->
+<script type="text/javascript">
+    _linkedin_data_partner_id = "93463";
+
+</script>
+<script type="text/javascript">
+    (function () {
+        var s = document.getElementsByTagName("script")[0];
+        var b = document.createElement("script");
+        b.type = "text/javascript";
+        b.async = true;
+        b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+        s.parentNode.insertBefore(b, s);
+    })();
+</script>
+<noscript><img height="1" width="1" style="display:none;" alt=""
+               src="../../../../_assets/50/50b30fd5f87c85fe5cba2635cb83316ca71250d7.gif"/></noscript>
+<!-- Linkedin Code End -->  </footer>
+    <script type="text/javascript">
+        _linkedin_data_partner_id = "93463";
+        </script><script type="text/javascript">
+        (function(){var s = document.getElementsByTagName("script")[0];
+        var b = document.createElement("script");
+        b.type = "text/javascript";b.async = true;
+        b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+        s.parentNode.insertBefore(b, s);})();
+        </script>
+        <noscript>
+        <img height="1" width="1" style="display:none;" alt="" src="../../../../_assets/50/50b30fd5f87c85fe5cba2635cb83316ca71250d7.gif" />
+        </noscript>
+        <script>
+    $(document).ready(function(){
+      var cookie_name = "i-love-cookies";
+      show_hide_cookie_notification(cookie_name);
+      $("#gdpr-i-love-cookies").click(function(){
+        cCookie(cookie_name,"yes",{expires:30,path:"/"});
+        show_hide_cookie_notification(cookie_name);
+      });
+
+      function show_hide_cookie_notification(cookie_name){
+        var value = cCookie(cookie_name);
+        if(value == "yes"){
+          $("#gdpr-cookie-notif").fadeOut();
+        }else{
+          $("#gdpr-cookie-notif").fadeIn();
+        }
+      }
+
+    });</script><div id="gdpr-cookie-notif" class="global--announcement" style="display: none;">
+    <div class="global--announcement__content">
+      <p>We use cookies to improve your experience and for analytical purposes.<br>Read our <a href="/privacy-policy">Privacy Policy</a> and <a href="/terms">Terms</a> to know more. You consent to our cookies if you continue to use our website.</p>
+    </div>
+    <div class="global--announcement__action">
+      <button id="gdpr-i-love-cookies" class="button grey tiny">Okay</button>
+    </div>
+  </div></body>
+</html>

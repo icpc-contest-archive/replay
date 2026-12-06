@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- baked by icpc-contest-archive/replay -->
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.codechef.com/GWR18ROL">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;
+color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9}
+#icpc-archive-banner a{color:#8fc1f0}</style>
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta property='og:title' content='CodeChef Contest - GWR18ROL' />
+<meta name='twitter:title' content='CodeChef Contest - GWR18ROL' />
+<meta name='twitter:site' content='www.codechef.com' />
+<meta name='twitter:card' content='summary_large_image' />
+<meta property='og:image' content='https://www.codechef.com/sites/default/files/uploads/landing_page_banners/banner-compete.jpg' />
+<meta name='twitter:image' content='https://www.codechef.com/sites/default/files/uploads/landing_page_banners/banner-compete.jpg' />
+<meta property='og:description' content='ICPC Asia: Gwalior-Pune Onsite Replay Contest 2018' />
+<meta name='twitter:description' content='ICPC Asia: Gwalior-Pune Onsite Replay Contest 2018' />
+<meta property='og:url' content='https://www.codechef.com/GWR18ROL' />  <!-- Errorception -->
+        <script>
+            (function(_,e,rr,s){_errs=[s];var c=_.onerror;_.onerror=function(){var a=arguments;_errs.push(a);
+              c&&c.apply(this,a)};var b=function(){var c=e.createElement(rr),b=e.getElementsByTagName(rr)[0];
+                c.src="//beacon.errorception.com/"+s+".js";c.async=!0;b.parentNode.insertBefore(c,b)};
+                _.addEventListener?_.addEventListener("load",b,!1):_.attachEvent("onload",b)})
+            (window,document,"script","4e7c8fce06a9ab05530008e5");
+          </script>
+          <!--End Errorception -->
+<!-- Google Tag Manager -->
+        <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-TV5X2M');</script>
+        <!-- End Google Tag Manager -->
+<!-- Facebook Pixel Code -->
+            <script>
+            !function(f,b,e,v,n,t,s)
+            {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+            n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+            if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+            n.queue=[];t=b.createElement(e);t.async=!0;
+            t.src=v;s=b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t,s)}(window,document,'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+             fbq('init', '2444182835820350'); 
+            fbq('track', 'PageView');
+            </script>
+            <noscript>
+             <img height="1" width="1" 
+            src="https://www.facebook.com/tr?id=2444182835820350&ev=PageView
+            &noscript=1"/>
+            </noscript>
+            <!-- End Facebook Pixel Code -->  <link rel="dns-prefetch" href="//codechef_shared.s3.amazonaws.com" />
+  <link rel="dns-prefetch" href="//beacon.errorception.com" />
+  <link rel="dns-prefetch" href="//static.ak.facebook.com" />
+  <link rel="dns-prefetch" href="//fbcdn-profile-a.akamaihd.net" />
+
+
+  <script type="text/javascript">var _sf_startpt = (new Date()).getTime()</script>
+  <title>ICPC Asia: Gwalior-Pune Onsite Replay Contest 2018 | CodeChef</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="keywords" content="programming, language, algorithm, contest, contester, Java, C#, Pascal, C, C++, python, ruby, caml, ocaml, perl, haskell, lisp, prolog, fortran, assembler, asembler, functional, online, judge, problem, problemset, ACM" />
+<link rel="shortcut icon" href="../../../../_assets/6d/6dce5aec4239c190c97bb6fbaf76ac24b0d8119a.ico" type="image/x-icon" />
+  <link type="text/css" rel="stylesheet" media="all" href="https://www.codechef.com/sites/default/files/css/css_c55cdfc5315121ee47b93275b6ee2fee.css" />
+  <link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/90/90c13459563b681a0e6976d522db70cd6e7e1db1.css" />
+  <script type="text/javascript" src="/sites/all/modules/jquery_update/replace/jquery.min.js?F"></script>
+<script type="text/javascript" src="/misc/drupal.js?F"></script>
+<script type="text/javascript" src="/misc/jquery-popup-overlay/popupoverlay.js?F"></script>
+<script type="text/javascript" src="/em/libs/cryptojs/aes.js?F"></script>
+<script type="text/javascript" src="/em/libs/common/common.js?F"></script>
+<script type="text/javascript" src="/sites/all/modules/codechef_common_functions/js/localStorage.js?F"></script>
+<script type="text/javascript" src="/sites/all/modules/codechef_common_functions/js/keybinding.js?F"></script>
+<script type="text/javascript" src="/sites/all/modules/codechef_common_functions/js/codechefGenericModal.js?F"></script>
+<script type="text/javascript" src="/sites/all/modules/codechef_common_functions/codechef_common_functions.js?F"></script>
+<script type="text/javascript" src="/sites/all/modules/codechef_todo/js/todo_notification.js?F"></script>
+<script type="text/javascript" src="/sites/all/modules/fbmod/js/fb_sdk.js?F"></script>
+<script type="text/javascript" src="/sites/all/modules/nice_menus/nice_menus.js?F"></script>
+<script type="text/javascript" src="/sites/all/modules/tableofcontents/jquery.scrollTo-min.js?F"></script>
+<script type="text/javascript" src="/sites/all/modules/tableofcontents/jquery.localscroll-min.js?F"></script>
+<script type="text/javascript" src="/sites/all/modules/tableofcontents/tableofcontents.js?F"></script>
+<script type="text/javascript" src="/misc/common.js?F"></script>
+<script type="text/javascript" src="/sites/all/modules/contest_page/js/contest_page.js?F"></script>
+<script type="text/javascript" src="/misc/jquery1.7.js?F"></script>
+<script type="text/javascript" src="/misc/jquery-ui-1.10.0/js/jquery-ui-1.10.0.custom.min.js?F"></script>
+<script type="text/javascript" src="/sites/all/modules/problem_status/problemstatus.js?F"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, {"basePath":"\/","username":null});
+//--><!]]>
+</script>
+  <link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/a6/a614a8270419feaec09b6263e89b4d4df7af5f05.css" />
+  <script type="text/javascript" src="/misc/jquery.growl.js"></script>
+</head>
+<body  class="sidebar-right">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b>
+ archived copy of <a href="https://www.codechef.com/GWR18ROL">https://www.codechef.com/GWR18ROL (2019-10-13 22:22)</a> (Wayback snapshot 2019-10-13 22:22; fetched 2026-11-02)  catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/gwalior-pune-2018.html">gwalior-pune-2018</a>  <a href="https://web.archive.org/web/20191013222259/https://www.codechef.com/GWR18ROL">wayback</a>  <a href="https://www.codechef.com/GWR18ROL">live</a></div>
+
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="865c0c0b4ab0e063e5caa3387c1a8741" 865c0c0b4ab0e063e5caa3387c1a8741="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("865c0c0b4ab0e063e5caa3387c1a8741"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("0");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="fe0a229e419d46583ea2b11f3370bd44" fe0a229e419d46583ea2b11f3370bd44="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("fe0a229e419d46583ea2b11f3370bd44"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("1");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="865c0c0b4ab0e063e5caa3387c1a8741" 865c0c0b4ab0e063e5caa3387c1a8741="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("865c0c0b4ab0e063e5caa3387c1a8741"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("2");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="9a8875e2fcac7ad5a6b2a5a099d08621" 9a8875e2fcac7ad5a6b2a5a099d08621="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("9a8875e2fcac7ad5a6b2a5a099d08621"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("3");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="865c0c0b4ab0e063e5caa3387c1a8741" 865c0c0b4ab0e063e5caa3387c1a8741="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("865c0c0b4ab0e063e5caa3387c1a8741"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("4");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="865c0c0b4ab0e063e5caa3387c1a8741" 865c0c0b4ab0e063e5caa3387c1a8741="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("865c0c0b4ab0e063e5caa3387c1a8741"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("5");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="fe0a229e419d46583ea2b11f3370bd44" fe0a229e419d46583ea2b11f3370bd44="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("fe0a229e419d46583ea2b11f3370bd44"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("6");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="9a8875e2fcac7ad5a6b2a5a099d08621" 9a8875e2fcac7ad5a6b2a5a099d08621="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("9a8875e2fcac7ad5a6b2a5a099d08621"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("7");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="865c0c0b4ab0e063e5caa3387c1a8741" 865c0c0b4ab0e063e5caa3387c1a8741="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("865c0c0b4ab0e063e5caa3387c1a8741"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("8");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="9a8875e2fcac7ad5a6b2a5a099d08621" 9a8875e2fcac7ad5a6b2a5a099d08621="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("9a8875e2fcac7ad5a6b2a5a099d08621"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("9");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="865c0c0b4ab0e063e5caa3387c1a8741" 865c0c0b4ab0e063e5caa3387c1a8741="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("865c0c0b4ab0e063e5caa3387c1a8741"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("10");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="fe0a229e419d46583ea2b11f3370bd44" fe0a229e419d46583ea2b11f3370bd44="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("fe0a229e419d46583ea2b11f3370bd44"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("11");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="fe0a229e419d46583ea2b11f3370bd44" fe0a229e419d46583ea2b11f3370bd44="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("fe0a229e419d46583ea2b11f3370bd44"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("12");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="fe0a229e419d46583ea2b11f3370bd44" fe0a229e419d46583ea2b11f3370bd44="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("fe0a229e419d46583ea2b11f3370bd44"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("13");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="9a8875e2fcac7ad5a6b2a5a099d08621" 9a8875e2fcac7ad5a6b2a5a099d08621="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("9a8875e2fcac7ad5a6b2a5a099d08621"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("14");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="865c0c0b4ab0e063e5caa3387c1a8741" 865c0c0b4ab0e063e5caa3387c1a8741="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("865c0c0b4ab0e063e5caa3387c1a8741"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("15");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="fe0a229e419d46583ea2b11f3370bd44" fe0a229e419d46583ea2b11f3370bd44="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("fe0a229e419d46583ea2b11f3370bd44"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("16");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="9a8875e2fcac7ad5a6b2a5a099d08621" 9a8875e2fcac7ad5a6b2a5a099d08621="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("9a8875e2fcac7ad5a6b2a5a099d08621"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("17");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="865c0c0b4ab0e063e5caa3387c1a8741" 865c0c0b4ab0e063e5caa3387c1a8741="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("865c0c0b4ab0e063e5caa3387c1a8741"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("18");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="fe0a229e419d46583ea2b11f3370bd44" fe0a229e419d46583ea2b11f3370bd44="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("fe0a229e419d46583ea2b11f3370bd44"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("19");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="d41d8cd98f00b204e9800998ecf8427e" d41d8cd98f00b204e9800998ecf8427e="09c487742f136ef65de475b590512c7c"></div> <script id="74be16979710d4c4e7c6647856088456"> (function() { var element = document.getElementById("d41d8cd98f00b204e9800998ecf8427e"); window.csrfToken = element.getAttribute("d41d8cd98f00b204e9800998ecf8427e");	element.parentNode.removeChild(element);var current = document.getElementById("74be16979710d4c4e7c6647856088456");current.parentNode.removeChild(current);})(); </script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="865c0c0b4ab0e063e5caa3387c1a8741" 865c0c0b4ab0e063e5caa3387c1a8741="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("865c0c0b4ab0e063e5caa3387c1a8741"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("21");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="9a8875e2fcac7ad5a6b2a5a099d08621" 9a8875e2fcac7ad5a6b2a5a099d08621="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("9a8875e2fcac7ad5a6b2a5a099d08621"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("22");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="fe0a229e419d46583ea2b11f3370bd44" fe0a229e419d46583ea2b11f3370bd44="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("fe0a229e419d46583ea2b11f3370bd44"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("23");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="9a8875e2fcac7ad5a6b2a5a099d08621" 9a8875e2fcac7ad5a6b2a5a099d08621="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("9a8875e2fcac7ad5a6b2a5a099d08621"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("24");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="fe0a229e419d46583ea2b11f3370bd44" fe0a229e419d46583ea2b11f3370bd44="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("fe0a229e419d46583ea2b11f3370bd44"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("25");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="fe0a229e419d46583ea2b11f3370bd44" fe0a229e419d46583ea2b11f3370bd44="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("fe0a229e419d46583ea2b11f3370bd44"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("26");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="9a8875e2fcac7ad5a6b2a5a099d08621" 9a8875e2fcac7ad5a6b2a5a099d08621="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("9a8875e2fcac7ad5a6b2a5a099d08621"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("27");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="865c0c0b4ab0e063e5caa3387c1a8741" 865c0c0b4ab0e063e5caa3387c1a8741="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("865c0c0b4ab0e063e5caa3387c1a8741"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("28");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="fe0a229e419d46583ea2b11f3370bd44" fe0a229e419d46583ea2b11f3370bd44="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("fe0a229e419d46583ea2b11f3370bd44"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("29");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="fe0a229e419d46583ea2b11f3370bd44" fe0a229e419d46583ea2b11f3370bd44="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("fe0a229e419d46583ea2b11f3370bd44"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("30");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="865c0c0b4ab0e063e5caa3387c1a8741" 865c0c0b4ab0e063e5caa3387c1a8741="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("865c0c0b4ab0e063e5caa3387c1a8741"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("31");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="865c0c0b4ab0e063e5caa3387c1a8741" 865c0c0b4ab0e063e5caa3387c1a8741="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("865c0c0b4ab0e063e5caa3387c1a8741"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("32");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="865c0c0b4ab0e063e5caa3387c1a8741" 865c0c0b4ab0e063e5caa3387c1a8741="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("865c0c0b4ab0e063e5caa3387c1a8741"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("33");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="9a8875e2fcac7ad5a6b2a5a099d08621" 9a8875e2fcac7ad5a6b2a5a099d08621="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("9a8875e2fcac7ad5a6b2a5a099d08621"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("34");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="fe0a229e419d46583ea2b11f3370bd44" fe0a229e419d46583ea2b11f3370bd44="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("fe0a229e419d46583ea2b11f3370bd44"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("35");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="fe0a229e419d46583ea2b11f3370bd44" fe0a229e419d46583ea2b11f3370bd44="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("fe0a229e419d46583ea2b11f3370bd44"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("36");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="fe0a229e419d46583ea2b11f3370bd44" fe0a229e419d46583ea2b11f3370bd44="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("fe0a229e419d46583ea2b11f3370bd44"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("37");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="865c0c0b4ab0e063e5caa3387c1a8741" 865c0c0b4ab0e063e5caa3387c1a8741="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("865c0c0b4ab0e063e5caa3387c1a8741"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("38");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="865c0c0b4ab0e063e5caa3387c1a8741" 865c0c0b4ab0e063e5caa3387c1a8741="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("865c0c0b4ab0e063e5caa3387c1a8741"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("39");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="865c0c0b4ab0e063e5caa3387c1a8741" 865c0c0b4ab0e063e5caa3387c1a8741="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("865c0c0b4ab0e063e5caa3387c1a8741"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("40");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="865c0c0b4ab0e063e5caa3387c1a8741" 865c0c0b4ab0e063e5caa3387c1a8741="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("865c0c0b4ab0e063e5caa3387c1a8741"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("41");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="fe0a229e419d46583ea2b11f3370bd44" fe0a229e419d46583ea2b11f3370bd44="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("fe0a229e419d46583ea2b11f3370bd44"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("42");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="865c0c0b4ab0e063e5caa3387c1a8741" 865c0c0b4ab0e063e5caa3387c1a8741="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("865c0c0b4ab0e063e5caa3387c1a8741"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("43");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="fe0a229e419d46583ea2b11f3370bd44" fe0a229e419d46583ea2b11f3370bd44="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("fe0a229e419d46583ea2b11f3370bd44"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("44");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="fe0a229e419d46583ea2b11f3370bd44" fe0a229e419d46583ea2b11f3370bd44="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("fe0a229e419d46583ea2b11f3370bd44"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("45");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="fe0a229e419d46583ea2b11f3370bd44" fe0a229e419d46583ea2b11f3370bd44="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("fe0a229e419d46583ea2b11f3370bd44"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("46");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div style="display:none;" id="865c0c0b4ab0e063e5caa3387c1a8741" 865c0c0b4ab0e063e5caa3387c1a8741="a276560884088be31d74b5639ea95e90"> </div> <script> '(function() { var element = document.getElementById("865c0c0b4ab0e063e5caa3387c1a8741"); window.csrfToken; element.parentNode.removeChild(element);var current = document.getElementById("47");})()';</script></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+<!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TV5X2M"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->    <center>
+    <div class="header-container">
+      <div id="header" class="wrapper">
+        <div class="inner-wrapper">
+          <!-- Header -->
+          <div id="logo-floater" class="cols-2">
+            <a href="/" title=""><img src="../../../../_assets/6a/6a2c767cbd20109990e8dde8b07df57d90720630.png" alt="CodeChef is a non-commercial competitive programming community" id="logo" /><span></span></a>          </div>
+                    <div class="cols-2">
+            <div id="custom-login">
+              <!--Hello <strong>Admin</strong>, Check your <strong><a href="">Account</a></strong> or <a href="/logout">Log Out</a>-->
+              <div id="user-bar"><form action="/GWR18ROL"  accept-charset="UTF-8" method="post" id="new-login-form">
+<div><div class="form-item" id="edit-name-wrapper">
+ <label for="edit-name">Username: <span class="form-required" title="This field is required.">*</span></label>
+ <input type="text" maxlength="60" name="name" id="edit-name" size="60" value="" class="form-text required new-input" placeholder="Username" tabIndex="1" />
+</div>
+<div class="form-item" id="edit-pass-wrapper">
+ <label for="edit-pass">Password: <span class="form-required" title="This field is required.">*</span></label>
+ <input type="password" name="pass" id="edit-pass"  maxlength="128"  size="60"  class="form-text required new-input" placeholder="Password" tabIndex="2" />
+</div>
+<input type="hidden" name="csrfToken" id="edit-csrfToken" value="09c487742f136ef65de475b590512c7c"  />
+<a href="/user/password" tabIndex="4">Forgot Password</a><input type="hidden" name="form_build_id" id="form-YTFdNH95iZdnGguqmQDtLM62XC_XaA39yQqodS_nMWs" value="form-YTFdNH95iZdnGguqmQDtLM62XC_XaA39yQqodS_nMWs"  />
+<input type="hidden" name="form_id" id="edit-new-login-form" value="new_login_form"  />
+<input type="submit" name="op" id="edit-submit" value="Login"  class="form-submit btn new-input-button" tabIndex="3" />
+
+</div></form>
+</div><div id="facebook-login"><script type="text/javascript">
+    String.prototype.capitalize = function() {
+        return this.charAt(0).toUpperCase() + this.slice(1);
+    };
+
+    disconnectOauth = function (event, account){
+        if(event!=undefined)
+        {
+            event.preventDefault();
+        }
+        var r = confirm("Are you sure you want to disconnect "+account.capitalize()+" account?");
+        if (r == true) {
+            clearUserCache();
+            $.ajax({url:'/OAuth/'+account,
+                type:'DELETE',
+                success:function(){
+                    window.location.reload();
+                },
+                error:function(){
+                    invokeGenericModal({message:"Couldn't complete your request. Please try again.",id:account+'-error-message'});
+                }
+            });
+        }
+    };
+</script>
+<div id="oauth-buttons" class="oauth-buttons-header">
+    <li><a class='icon-social oauth_button oauth_button-small connect' title='Signup/Login with Google' id='button_google' onclick = "clearUserCache(); window.location='/OAuth/google?state=initiate';"></a></li><li><a class='icon-social oauth_button oauth_button-small connect' title='Signup/Login with Github' id='button_github' onclick = "clearUserCache(); window.location='/OAuth/github?state=initiate';"></a></li><li><a class='icon-social oauth_button oauth_button-small connect' title='Signup/Login with Facebook' id='button_facebook' onclick = "clearUserCache(); window.location='/fb/auth?src=GWR18ROL';"></a></li></div></div><div class='signup'><a href='/signup' class='new-input-button btn'>New User</a></div>                          </div>
+
+            <div id="block-nice_menus-1" class="block block-nice_menus block-header">
+  <div class="content">
+    <h2><span class="nice-menu-hide-title">Site Navigation</span></h2>    <ul class="nice-menu nice-menu-down" id="nice-menu-1"><li id="menu-302" class="menuparent menu-path-problems-school"><a href="/problems/school" title="">PRACTICE</a><ul><li id="menu-5215" class="menu-path-ide"><a href="/ide" title="">Code, Compile &amp; Run</a></li>
+<li id="menu-2602" class="menu-path-problems-school"><a href="/problems/school" title="">Beginner</a></li>
+<li id="menu-303" class="menu-path-problems-easy"><a href="/problems/easy" title="">Easy</a></li>
+<li id="menu-304" class="menu-path-problems-medium"><a href="/problems/medium" title="">Medium</a></li>
+<li id="menu-305" class="menu-path-problems-hard"><a href="/problems/hard" title="">Hard</a></li>
+<li id="menu-1819" class="menu-path-problems-challenge"><a href="/problems/challenge" title="">Challenge</a></li>
+<li id="menu-1376" class="menu-path-problems-extcontest"><a href="/problems/extcontest" title="">Peer</a></li>
+</ul>
+</li>
+<li id="menu-309" class="menuparent menu-path-contests"><a href="/contests" title="">COMPETE</a><ul><li id="menu-2203" class="menu-path-www.codechef.com-contests"><a href="http://www.codechef.com/contests" title="">All Contests</a></li>
+<li id="menu-5225" class="menu-path-https--www.codechef.com-OCT19utm_sourcewebsiteutm_mediumcompete_navutm_campaignoct19"><a href="https://www.codechef.com/OCT19?utm_source=website&amp;utm_medium=compete_nav&amp;utm_campaign=oct19" title="">October Challenge 2019</a></li>
+<li id="menu-7494" class="menu-path-https--www.codechef.com-ZCOPRACutm_sourcewebsiteutm_mediumcompete_navutm_campaignzcoprac"><a href="https://www.codechef.com/ZCOPRAC?utm_source=website&amp;utm_medium=compete_nav&amp;utm_campaign=zcoprac" title="">ZCO Practice Contest</a></li>
+<li id="menu-5679" class="menu-path-https--www.codechef.com-COOK111utm_sourcewebsiteutm_mediumcompete_navutm_campaigncook111"><a href="https://www.codechef.com/COOK111?utm_source=website&amp;utm_medium=compete_nav&amp;utm_campaign=cook111" title="">October Cook-Off 2019</a></li>
+<li id="menu-5224" class="menu-path-https--www.codechef.com-LTIME76utm_sourcewebsiteutm_mediumhomepageutm_campaigncompete"><a href="https://www.codechef.com/LTIME76?utm_source=website&amp;utm_medium=homepage&amp;utm_campaign=compete" title="">September Lunchtime 2019</a></li>
+</ul>
+</li>
+<li id="menu-138" class="menuparent menu-path-discuss.codechef.com-"><a href="http://discuss.codechef.com/" title="">DISCUSS</a><ul><li id="menu-139" class="menu-path-discuss.codechef.com-"><a href="http://discuss.codechef.com/" title="">Forums</a></li>
+<li id="menu-140" class="menu-path-blog.codechef.com-"><a href="http://blog.codechef.com/" title="">Blog</a></li>
+<li id="menu-920" class="menu-path-wiki-"><a href="/wiki/" title="">Wiki</a></li>
+<li id="menu-2202" class="menu-path-https--www.facebook.com-CodeChef"><a href="https://www.facebook.com/CodeChef" title="">Facebook</a></li>
+<li id="menu-141" class="menu-path-www.twitter.com-codechef"><a href="http://www.twitter.com/codechef" title="">Twitter</a></li>
+</ul>
+</li>
+<li id="menu-143" class="menuparent menu-path-node-124098"><a href="/community" title="">COMMUNITY</a><ul><li id="menu-650" class="menu-path-https--www.codechef.com-certification-data-structures-and-algorithms"><a href="https://www.codechef.com/certification/data-structures-and-algorithms" title="">Certification</a></li>
+<li id="menu-146" class="menu-path-https--www.codechef.com-corporates"><a href="https://www.codechef.com/corporates" title="">CodeChef for Corporates</a></li>
+<li id="menu-6030" class="menu-path-https--goodies.codechef.com-"><a href="https://goodies.codechef.com/" title="">Goodies Website</a></li>
+<li id="menu-5866" class="menu-path-https--www.codechef.com-snackdown"><a href="https://www.codechef.com/snackdown" title="">SnackDown 2019</a></li>
+<li id="menu-5741" class="menu-path-www.codechef.com-school"><a href="http://www.codechef.com/school" title="">CodeChef for Schools</a></li>
+<li id="menu-733" class="menu-path-www.codechef.com-hostyourcontest"><a href="http://www.codechef.com/hostyourcontest" title="Hosting Contest on CodeChef">Host your Contest</a></li>
+<li id="menu-2310" class="menu-path-www.codechef.com-goforgold"><a href="http://www.codechef.com/goforgold" title="">Go for Gold</a></li>
+<li id="menu-3830" class="menu-path-www.codechef.com-campus_chapter-about"><a href="http://www.codechef.com/campus_chapter/about" title="">Campus Chapter</a></li>
+</ul>
+</li>
+<li id="menu-147" class="menuparent menu-path-node-3"><a href="/help" title="">HELP</a><ul><li id="menu-5824" class="menu-path-node-6587475"><a href="/ratings" title="">Rating Mechanism</a></li>
+<li id="menu-6689" class="menu-path-node-9690576"><a href="/ratings/divisions" title="Rating Divisions">Rating Divisions</a></li>
+<li id="menu-643" class="menu-path-www.codechef.com-wiki-faq"><a href="http://www.codechef.com/wiki/faq" title="">Frequently Asked Questions</a></li>
+<li id="menu-5813" class="menu-path-ratings-all"><a href="/ratings/all" title="">CodeChef Rating (All)</a></li>
+<li id="menu-5815" class="menu-path-ratings-all-school"><a href="/ratings/all-school" title="">CodeChef Rating (Junior)</a></li>
+<li id="menu-710" class="menu-path-www.codechef.com-wiki-faq-problem-setters"><a href="http://www.codechef.com/wiki/faq-problem-setters" title="">FAQ for problem setters</a></li>
+<li id="menu-1389" class="menu-path-www.codechef.com-problemsetting"><a href="http://www.codechef.com/problemsetting" title="Codechef Problem Creation">Problem Setting</a></li>
+<li id="menu-850" class="menu-path-www.codechef.com-wiki-tutorials"><a href="http://www.codechef.com/wiki/tutorials" title="">Tutorials</a></li>
+<li id="menu-1820" class="menu-path-node-503865"><a href="/event-calendar" title="Event Calendar">Event Calendar</a></li>
+<li id="menu-2372" class="menu-path-discuss.codechef.com-top-users-"><a href="http://discuss.codechef.com/top/users/" title="">Top Contributors on Discuss</a></li>
+</ul>
+</li>
+<li id="menu-5681" class="menuparent menu-path-node-6479484"><a href="/aboutus" title="">ABOUT</a><ul><li id="menu-151" class="menu-path-www.codechef.com-aboutus"><a href="http://www.codechef.com/aboutus" title="">About CodeChef</a></li>
+<li id="menu-709" class="menu-path-node-157470"><a href="/ceoscorner" title="CEO&#039;s Corner">CEO&#039;s Corner</a></li>
+<li id="menu-152" class="menu-path-www.directi.com-"><a href="http://www.directi.com/" title="">About Directi</a></li>
+<li id="menu-9149" class="menu-path-https--www.codechef.com-careers"><a href="https://www.codechef.com/careers" title="">Careers</a></li>
+<li id="menu-708" class="menu-path-node-157468"><a href="/press" title="Press Room">Press Room</a></li>
+<li id="menu-1858" class="menu-path-www.codechef.com-contactus"><a href="http://www.codechef.com/contactus" title="">Contact Us</a></li>
+</ul>
+</li>
+</ul>
+  </div>
+</div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <!-- /HEADER -->
+    <center>
+      <!-- BEGIN: CONTENT -->
+      <table cellspacing="0" cellpadding="10" id="maintable" class="maintable">
+        <tr>
+          <td class="content" width="99%">
+            <div class="wrapper" id="content-regions">
+              <div class="inner-wrapper rounded-cr-body">
+                <div class="rounded-cr-header">
+                  <div class="rounded-cr-footer">
+                    <div id="breadcrumb"><div class="breadcrumb"><a href="/">Home</a>&nbsp;&raquo;&nbsp;<a href="/contests/">Compete</a>&nbsp;&raquo;&nbsp;ICPC Asia: Gwalior-Pune Onsite Replay Contest 2018</div></div>
+                                        <div id="primary-content" class="cols-2">
+                      <form id="filter" name="filter" action=""method="GET">
+           <input id="sort_by" name="sort_by" type="hidden" value="All">
+           <input id="sorting_order" name="sorting_order" type="hidden" value="">
+           </form><div class="content-spacer">
+            <img width="602px" height="287px" class="content-wrapper-header" alt="Try your hand at one of the practice
+                 problems, and submit your solution in the language of your choice
+                 (our judge accepts solutions in over 35+ languages). Receive points,
+                 and move up through the CodeChef ranks. Get better, and better prepare
+                 yourself for the competitions" src="../../../../_assets/72/7289fa3731c3b04eb0a228ed3e9dad39e4e04d0a.jpg" />
+            <div class="content-wrapper">
+<div class="">
+    <table class="dataTable" width="100%">
+        <thead>
+        <tr>
+            <th align="center" style="width:60%;" ><a href="javascript: sorting('Name','asc')" style="color:white; text-decoration:underline;">Name</a></th><th align="center" style="width:20%" ><a href="javascript: sorting('Code','asc')" style="color:white; text-decoration:underline;">Code</a></th><th align="center" style="width:10%;" ><a href="javascript: sorting('SuccessfulSubmission','desc')" style="color:white; text-decoration:underline;">Successful Submission</a></th><th align="center" style="width:10%;" ><a href="javascript: sorting('Accuracy','asc')" style="color:white; text-decoration:underline;">Accuracy</a></th>        </tr>
+        </thead>
+        <tbody>
+            <tr class="problemrow"><td ><div class="problemname">
+                            <a href="/GWR18ROL/problems/LIFELTD">
+                                <b>Life Limited</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >LIFELTD</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">389</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/GWR18ROL/status/LIFELTD">57.73</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/GWR18ROL/problems/CAPTBIRD">
+                                <b>Capturing Bird in A Camera</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >CAPTBIRD</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">95</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/GWR18ROL/status/CAPTBIRD">38.78</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/GWR18ROL/problems/EOSUBSEQ">
+                                <b>Even Odd subsequences</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >EOSUBSEQ</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">85</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/GWR18ROL/status/EOSUBSEQ">41.06</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/GWR18ROL/problems/PREFNUM">
+                                <b>Prefix Numbers</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >PREFNUM</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">73</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/GWR18ROL/status/PREFNUM">8.73</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/GWR18ROL/problems/WALKTREE">
+                                <b>Not So Random Walks</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >WALKTREE</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">41</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/GWR18ROL/status/WALKTREE">56.76</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/GWR18ROL/problems/THSTRS">
+                                <b>Three Strings</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >THSTRS</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">36</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/GWR18ROL/status/THSTRS">17.05</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/GWR18ROL/problems/AUTOCARS">
+                                <b>Autonomous Cars</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >AUTOCARS</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">24</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/GWR18ROL/status/AUTOCARS">32.05</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/GWR18ROL/problems/SIRUSERI">
+                                <b>Siruseri Gerrymandering</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >SIRUSERI</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">20</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/GWR18ROL/status/SIRUSERI">47.62</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/GWR18ROL/problems/GAMOFNUM">
+                                <b>Game of numbers</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >GAMOFNUM</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">14</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/GWR18ROL/status/GAMOFNUM">19.44</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/GWR18ROL/problems/POLYSTR">
+                                <b>Polygon and String</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >POLYSTR</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">5</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/GWR18ROL/status/POLYSTR">35.71</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/GWR18ROL/problems/NGONS">
+                                <b>Flipping Polygons</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >NGONS</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">4</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/GWR18ROL/status/NGONS">22.22</a></td></tr>        </tbody>
+    </table>
+    <br /> <div class="social-button-container" style="padding:5px 5px 20px 2px;">
+    <div class="social-button-label"><b>Liked the Contest? Hit Like Button below.</b></div>
+    <div class="social-button">
+        <!-- Facebook Social Plugin -->
+        <div class="fb-like" data-href="https://www.codechef.com/GWR18ROL" data-width="370px" data-layout="standard" data-action="like" data-show-faces="true" data-share="true"></div>
+    </div>
+    <div class="clearfix"></div>
+</div>
+<p><strong class="rules-heading">About the Contest:</strong></p>
+<div class="rules-body">
+<ul>
+<li><strong>Organiser: </strong>ACM ICPC Asia regionals Gwalior site<br />This contest is the replay contest of ACM ICPC Asia: Gwalior-Pune&nbsp;Site Onsite Contest 2018.</li>
+</ul>
+</div>
+<p><strong class="rules-heading">Contest Details:</strong></p>
+<div class="rules-body">
+<ul>
+<li><strong>Duration: </strong>5 hours</li>
+<li><strong>Start time: </strong>18th December 2018, 19:00 hrs IST</li>
+<li><strong>End time: </strong>18th December 2018, 00:00 hrs IST</li>
+</ul>
+</div>
+<p><strong class="rules-heading">Eligibility Criteria: </strong><span class="rules-heading">Anyone with a knack for Programming :)</span></p>
+<div class="rules-body">
+<p>Our contests are open to all the programmers across the globe. However, all the participants are expected to abide to <a href="http://discuss.codechef.com/questions/18662/does-codechef-have-any-code-of-conduct" target="_blank">CodeChef Code Of Conduct.</a></p>
+</div>
+<p><strong class="rules-heading">Rules and Regulations:</strong></p>
+<ul>
+<li>Allowed languages are C, C ++, JAVA and PYTHON.</li>
+<li>Please do not discuss strategy, suggestions or tips in the comments during a live contest. Posting questions clarifying the problem statement is ok. If you are unsure, email us.</li>
+<li>Discussing CodeChef's problems or any aspect of problem, on any other platform on web, on identification, could lead to disabling of respective account and banning from the community.</li>
+<li>Please contact <a href="https://mce_host/contact feedback@codechef.com" target="_blank">feedback@codechef.com</a> for any queries during the contest.</li>
+<li>Note: The contest ranks will freeze 60 mins (1 hour) before the contest ends.</li>
+</ul>
+<p><strong class="rules-heading">Judging Criteria:</strong></p>
+<ul>
+<li>You will receive one point for solving a problem (passing all test cases - no partial credit), regardless of the level of difficulty of that problem.</li>
+<li>Teams are ranked according to the most problems solved. Ties will be broken by the total time for each team in ascending order of time.</li>
+<li>The total time is the sum of the time consumed for each problem solved. The time consumed for a solved problem is the time elapsed from the beginning of the contest to the submittal of the first accepted run plus 20 penalty minutes for every previously rejected run for that problem. There is no time consumed for a problem that is not solved.</li>
+<li>Compilation error will not count towards the penalty.</li>
+<li>Each program will be tested based on our critical test data. However output and input should be exactly as specified in the samples provided.</li>
+<li>The decision of the organizers in declaring the results will be final. No queries in this regard will be entertained.</li>
+<li>Any participant found to be indulging in any form of malpractice will be immediately disqualified.</li>
+</ul>
+<div><strong>Note: You can now "Code, Compile, and Run" your codes on our newly launched <a href="../ide" target="_blank">Online IDE</a>.</strong><br />However, if you are using any other online development environment, make sure that other contestants don't have access to your code. As a contestant, you are responsible for making sure others don't access the code that you submit. If you use Ideone, make sure to mark your submission "private" (not secret)".</div></div></div></div><div id="block-contest_moderation-0" class="block block-contest_moderation">
+  <div class="r1 t"></div><div class="r2"></div><div class="r3"></div><div class="r4"></div><div class="r5"></div>
+  <div class="content">
+    <h3>Announcements</h3>    <div id='announce_content'>
+    <p><b>20th Dec 1:40 PM IST</b>: In the problem NGONS, there was a mistake  in the testdata. This was realized only hours after the end of the  contest. Upon rejuding with the correct testdata, 3 teams in the actual contest get AC and some in the Replay contest as well. The  other teams are unaffected, apart from some teams' rank dropping by 1.  We are in touch with the 3 teams who were affected during the live contest. This error is deeply  regretted.</p></div>
+
+<script type="text/javascript">
+(function(){
+	function refresh_announce() {
+	$.ajax({
+	  type: "GET",
+	  url: "/get/announcements/GWR18ROL",
+	  success: function (data) {
+			$("#announce_content").html(data);
+	  }
+	});
+	}
+	setInterval(refresh_announce,'120000');        
+})();
+</script>  </div>
+  <div class="r5"></div><div class="r4"></div><div class="r3"></div><div class="r2"></div><div class="r1 b"></div>
+</div>
+                    </div>
+                    <div id="sidebar-content" class="cols-2">
+                      <div class="content-spacer">
+                        
+    <div class="rounded-block" style="margin-bottom: 15px;">
+      <div class="rounded-b-header">
+       <div class="rounded-b-footer"><h3 align="center">CONTEST ENDED.</h3></div>
+     </div>
+   </div><div class="rounded-block">
+   <div class="rounded-b-header">
+     <div class="rounded-b-footer"><div id="block-block-75" class="block block-block">
+  <div class="r1 t"></div><div class="r2"></div><div class="r3"></div><div class="r4"></div><div class="r5"></div>
+  <div class="content">
+        
+<div class="center topbox-small-2" style="text-align: center; width:305px; margin-bottom: 15px;"><h3>CONTEST RANKS</h3>
+</div>
+<div style="width:305px;" id="contest-ranks" >
+    <div style="text-align: center; margin:auto;">
+        Click <a href="/rankings/GWR18ROL">here</a> for the contest Ranks.
+    </div>
+</div>  </div>
+  <div class="r5"></div><div class="r4"></div><div class="r3"></div><div class="r2"></div><div class="r1 b"></div>
+</div>
+<div id="block-block-8" class="block block-block">
+  <div class="r1 t"></div><div class="r2"></div><div class="r3"></div><div class="r4"></div><div class="r5"></div>
+  <div class="content">
+        <div class="center topbox-small-2"><h3>RECENT ACTIVITY<h3></div><br/><div class="table-questions" id="rankContentDiv">
+                      <p align="center"><img src="../../../../_assets/e8/e8c0018145d616fac4deb460d9c1d9c9dd4d3302.gif" /> Fetching recent activity</p>
+<input type="hidden" id="ccode" value="GWR18ROL" name=   "ccode" />
+<script type="text/javascript">
+onload_getpage_recent_activity_contest("next");
+</script>
+                 </div>  </div>
+  <div class="r5"></div><div class="r4"></div><div class="r3"></div><div class="r2"></div><div class="r1 b"></div>
+</div>
+<div id="block-block-71" class="block block-block">
+  <div class="r1 t"></div><div class="r2"></div><div class="r3"></div><div class="r4"></div><div class="r5"></div>
+  <div class="content">
+        <link rel="stylesheet" href="../../../../_assets/9e/9e100b7a97c16c7d25d2b66ee11f12febaba1669.css">
+<link rel="stylesheet" href="../../../../_assets/d6/d6ef5ff33a7460ffe48f9c4f9298a6e8ee2e810c.css">
+<link rel="stylesheet" href="../../../../_assets/a4/a4cf2d618653f003f960342f634ee8ac2521087d.css">
+<style>
+    .generic-dialog-box .content{
+        max-width: 510px;
+        width: 510px;
+    }
+</style>
+<script>
+    setTimeout(function () {
+        invokeGenericModal(
+            {
+                message: "<div style='padding: 1.5rem;'><div class='ccl-margin-auto'><div class='ccl-align-c'><div class='ccl-font-h2 ccl-margin-s ' style='font-size:7rem;'> ☹</div><div class='ccl-font-h2 ccl-margin-s ccl-border-bottom ccl-padding-s'>This contest has ended</div><div><div class='ccl-font-p ccl-font-bold '>You can access the problems in the practice section <a href='/problems/easy'>here.</a></div><div class='ccl-font-p '>OR</div><div class='  cl-margin-s'></div><div class='ccl-font-p  ccl-font-bold  ccl-margin-s'>You can join in our hot &amp; sizzling contests below :</div><div class='ccl-clearfix ccl-margin-s ccl-mw-bar'><div class='ccl-float-left ccl-width-40 ccl-border-right-white'>Contest Name</div><div class='ccl-float-left ccl-width-35 ccl-border-right-white'> Date</div><div class='ccl-float-left ccl-width-25'> Duration</div></div><div style='padding:.5rem;' class='ccl-clearfix ccl-padding-m ccl-margin-s ccl-border-bottom  ccl-font-s'><div class='ccl-align-l ccl-float-left ccl-width-40 ccl-border-right'><a class='ccl-ellipsis' href='/ZCOPRAC' title='ZCO Practice Contest'>ZCO Practice Contest</a></div><div class='ccl-float-left ccl-width-35 ccl-border-right'>5th Nov 15, 12:00 AM IST</div><div class='ccl-float-left ccl-width-25' title='4 years 2 months    '>36528 hours</div></div><div style='padding:.5rem;' class='ccl-clearfix ccl-padding-m ccl-margin-s ccl-border-bottom  ccl-font-s'><div class='ccl-align-l ccl-float-left ccl-width-40 ccl-border-right'><a class='ccl-ellipsis' href='/INOIPRAC' title='INOI Practice Contest'>INOI Practice Contest</a></div><div class='ccl-float-left ccl-width-35 ccl-border-right'>5th Jan 16, 12:00 AM IST</div><div class='ccl-float-left ccl-width-25' title='4 years     '>35064 hours</div></div></div><div class='ccl-align-l ccl-font-p ccl-font-bold'><a href='/contests'>more... </a></div></div></div></div>",
+                oneTime: false,
+                id: 'upcoming-contest-generic-popup-id',
+                areAllAllowed: false,
+                isLoginRequired: false,
+                closeCross: true
+            })
+    }, 3000);
+</script>  </div>
+  <div class="r5"></div><div class="r4"></div><div class="r3"></div><div class="r2"></div><div class="r1 b"></div>
+</div>
+</div>
+   </div>
+ </div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</td>
+</tr>
+</table>
+
+  <div class="footer-container">
+    <div id="footer" class="wrapper">
+      <div class="content clear-block">
+        <div id="block-block-78" class="block block-block block-header">
+  <div class="content">
+        <script language="javascript" type="text/javascript">
+  function savedServerOffset(ts){
+    ts = ts*1000;
+    now = Date.now();
+    offset = now - ts;
+    return offset;
+  }
+  function formatTime(offset) {
+   ts = Date.now() - offset;
+   now = new Date(ts);
+   
+   localtime = new Date();
+   hour = now.getHours();
+   min = now.getMinutes();
+   sec = now.getSeconds();
+   
+   if (min <= 9) {
+    min = "0" + min;
+  }
+  if (sec <= 9) {
+    sec = "0" + sec;
+  }
+  if (hour > 12) {
+    hour = hour - 12;
+    add = " PM";
+  } else {
+    hour = hour;
+    add = " AM";
+  }
+  if (hour == 12) {
+    add = " PM";
+  }
+  if (hour == 00) {
+    hour = "12";
+  }
+  
+  $('#server-time').html(((hour<=9) ? "0" + hour : hour) + ":" + min + ":" + sec + add);
+  
+  nextSec = (now.getTime() + 1000);
+  
+  setTimeout("formatTime("+offset+")", 1000);
+}
+function getDtTimeZone() 
+{
+  var rightNow = new Date();
+  var toDay = new Date(rightNow.getFullYear(), 0, 1, 0, 0, 0, 0);
+  var temp = toDay.toGMTString();
+  var date2 = new Date(temp.substring(0, temp.lastIndexOf(" ") -1));
+  var stdTime = (toDay - date2) / (1000 * 60 * 60);
+  return stdTime;
+}
+/*var d=new Date();
+$.ajax({
+url: '/umtza',
+type:'POST',
+data: 'umtza='+d.toString(),
+});
+*/
+</script>
+<div id="disclaimer">CodeChef is a non-profit competitive programming community</div>
+<div class="inner-wrapper">
+  <div class="cols-2">
+    <div id="secondary-nav">
+      <ul>
+        <li><a href="http://www.codechef.com/aboutus/">About CodeChef</a></li>
+        <li><a target="_blank" href="http://www.directi.com/">About Directi</a></li>
+        <li><a href="http://www.codechef.com/ceoscorner/">CEO's Corner</a></li>
+        <li><a href="http://www.codechef.com/c-programming">C-Programming</a></li>
+        <li><a href="http://www.codechef.com/Programming-Languages">Programming Languages</a></li>
+        <li><a href="http://www.codechef.com/contactus">Contact Us</a></li>
+      </ul>
+    </div>
+    <div id="copyright" class="cols-2">&copy; 2009 <a style="color: rgb(0, 0, 0);" href="http://www.directi.com">Directi Group</a>.  All Rights Reserved.  CodeChef uses SPOJ &copy; by <a style="color: rgb(0, 0, 0);" href="http://www.sphere-research.com">Sphere Research Labs</a></div>
+    <div id="copyright-msg">In order to report copyright violations of any kind, send in an email to <a href="mailto:copyright@codechef.com">copyright@codechef.com</a></div>
+  </div>
+  <div align="right" class="cols-2-right" style="float:right;">
+    <div id="sponsor-strip"><a target="_blank" href="http://www.directi.com"><img style="width:120px" alt="CodeChef a product of Directi" src="../../../../_assets/77/7742c9df83e55dc5f93d6a41665de1023e966fa6.png" /></a><br />
+      <span>The time now is: <span id="server-time"></span></span><br/>
+      <span>Your IP: <span>34.239.147.197</span></span>
+      <script language='javascript'>
+        formatTime(savedServerOffset('1571005379'));
+      </script>    </div>
+  </div>
+</div>
+<script type="text/javascript">
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-53602-42']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+</script>
+
+
+<!-- Google Code for Visitors that do not sign-up Remarketing List -->
+<script type="text/javascript">
+  /* <![CDATA[ */
+  var google_conversion_id = 1066618556;
+  var google_conversion_language = "en";
+  var google_conversion_format = "3";
+  var google_conversion_color = "666666";
+  var google_conversion_label = "gbUUCPTlhAIQvJ3N_AM";
+  var google_conversion_value = 0;
+  /* ]]> */
+</script>
+<script type="text/javascript" src="//www.googleadservices.com/pagead/conversion.js">
+</script>
+<noscript>
+  <div style="display:inline;">
+    <img height="1" width="1" style="border-style:none;" alt="" src="../../../../_assets/d5/d5fceb6532643d0d84ffe09c40c481ecdf59e15a.gif"/>
+  </div>
+</noscript>
+
+<!-- Google Code for RM codechef Remarketing List -->
+<script type="text/javascript">
+  /* <![CDATA[ */
+  var google_conversion_id = 968176136;
+  var google_conversion_language = "en";
+  var google_conversion_format = "3";
+  var google_conversion_color = "ffffff";
+  var google_conversion_label = "iDk7CPDZ7wMQiOTUzQM";
+  var google_conversion_value = 0;
+  /* ]]> */
+</script>
+<script type="text/javascript" src="//www.googleadservices.com/pagead/conversion.js">
+</script>
+<noscript>
+  <div style="display:inline;">
+    <img height="1" width="1" style="border-style:none;" alt="" src="../../../../_assets/d5/d5fceb6532643d0d84ffe09c40c481ecdf59e15a.gif"/>
+  </div>
+</noscript>
+
+<!-- Google Code for Snackdown -->
+<script type="text/javascript">
+  /* <![CDATA[ */
+  var google_conversion_id = 960072479;
+  var google_custom_params = window.google_tag_params;
+  var google_remarketing_only = true;
+  /* ]]> */
+</script>
+<script type="text/javascript" src="//www.googleadservices.com/pagead/conversion.js">
+</script>
+<noscript>
+  <div style="display:inline;">
+    <img height="1" width="1" style="border-style:none;" alt="" src="../../../../_assets/d5/d5fceb6532643d0d84ffe09c40c481ecdf59e15a.gif"/>
+  </div>
+</noscript>
+
+
+<!-- Google Code for .tech domain -->
+<script type="text/javascript">
+  /* <![CDATA[ */
+  var google_conversion_id = 951716012;
+  var google_conversion_label = "OiW5COr2yFsQrJHoxQM";
+  var google_custom_params = window.google_tag_params;
+  var google_remarketing_only = true;
+  /* ]]> */
+</script>
+<script type="text/javascript" src="//www.googleadservices.com/pagead/conversion.js">
+</script>
+<noscript>
+  <div style="display:inline;">
+    <img height="1" width="1" style="border-style:none;" alt="" src="../../../../_assets/d5/d5fceb6532643d0d84ffe09c40c481ecdf59e15a.gif"/>
+  </div>
+</noscript>
+
+<!-- Start Alexa Certify Javascript -->
+<script type="text/javascript">
+  _atrk_opts = { atrk_acct:"q16Cj1a8gN00iz", domain:"codechef.com",dynamic: true};
+  (function() { var as = document.createElement('script'); as.type = 'text/javascript'; as.async = true; as.src = "https://d31qbv1cthcecs.cloudfront.net/atrk.js"; var s = document.getElementsByTagName('script')[0];s.parentNode.insertBefore(as, s); })();
+</script>
+<noscript><img src="../../../../_assets/d8/d804b495cb9b84b9007a25b5d85f9ae674004cde.gif" style="display:none" height="1" width="1" alt="" /></noscript>
+<!-- End Alexa Certify Javascript -->  
+
+<div class='cc-footer-seo'>
+  <style scoped>
+  .cc-footer-seo table tr th {
+   font-weight: bold;
+   font-size: 13px;
+   border:0px;
+   padding-left: 0px;
+   text-decoration: underline;
+ }
+ .cc-footer-seo table tr td {
+   font-size: 12px;
+   padding-left: 0px;
+ }
+</style>
+<span><a href='/'>CodeChef</a> - A Platform for Aspiring Programmers</span>
+<p>CodeChef was created as a platform to help programmers make it big in the world of algorithms, <strong>computer programming</strong> and <strong>programming contests</strong>. At CodeChef we work hard to revive the geek in you by hosting a <strong>programming contest</strong> at the start of the month and another smaller programming challenge in the middle of the month. We also aim to have training sessions and discussions related to <strong>algorithms, binary search</strong>, technicalities like <strong>array size</strong> and the likes. Apart from providing a platform for <strong>programming competitions</strong>, CodeChef also has various algorithm tutorials and forum discussions to help those who are new to the world of <strong>computer programming</strong>.</p>
+<p></p>
+<span><a href='/problems/easy'>Practice Section</a> - A Place to hone your 'Computer Programming Skills'</span>
+<p>Try your hand at one of our many practice problems and submit your solution in a language of your choice. Our <strong>programming contest</strong> judge accepts solutions in over 35+ programming languages. Preparing for coding contests were never this much fun! Receive points, and move up through the CodeChef ranks. Use our practice section to better prepare yourself for the multiple <strong>programming challenges</strong> that take place through-out the month on CodeChef. </p>
+<p></p>
+<span><a href='/contests/'>Compete</a> - Monthly Programming Contests and Cook-offs</span>
+<p>Here is where you can show off your <strong>computer programming</strong> skills. Take part in our 10 day long monthly <strong>coding contest</strong> and the shorter format Cook-off <strong>coding contest</strong>. Put yourself up for recognition and win great prizes. Our <strong>programming contests</strong> have prizes worth up to INR 20,000 (for Indian Community), $700 (for Global Community) and lots more CodeChef goodies up for grabs.</p>
+<p></p><br>
+<table border="0" cellspacing="5" cellpadding="5" width="60%">
+  <tr>
+    <th>Programming Tools</th>
+    <th>Practice Problems</th>
+    <th>Initiatives</th>
+  </tr>
+  <tr>
+    <td><a href="/ide">Online IDE</a></td>
+    <td><a href="/problems/easy">Easy</a></td>
+    <td><a href="http://www.codechef.com/goforgold">Go for Gold</a></td>
+    <td><a href="http://codechef.com/terms">Terms of Service</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://www.codechef.com/contests#FurtureContests">Upcoming Coding Contests</a></td>
+    <td><a href="/problems/medium">Medium</a></td>
+    <td><a href="http://www.codechef.com/school">CodeChef for Schools</a></td>
+    <td><a href="http://codechef.com/privacy-policy">Privacy Policy</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://www.codechef.com/hostyourcontest">Contest Hosting</a></td>
+    <td><a href="/problems/hard">Hard</a></td>
+    <td><a href="http://www.codechef.com/campus_chapter/about">Campus Chapters</a></td>
+    <td><a href="http://codechef.com/refund-policy">Refund Policy</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://www.codechef.com/problemsetting">Problem Setting</a></td>
+    <td><a href="/problems/challenge">Challenge</a></td>
+    <td></td>
+    <td><a href="https://discuss.codechef.com/questions/18662/does-codechef-have-any-code-of-conduct">Code of Conduct</a></td>
+  </tr>
+  <tr>
+    <td><a href="http://www.codechef.com/wiki/tutorials">CodeChef Tutorials</a></td>
+    <td><a href="/problems/extcontest">Peer</a></td>
+    <td></td>
+    <td><a href="http://www.codechef.com/bug-bounty-program">Bug Bounty Program</a></td>
+  </tr>
+  <tr>
+    <td><a href="/wiki">CodeChef Wiki</a></td>
+    <td><a href="/problems/school">School</a></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td><a href="/wiki/faq">FAQ's</a></td>
+    <td></td>
+  </tr>
+</table>
+<p></p>
+
+<!-- Facebook Pixel Code -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window,document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '460995904241257'); 
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+   <img height="1" width="1" 
+   src="https://www.facebook.com/tr?id=460995904241257&ev=PageView
+   &noscript=1"/>
+ </noscript>
+ <!-- End Facebook Pixel Code -->
+
+ <!-- Linkedin Code -->
+ <script type="text/javascript"> _linkedin_data_partner_id = "93463"; </script><script type="text/javascript"> (function(){var s = document.getElementsByTagName("script")[0]; var b = document.createElement("script"); b.type = "text/javascript";b.async = true; b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js"; s.parentNode.insertBefore(b, s);})(); </script> <noscript> <img height="1" width="1" style="display:none;" alt="" src="../../../../_assets/d8/d804b495cb9b84b9007a25b5d85f9ae674004cde.gif" /> </noscript>
+<!-- Linkedin Code End -->  </div>
+</div>
+<div id="block-block-76" class="block block-block block-header">
+  <div class="content">
+        <script>
+    (function(h,o,t,j,a,r){
+        h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+        h._hjSettings={hjid:167687,hjsv:5};
+        a=o.getElementsByTagName('head')[0];
+        r=o.createElement('script');r.async=1;
+        r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+        a.appendChild(r);
+    })(window,document,'//static.hotjar.com/c/hotjar-','.js?sv=');
+</script>  </div>
+</div>
+<div id="block-block-51" class="block block-block block-header">
+  <div class="content">
+        <script type="text/javascript">var _sf_startpt=(new Date()).getTime()</script>  </div>
+</div>
+      </div>
+    </div>
+  </div><!--.footer-container-->
+</center>
+</center>
+
+<script type="text/javascript">
+  var fb_param = {};
+  fb_param.pixel_id = '6009000769402';
+  fb_param.value = '0.00';
+  (function(){
+    var fpw = document.createElement('script');
+    fpw.async = true;
+    fpw.src = '//connect.facebook.net/en_US/fp.js';
+    var ref = document.getElementsByTagName('script')[0];
+    ref.parentNode.insertBefore(fpw, ref);
+  })();
+</script>
+<noscript><img height="1" width="1" alt="" style="display:none" src="../../../../_assets/f8/f8cc6addf1707ad236ad9970b0a48f9733d07da5.gif" /></noscript>
+
+<script type="text/javascript">
+        _linkedin_data_partner_id = "93463";
+        </script><script type="text/javascript">
+        (function(){var s = document.getElementsByTagName("script")[0];
+        var b = document.createElement("script");
+        b.type = "text/javascript";b.async = true;
+        b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+        s.parentNode.insertBefore(b, s);})();
+        </script>
+        <noscript>
+        <img height="1" width="1" style="display:none;" alt="" src="../../../../_assets/d8/d804b495cb9b84b9007a25b5d85f9ae674004cde.gif" />
+        </noscript>
+        <script>
+    $(document).ready(function(){
+      var cookie_name = "i-love-cookies";
+      show_hide_cookie_notification(cookie_name);
+      $("#gdpr-i-love-cookies").click(function(){
+        cCookie(cookie_name,"yes",{expires:30,path:"/"});
+        show_hide_cookie_notification(cookie_name);
+      });
+
+      function show_hide_cookie_notification(cookie_name){
+        var value = cCookie(cookie_name);
+        if(value == "yes"){
+          $("#gdpr-cookie-notif").fadeOut();
+        }else{
+          $("#gdpr-cookie-notif").fadeIn();
+        }
+      }
+
+    });</script><div id="gdpr-cookie-notif" class="global--announcement" style="display: none;">
+    <div class="global--announcement__content">
+      <p>We use cookies to improve your experience and for analytical purposes.<br>Read our <a href="/privacy-policy">Privacy Policy</a> and <a href="/terms">Terms</a> to know more. You consent to our cookies if you continue to use our website.</p>
+    </div>
+    <div class="global--announcement__action">
+      <a href="#" id="gdpr-i-love-cookies" class="button grey tiny">Okay</a>
+    </div>
+  </div></body>
+</html>

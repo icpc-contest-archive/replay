@@ -1,0 +1,892 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:fb="http://www.facebook.com/2008/fbml" xml:lang="en" lang="en" dir="ltr">
+<head>
+<!-- baked by icpc-contest-archive/replay -->
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.codechef.com/ACM16CHN">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;
+color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9}
+#icpc-archive-banner a{color:#8fc1f0}</style>
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta property='og:title' content='CodeChef Contest - ACM16CHN' />
+<meta name='twitter:title' content='CodeChef Contest - ACM16CHN' />
+<meta name='twitter:site' content='www.codechef.com' />
+<meta name='twitter:card' content='summary_large_image' />
+<meta property='og:image' content='https://s3.amazonaws.com/codechef_shared/download/small-banner/ACM16CHN/1482210012.jpg' />
+<meta name='twitter:image' content='https://s3.amazonaws.com/codechef_shared/download/small-banner/ACM16CHN/1482210012.jpg' />
+<meta property='og:description' content='ACM-ICPC Asia-Chennai Site Onsite round 2016' />
+<meta name='twitter:description' content='ACM-ICPC Asia-Chennai Site Onsite round 2016' />
+<meta property='og:url' content='https://www.codechef.com/ACM16CHN' />
+<meta property="og:url" content="https://www.codechef.com/ACM16CHN" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="ACM-ICPC Asia-Chennai Site Onsite round 2016 | CodeChef" />
+<meta property="og:image" content="https://www.codechef.com/sites/all/themes/abessive/logo.png" />
+<meta property="og:description" content="ACM-ICPC Asia-Chennai Site Onsite round 2016 | CodeChef" />
+<meta property="fb:app_id" content="191217060453" />
+<meta name='robots' content='index, follow' />  <link rel='canonical' href='https://www.codechef.com/ACM16CHN'>  <!-- Errorception -->
+        <script>
+            (function(_,e,rr,s){_errs=[s];var c=_.onerror;_.onerror=function(){var a=arguments;_errs.push(a);
+              c&&c.apply(this,a)};var b=function(){var c=e.createElement(rr),b=e.getElementsByTagName(rr)[0];
+                c.src="//beacon.errorception.com/"+s+".js";c.async=!0;b.parentNode.insertBefore(c,b)};
+                _.addEventListener?_.addEventListener("load",b,!1):_.attachEvent("onload",b)})
+            (window,document,"script","4e7c8fce06a9ab05530008e5");
+          </script>
+          <!--End Errorception -->
+<!-- Google Tag Manager -->
+        <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-TV5X2M');</script>
+        <!-- End Google Tag Manager -->
+<!-- Facebook Pixel Code -->
+            <script>
+            !function(f,b,e,v,n,t,s)
+            {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+            n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+            if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+            n.queue=[];t=b.createElement(e);t.async=!0;
+            t.src=v;s=b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t,s)}(window,document,'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+             fbq('init', '2444182835820350'); 
+            fbq('track', 'PageView');
+            </script>
+            <noscript>
+             <img height="1" width="1" 
+            src="https://www.facebook.com/tr?id=2444182835820350&ev=PageView
+            &noscript=1"/>
+            </noscript>
+            <!-- End Facebook Pixel Code -->  <script type="text/javascript">var _sf_startpt=(new Date()).getTime()</script>
+  <title>ACM-ICPC Asia-Chennai Site Onsite round 2016 | CodeChef</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="keywords" content="programming, language, algorithm, contest, contester, Java, C#, Pascal, C, C++, python, ruby, caml, ocaml, perl, haskell, lisp, prolog, fortran, assembler, asembler, functional, online, judge, problem, problemset, ACM" />
+<link rel="shortcut icon" href="../../../../_assets/6d/6dce5aec4239c190c97bb6fbaf76ac24b0d8119a.ico" type="image/x-icon" />
+  <link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/43/43e79346f5c84faddc12784bfbbe634739a2076e.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/66/66fcc699e219cc34f86a8305ed8dfcd74115c795.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/0f/0f84e1963051ab023a349e10d97e48bcc406a923.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/67/67e160a8550d17f36da76a0d3e9552ddc4447328.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/79/796a3a982d7d36f56dd72bfe14718fcab44a6973.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/48/482f04065d25a16468e17723d7449ecabc67b879.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/39/3950949b46aa55a435d5889512e2f6fcdb917621.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/9e/9e6e5864d93eb3ee92dda87b93cf7bb84a06ff6d.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/14/1472008f5133ca19301bbb86facb4b9e83d5b135.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/4a/4a47233673a1c3b1f7a877cbd5988b97618247e9.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/02/02443e7af462b2fa4a9ead989537bb7f586c613f.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/04/0454c0a709b04f96b206bac9fae90b91976d483d.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/a2/a20012f72afe859bd87d265866277764cc0048bb.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/c3/c354e1907acefda45af2eb54cbfe9119b971c5af.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/c9/c9185cadb9f5e75d578fef7ccdab15b9e16de880.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/72/72194469f0e8d8b6fa50b1229f369275e5cc7a71.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/af/af0df724fa5689d99a8f962e5ae0531948451702.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/ca/cac18a5315fa42ba141bded6d444ac0fe81bf3b4.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/3e/3e072cadafde71870b144dbb839e798f0df7c946.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/e7/e7aefef82920d5341c172b122ae9173ce1c878b8.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/43/43aef3528e5314d6b99e8a3df624c17007e0cbf3.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/57/572b9fa5ff2ee4ac31173506c6de33dd9868fe2c.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/da/da1866e630289080f21e369a25b51457bf9c62c4.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/c7/c7ee42233988e5798e318476415397e674c0b275.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/4b/4b97926087f5e30521983c8599b24d23a08c3554.css" />
+  <link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/a5/a58ac393616426958df3a36e95097b3f8a59f1e1.css" />
+  <script type="text/javascript" src="/sites/all/modules/jquery_update/replace/jquery.min.js?B"></script>
+<script type="text/javascript" src="/misc/drupal.js?B"></script>
+<script type="text/javascript" src="/misc/jquery-popup-overlay/popupoverlay.js?B"></script>
+<script type="text/javascript" src="/em/libs/cryptojs/aes.js?B"></script>
+<script type="text/javascript" src="/em/libs/common/common.js?B"></script>
+<script type="text/javascript" src="/sites/all/modules/codechef_common_functions/js/localStorage.js?B"></script>
+<script type="text/javascript" src="/sites/all/modules/codechef_common_functions/js/keybinding.js?B"></script>
+<script type="text/javascript" src="/sites/all/modules/codechef_common_functions/js/codechefGenericModal.js?B"></script>
+<script type="text/javascript" src="/sites/all/modules/codechef_common_functions/codechef_common_functions.js?B"></script>
+<script type="text/javascript" src="/sites/all/modules/codechef_todo/js/todo_notification.js?B"></script>
+<script type="text/javascript" src="/sites/all/modules/fbmod/js/fb_sdk.js?B"></script>
+<script type="text/javascript" src="/sites/all/modules/nice_menus/nice_menus.js?B"></script>
+<script type="text/javascript" src="/sites/all/modules/tableofcontents/jquery.scrollTo-min.js?B"></script>
+<script type="text/javascript" src="/sites/all/modules/tableofcontents/jquery.localscroll-min.js?B"></script>
+<script type="text/javascript" src="/sites/all/modules/tableofcontents/tableofcontents.js?B"></script>
+<script type="text/javascript" src="/misc/common.js?B"></script>
+<script type="text/javascript" src="/sites/all/modules/contest_page/js/contest_page.js?B"></script>
+<script type="text/javascript" src="/misc/jquery1.7.js?B"></script>
+<script type="text/javascript" src="/misc/jquery-ui-1.10.0/js/jquery-ui-1.10.0.custom.min.js?B"></script>
+<script type="text/javascript" src="/sites/all/modules/problem_status/problemstatus.js?B"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, {"basePath":"\/","username":null});
+//--><!]]>
+</script>
+
+  <script type="text/javascript" src="/misc/jquery-carousel.js"></script>
+  <link type="text/css" rel="stylesheet" media="all" href="../../../../_assets/a6/a614a8270419feaec09b6263e89b4d4df7af5f05.css" />
+  <script type="text/javascript" src="/misc/jquery.growl.js"></script>
+</head>
+<body  class="sidebar-right">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b>
+ archived copy of <a href="https://www.codechef.com/ACM16CHN">https://www.codechef.com/ACM16CHN (2020-10-30 08:18)</a> (Wayback snapshot 2020-10-30 08:18; fetched 2026-11-02)  catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/chennai-2016.html">chennai-2016</a>  <a href="https://web.archive.org/web/20201030081816/https://www.codechef.com/ACM16CHN">wayback</a>  <a href="https://www.codechef.com/ACM16CHN">live</a></div>
+
+  <script>window.csrfToken = 'f617225f1afd60ec002ff466361a01bc2d260b6d633b0ca0a867fc3cd856b04b';</script><!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TV5X2M"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->    <center>
+
+    <div class="header-container">
+      <div id="header" class="wrapper">
+        <div class="inner-wrapper">
+          <!-- Header -->
+          <div id="logo-floater" class="cols-2">
+            <a href="/" title=""><img src="../../../../_assets/aa/aa5610b920484ac9aeaac743a005bc995afdd4d9.svg" alt="CodeChef is a non-commercial competitive programming community" id="logo" /><span></span></a>          </div>
+                    <div class="cols-2">
+            <div id="custom-login">
+              <div id="user-bar"><form action="/ACM16CHN"  accept-charset="UTF-8" method="post" id="new-login-form">
+<div><div class="form-item" id="edit-name-wrapper">
+ <label for="edit-name">Username: <span class="form-required" title="This field is required.">*</span></label>
+ <input type="text" maxlength="60" name="name" id="edit-name" size="60" value="" class="form-text required new-input" placeholder="Username" tabIndex="1" />
+</div>
+<div class="form-item" id="edit-pass-wrapper">
+ <label for="edit-pass">Password: <span class="form-required" title="This field is required.">*</span></label>
+ <input type="password" name="pass" id="edit-pass"  maxlength="128"  size="60"  class="form-text required new-input" placeholder="Password" tabIndex="2" />
+</div>
+<input type="hidden" name="csrfToken" id="edit-csrfToken" value="f617225f1afd60ec002ff466361a01bc2d260b6d633b0ca0a867fc3cd856b04b"  />
+<a href="/user/password" tabIndex="4">Forgot Password</a><input type="hidden" name="form_build_id" id="form-HaIJz_bHCpsbUUo8qEgLg8HxHmrxT4SfHevFeGco2lw" value="form-HaIJz_bHCpsbUUo8qEgLg8HxHmrxT4SfHevFeGco2lw"  />
+<input type="hidden" name="form_id" id="edit-new-login-form" value="new_login_form"  />
+<input type="submit" name="op" id="edit-submit" value="Login"  class="form-submit btn new-input-button" tabIndex="3" />
+
+</div></form>
+<form action="/ACM16CHN"  accept-charset="UTF-8" method="post" id="oauth-login-form">
+<div><input type="hidden" name="csrfToken" id="edit-csrfToken-1" value="f617225f1afd60ec002ff466361a01bc2d260b6d633b0ca0a867fc3cd856b04b"  />
+<input type="hidden" name="form_build_id" id="form-p3Fbx8eVDy96kGqCB2l1ml1IGFUQpqWHvtouli1yz14" value="form-p3Fbx8eVDy96kGqCB2l1ml1IGFUQpqWHvtouli1yz14"  />
+<input type="hidden" name="form_id" id="edit-oauth-login-form" value="oauth_login_form"  />
+
+</div></form>
+</div><div id="facebook-login"><script type="text/javascript">
+    String.prototype.capitalize = function() {
+        return this.charAt(0).toUpperCase() + this.slice(1);
+    };
+
+    disconnectOauth = function (event, account) {
+        if (event != undefined) {
+            event.preventDefault();
+        }
+        var r = confirm("Are you sure you want to disconnect " + account.capitalize() + " account?");
+        if (r == true) {
+            clearUserCache();
+            $.ajax({
+                url: '/OAuth/' + account,
+                type: 'DELETE',
+                headers: {'x-csrf-token': window.csrfToken},
+                success: function () {
+                    window.location.reload();
+                },
+                error: function () {
+                    invokeGenericModal({
+                        message: "Couldn't complete your request. Please try again.",
+                        id: account + '-error-message'
+                    });
+                }
+            });
+        }
+    };
+
+    connectOauth = function (event, url){
+        if(event!=undefined)
+        {
+            event.preventDefault();
+        }
+        clearUserCache();
+        var oauthEnterForm = document.getElementById('oauth-login-form');
+        oauthEnterForm.action = url;
+        oauthEnterForm.submit();
+    };
+</script>
+<div id="oauth-buttons" class="oauth-buttons-header">
+    <li>
+                <a class='icon-social oauth_button oauth_button-small connect'
+                    title='Signup/Login with Google' id='button_google' onclick = "connectOauth(event, '/OAuth/google?state=initiate')">
+                </a>
+            </li><li>
+                <a class='icon-social oauth_button oauth_button-small connect'
+                    title='Signup/Login with Github' id='button_github' onclick = "connectOauth(event, '/OAuth/github?state=initiate')">
+                </a>
+            </li><li>
+                <a class='icon-social oauth_button oauth_button-small connect'
+                    title='Signup/Login with Facebook' id='button_facebook' onclick = "connectOauth(event, '/fb/auth?src=ACM16CHN');">
+                </a>
+            </li></div>
+</div><div class='signup'><a href='/signup' class='new-input-button btn'>New User</a></div>                          </div>
+
+            <div id="block-nice_menus-1" class="block block-nice_menus block-header">
+  <div class="content">
+    <h2><span class="nice-menu-hide-title">Site Navigation</span></h2>    <ul class="nice-menu nice-menu-down" id="nice-menu-1"><li id="menu-302" class="menuparent menu-path-https--www.codechef.com-#"><a href="https://www.codechef.com/#" title="">PRACTICE &amp; LEARN</a><ul><li id="menu-5215" class="menu-path-https--www.codechef.com-ideitm_mediumnavmenuitm_campaignide"><a href="https://www.codechef.com/ide?itm_medium=navmenu&amp;itm_campaign=ide" title="">Code, Compile &amp; Run (IDE)</a></li>
+<li id="menu-9424" class="menu-path-https--www.codechef.com-LEARNDSA-itm_mediumnavmenuitm_campaignlearndsa"><a href="https://www.codechef.com/LEARNDSA/?itm_medium=navmenu&amp;itm_campaign=learndsa" title="">DSA Learning Series</a></li>
+<li id="menu-2602" class="menu-path-https--www.codechef.com-tags-problems-itm_mediumnavmenuitm_campaigntagsproblems"><a href="https://www.codechef.com/tags/problems/?itm_medium=navmenu&amp;itm_campaign=tagsproblems" title="">Search Problems by Tags</a></li>
+<li id="menu-303" class="menu-path-https--www.codechef.com-problems-school-itm_mediumnavmenuitm_campaignproblems"><a href="https://www.codechef.com/problems/school/?itm_medium=navmenu&amp;itm_campaign=problems" title="">Practice Problems by Difficulty Level</a></li>
+<li id="menu-304" class="menu-path-https--www.codechef.com-wiki-itm_mediumnavmenuitm_campaignwiki"><a href="https://www.codechef.com/wiki/?itm_medium=navmenu&amp;itm_campaign=wiki" title="">CodeChef Wiki</a></li>
+</ul>
+</li>
+<li id="menu-309" class="menuparent menu-path-contests"><a href="/contests" title="">COMPETE</a><ul><li id="menu-6466" class="menu-path-https--www.codechef.com-LTIME89-itm_mediumnavmenuitm_campaignLTIME89"><a href="https://www.codechef.com/LTIME89/?itm_medium=navmenu&amp;itm_campaign=LTIME89" title="">October Lunchtime 2020</a></li>
+<li id="menu-5225" class="menu-path-https--www.codechef.com-NOV20-itm_mediumnavmenuitm_campaignNOV20"><a href="https://www.codechef.com/NOV20/?itm_medium=navmenu&amp;itm_campaign=NOV20" title="">November Challenge 2020</a></li>
+<li id="menu-5679" class="menu-path-https--www.codechef.com-COOK123-itm_mediumnavmenuitm_campaignCOOK123"><a href="https://www.codechef.com/COOK123/?itm_medium=navmenu&amp;itm_campaign=COOK123" title="">October Cook-Off 2020</a></li>
+<li id="menu-2203" class="menu-path-https--www.codechef.com-contests-itm_mediumnavmenuitm_campaignallcontests#present-contests"><a href="https://www.codechef.com/contests/?itm_medium=navmenu&amp;itm_campaign=allcontests#present-contests" title="">All Running Contests</a></li>
+<li id="menu-5224" class="menu-path-https--www.codechef.com-contests-itm_mediumnavmenuitm_campaignallcontests#future-contests"><a href="https://www.codechef.com/contests/?itm_medium=navmenu&amp;itm_campaign=allcontests#future-contests" title="">All Future Contests</a></li>
+<li id="menu-6868" class="menu-path-https--www.codechef.com-contests-itm_mediumnavmenuitm_campaignallcontests#past-contests"><a href="https://www.codechef.com/contests/?itm_medium=navmenu&amp;itm_campaign=allcontests#past-contests" title="">All Past Contests</a></li>
+<li id="menu-1820" class="menu-path-https--www.codechef.com-event-calendar-itm_mediumnavmenuitm_campaigncalendar"><a href="https://www.codechef.com/event-calendar/?itm_medium=navmenu&amp;itm_campaign=calendar" title="Event Calendar">Contest Calendar</a></li>
+<li id="menu-6689" class="menu-path-https--www.codechef.com-ratings-divisions-itm_mediumnavmenuitm_campaigndivisions"><a href="https://www.codechef.com/ratings/divisions/?itm_medium=navmenu&amp;itm_campaign=divisions" title="Rating Divisions">Contest Divisions</a></li>
+</ul>
+</li>
+<li id="menu-138" class="menuparent menu-path-https--discuss.codechef.com-"><a href="https://discuss.codechef.com/" title="">DISCUSS</a><ul><li id="menu-139" class="menu-path-https--discuss.codechef.com-itm_mediumnavmenuitm_campaigndiscuss"><a href="https://discuss.codechef.com/?itm_medium=navmenu&amp;itm_campaign=discuss" title="">Discussion Forum</a></li>
+<li id="menu-140" class="menu-path-https--blog.codechef.com-itm_mediumnavmenuitm_campaignblog"><a href="https://blog.codechef.com/?itm_medium=navmenu&amp;itm_campaign=blog" title="">CodeChef Blog</a></li>
+<li id="menu-9517" class="menu-path-https--www.codechef.com-webinar-conversations-itm_mediumnavmenuitm_campaignconversations"><a href="https://www.codechef.com/webinar/conversations/?itm_medium=navmenu&amp;itm_campaign=conversations" title="">Conversations with CodeChef</a></li>
+<li id="menu-2202" class="menu-path-https--www.facebook.com-CodeChef-groups-itm_mediumnavmenuitm_campaignfbgroups"><a href="https://www.facebook.com/CodeChef/groups/?itm_medium=navmenu&amp;itm_campaign=fbgroups" title="">Our Facebook Communities</a></li>
+</ul>
+</li>
+<li id="menu-143" class="menuparent menu-path-https--www.codechef.com-#"><a href="https://www.codechef.com/#" title="">OUR INITIATIVES</a><ul><li id="menu-715" class="menu-path-https--www.codechef.com-monthly-programming-contests-itm_mediumnavmenuitm_campaignmonthlycontests"><a href="https://www.codechef.com/monthly-programming-contests/?itm_medium=navmenu&amp;itm_campaign=monthlycontests" title="Programming Contests">Monthly Contests</a></li>
+<li id="menu-733" class="menu-path-https--www.codechef.com-hostyourcontest-itm_mediumnavmenuitm_campaignhyc"><a href="https://www.codechef.com/hostyourcontest/?itm_medium=navmenu&amp;itm_campaign=hyc" title="Hosting Contest on CodeChef">Host your Contest</a></li>
+<li id="menu-650" class="menu-path-https--www.codechef.com-certification-data-structures-and-algorithms-about-itm_mediumnavmenuitm_campaigncertification"><a href="https://www.codechef.com/certification/data-structures-and-algorithms/about/?itm_medium=navmenu&amp;itm_campaign=certification" title="">CodeChef Certification</a></li>
+<li id="menu-5741" class="menu-path-https--www.codechef.com-school-itm_mediumnavmenuitm_campaignschool"><a href="https://www.codechef.com/school/?itm_medium=navmenu&amp;itm_campaign=school" title="">CodeChef for Schools</a></li>
+<li id="menu-3830" class="menu-path-https--www.codechef.com-college-chapters-itm_mediumnavmenuitm_campaigncampuschapters"><a href="https://www.codechef.com/college-chapters/?itm_medium=navmenu&amp;itm_campaign=campuschapters" title="">College Chapters</a></li>
+<li id="menu-1371" class="menu-path-https--www.facebook.com-groups-womenincp-itm_mediumnavmenuitm_campaignwicp"><a href="https://www.facebook.com/groups/womenincp/?itm_medium=navmenu&amp;itm_campaign=wicp" title="">Women In Competitive Programming</a></li>
+<li id="menu-2310" class="menu-path-https--www.codechef.com-goforgold-itm_mediumnavmenuitm_campaigngoforgold"><a href="https://www.codechef.com/goforgold/?itm_medium=navmenu&amp;itm_campaign=goforgold" title="">Go for Gold</a></li>
+<li id="menu-5866" class="menu-path-https--www.codechef.com-snackdown-itm_mediumnavmenuitm_campaignsnackdown"><a href="https://www.codechef.com/snackdown/?itm_medium=navmenu&amp;itm_campaign=snackdown" title="">SnackDown</a></li>
+</ul>
+</li>
+<li id="menu-147" class="menuparent menu-path-https--www.codechef.com-corporates"><a href="https://www.codechef.com/corporates" title="">ASSOCIATE WITH US</a><ul><li id="menu-146" class="menu-path-https--www.codechef.com-corporatesitm_mediumnavmenuitm_campaignbusiness"><a href="https://www.codechef.com/corporates?itm_medium=navmenu&amp;itm_campaign=business" title="">Business Partnerships</a></li>
+<li id="menu-5824" class="menu-path-https--www.codechef.com-volunteer-itm_mediumnavmenuitm_campaignvolunteer"><a href="https://www.codechef.com/volunteer/?itm_medium=navmenu&amp;itm_campaign=volunteer" title="">Volunteer with Us</a></li>
+<li id="menu-1389" class="menu-path-https--www.codechef.com-problemsetting-itm_mediumnavmenuitm_campaignproblemsetting"><a href="https://www.codechef.com/problemsetting/?itm_medium=navmenu&amp;itm_campaign=problemsetting" title="Codechef Problem Creation">Become a Problem Setter</a></li>
+<li id="menu-9149" class="menu-path-https--www.codechef.com-careers-itm_mediumnavmenuitm_campaigncareers"><a href="https://www.codechef.com/careers/?itm_medium=navmenu&amp;itm_campaign=careers" title="">Careers Opportunities</a></li>
+<li id="menu-850" class="menu-path-https--www.codechef.com-contactus-itm_mediumnavmenuitm_campaigncontactus"><a href="https://www.codechef.com/contactus/?itm_medium=navmenu&amp;itm_campaign=contactus" title="">Contact Us</a></li>
+</ul>
+</li>
+<li id="menu-5681" class="menuparent menu-path-https--www.codechef.com-ratings-all"><a href="https://www.codechef.com/ratings/all" title="">MORE</a><ul><li id="menu-708" class="menu-path-https--www.codechef.com-ratings-all-itm_mediumnavmenuitm_campaignratings"><a href="https://www.codechef.com/ratings/all/?itm_medium=navmenu&amp;itm_campaign=ratings" title="">CodeChef Ratings</a></li>
+<li id="menu-6030" class="menu-path-https--goodies.codechef.com-itm_mediumnavmenuitm_campaigngoodies"><a href="https://goodies.codechef.com/?itm_medium=navmenu&amp;itm_campaign=goodies" title="">CodeChef Goodies</a></li>
+<li id="menu-1858" class="menu-path-https--www.codechef.com-workshops-itm_mediumnavmenuitm_campaignworkshops"><a href="https://www.codechef.com/workshops/?itm_medium=navmenu&amp;itm_campaign=workshops" title="">CodeChef Workshops</a></li>
+<li id="menu-826" class="menu-path-https--www.codechef.com-icpc-itm_mediumnavmenuitm_campaignicpc"><a href="https://www.codechef.com/icpc/?itm_medium=navmenu&amp;itm_campaign=icpc" title="">ICPC</a></li>
+<li id="menu-2372" class="menu-path-https--www.codechef.com-ioi-itm_mediumnavmenuitm_campaignioi"><a href="https://www.codechef.com/ioi/?itm_medium=navmenu&amp;itm_campaign=ioi" title="">IOI</a></li>
+<li id="menu-643" class="menu-path-https--www.codechef.com-wiki-faq-itm_mediumnavmenuitm_campaignfaq"><a href="https://www.codechef.com/wiki/faq/?itm_medium=navmenu&amp;itm_campaign=faq" title="">Frequently Asked Questions</a></li>
+<li id="menu-151" class="menu-path-https--www.codechef.com-aboutus-itm_mediumnavmenuitm_campaignaboutus"><a href="https://www.codechef.com/aboutus/?itm_medium=navmenu&amp;itm_campaign=aboutus" title="">About Us</a></li>
+</ul>
+</li>
+</ul>
+  </div>
+</div>
+          </div>
+
+        </div>
+      </div>
+      <!-- /HEADER -->
+    </div><!--.header-container-->
+
+    <center>
+            <!-- BEGIN: CONTENT -->
+      <table cellspacing="0" cellpadding="10" id="maintable" class="maintable">
+        <tr>
+          <td class="content" width="99%">
+            <div class="wrapper" id="content-regions">
+              <div class="inner-wrapper rounded-cr-body">
+                <div class="rounded-cr-header">
+                  <div class="rounded-cr-footer">
+                    <div id="breadcrumb">
+                      <div class="breadcrumb"><a href="/">Home</a>&nbsp;&raquo;&nbsp;<a href="/contests/">Compete</a>&nbsp;&raquo;&nbsp;ACM-ICPC Asia-Chennai Site Onsite round 2016</div>                    </div>
+                    <div id="primary-content" class="cols-2">
+                                            <img class="content-wrapper-header content" src="../../../../_assets/42/426a47b7905cb425a419002bb764d1c442adc8dd.gif"/>
+
+                      <div class="content-wrapper">
+                        <div id='ember-app'></div>
+                                                                        <form id="filter" name="filter" action=""method="GET">
+           <input id="sort_by" name="sort_by" type="hidden" value="All">
+           <input id="sorting_order" name="sorting_order" type="hidden" value="">
+           </form><div class='table-heading-box'><div class='table-heading'><div class="content-spacer">
+            <img width="602px" height="287px" class="content-wrapper-header" alt="Try your hand at one of the practice
+                 problems, and submit your solution in the language of your choice
+                 (our judge accepts solutions in over 35+ languages). Receive points,
+                 and move up through the CodeChef ranks. Get better, and better prepare
+                 yourself for the competitions" src="../../../../_assets/32/32b4ac74d171d5d5f9a0a6b5c8ce27ff80e2f79b.jpg" />
+            <div class="content-wrapper"></div></div>
+<div class="">
+    <table class="dataTable" width="100%">
+        <thead>
+        <tr>
+            <th align="center" style="width:60%;" ><a href="javascript: sorting('Name','asc')" style="color:white; text-decoration:underline;">Name</a></th><th align="center" style="width:20%" ><a href="javascript: sorting('Code','asc')" style="color:white; text-decoration:underline;">Code</a></th><th align="center" style="width:10%;" ><a href="javascript: sorting('SuccessfulSubmission','desc')" style="color:white; text-decoration:underline;">Successful Submission</a></th><th align="center" style="width:10%;" ><a href="javascript: sorting('Accuracy','asc')" style="color:white; text-decoration:underline;">Accuracy</a></th>        </tr>
+        </thead>
+        <tbody>
+            <tr class="problemrow"><td ><div class="problemname">
+                            <a href="/ACM16CHN/problems/CHN16G">
+                                <b>Voting Fraud</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >CHN16G</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">117</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/ACM16CHN/status/CHN16G">89.31</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/ACM16CHN/problems/CHN16F">
+                                <b>ACM ICPC World Finals Accommodation</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >CHN16F</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">116</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/ACM16CHN/status/CHN16F">61.7</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/ACM16CHN/problems/CHN16C">
+                                <b>Birthday Pizza Party</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >CHN16C</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">85</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/ACM16CHN/status/CHN16C">24.71</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/ACM16CHN/problems/CHN16I">
+                                <b>Alice and Bob play Contact</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >CHN16I</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">69</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/ACM16CHN/status/CHN16I">25.94</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/ACM16CHN/problems/CHN16B">
+                                <b>Mancunian Candidate Master Forever</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >CHN16B</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">38</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/ACM16CHN/status/CHN16B">33.05</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/ACM16CHN/problems/CHN16A">
+                                <b>Mancunian and Sonu Generate Strings</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >CHN16A</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">7</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/ACM16CHN/status/CHN16A">15.09</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/ACM16CHN/problems/CHN16J">
+                                <b>Kingdom of Chef</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >CHN16J</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">1</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/ACM16CHN/status/CHN16J">14.29</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/ACM16CHN/problems/CHN16D">
+                                <b>ATM Queue</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >CHN16D</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">0</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/ACM16CHN/status/CHN16D">0</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/ACM16CHN/problems/CHN16E">
+                                <b>Moving Clams</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >CHN16E</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">0</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/ACM16CHN/status/CHN16E">0</a></td></tr><tr class="problemrow"><td ><div class="problemname">
+                            <a href="/ACM16CHN/problems/CHN16H">
+                                <b>Sum and Xor</b>
+                            </a>
+                        </div>
+                        <div class="flexbox"></div></td><td >CHN16H</td><td align="center" style="text-align:center;"><div style="text-align:center;" data-tooltip="">0</div></td><td align="center" style="text-align:center;"><a title="See all submitted solutions to this problem."
+                                      href="/ACM16CHN/status/CHN16H">0</a></td></tr>        </tbody>
+    </table>
+    <br /> <div class="social-button-container" style="padding:5px 5px 20px 2px;">
+    <div class="social-button-label"><b>Liked the Contest? Hit Like Button below.</b></div>
+    <div class="social-button">
+        <!-- Facebook Social Plugin -->
+        <div class="fb-like" data-href="https://www.codechef.com/ACM16CHN" data-width="370px" data-layout="standard" data-action="like" data-show-faces="true" data-share="true"></div>
+    </div>
+    <div class="clearfix"></div>
+</div>
+ <p><b class="rules-heading">About the Contest:</b></p> <ul class=""> <li>This contest will serve as a practice round for ACM ICPC Asia regionals Chennai site. It will contain problems of previous years contest.</li> </ul> <p><b class="rules-heading">Contest Details:</b></p> <ul class=""> <li><b>Duration: </b>5 hours</li> <li><b>Start time: </b>20th December 2016, 1030 hrs IST</li> <li><b>End time: </b>20th December 2016, 1530 hrs IST</li> </ul> <p><b class="rules-heading">Important Links:</b></p> <ul class=""> <li><a href="http://pd.codechef.com/docs/cpp/index.html" target="_blank">C + + docs</a></li> <li><a href="http://pd.codechef.com/docs/java/index.html" target="_blank">JAVA docs</a></li> </ul> <p><b class="rules-heading">Registration:</b></p> <ul class=""> <li>This is a team contest, so a seperate credentials is needed for the team to participate. Please use the new credentials provided to you in the envelope.</li> </ul> <p><b class="rules-heading">Rules and Regulations:</b></p> <ul class=""> <li>Allowed languages are C, C ++, JAVA and PYTHON.</li> <li>Please do not discuss strategy, suggestions or tips in the comments during a live contest. Posting questions clarifying the problem statement is ok.</li> <li>Each program will be tested based on our critical test data. However output and input should be exactly as specified in the samples provided.</li> <li><b>Note: The contest ranks will freeze 60 mins (1 hour) before the contest ends.</b></li> </ul> <p><b class="rules-heading">Judging Criteria:</b></p> <ul class=""> <li><b>You will receive one point for solving a problem (passing all test cases - no partial credit), regardless of the level of difficulty of that problem.</b></li> <li>Teams are ranked according to the most problems solved. Ties will be broken by the total time for each team in ascending order of time.</li> <li>The total time is the sum of the time consumed for each problem solved. The time consumed for a solved problem is the time elapsed from the beginning of the contest to the submittal of the first accepted run plus 20 penalty minutes for every previously rejected run for that problem. There is no time consumed for a problem that is not solved.</li> <li>Compilation error will not count towards the penalty.</li> <li>The decision of the organizers in declaring the results will be final. No queries in this regard will be entertained.</li> <li>Any participant found to be indulging in any form of malpractice will be immediately disqualified.</li> </ul> <div class=""><b>Note: You can now "Code, Compile, and Run" your codes on <a href="/ide" target="_blank">Online IDE</a>.</b></div></div></div></div><div id="block-contest_moderation-0" class="block block-contest_moderation">
+  <div class="r1 t"></div><div class="r2"></div><div class="r3"></div><div class="r4"></div><div class="r5"></div>
+  <div class="content">
+    <h3>Announcements</h3>    <div id='announce_content'>
+    <p><b>13:10 IST: </b>The printer is working now.</p>
+<p><b>12:05 IST: </b>The printer is not working for the moment. Please do not give any thing for print for now. We are looking into it. We will let you know once the printer is up. Inconvinience is regretted.</p>
+<p>There are some differences between printed statements and final statements at Codechef page. Please note these changes once.</p>
+<p><b>10:00 IST:</b> Please read problem B from contest page rather than the printed statements.</p>
+<p><b>10:00 IST:</b> In problem I, there is additional constraint added, which is "All strings in array A are distinct." and "All strings in array B are distinct."</p>
+<p><b>10:00 IST:</b> In problems D and E, a parameter <b>T</b> denoting number of test cases have been added into input section. Please check the statement to get constraints on <b>T</b> for the individual problems."</p>
+<p><b>10:00 IST:</b> In problems E, there is a change in the constraints too. Current constraints can be seen at the Codechef site. These are provided here too.</p>
+<ul>
+<li><b>1 ≤ N ≤ 100</b></li>
+<li><b>0 ≤ M ≤ 1000</b></li>
+<li><b>0 ≤ R<sub>i</sub>, B<sub>i</sub>, G<sub>i</sub> ≤ 100</b></li>
+<li><b>0 ≤ T<sub>i</sub>, MinG<sub>i</sub>, K ≤ 3*10<sup>4</sup></b></li>
+</ul></div>
+
+<script type="text/javascript">
+(function(){
+	function refresh_announce() {
+	$.ajax({
+	  type: "GET",
+	  url: "/get/announcements/ACM16CHN",
+	  success: function (data) {
+			$("#announce_content").html(data);
+	  }
+	});
+	}
+	setInterval(refresh_announce,'120000');        
+})();
+</script>  </div>
+  <div class="r5"></div><div class="r4"></div><div class="r3"></div><div class="r2"></div><div class="r1 b"></div>
+</div>
+                      </div>
+                    </div>
+                    <div id="sidebar-content" class="cols-2">
+                      <div class="content-spacer">
+                        
+                          <div class="rounded-block">
+                            <div class="rounded-b-header">
+                              <div class="rounded-b-footer"><div id="block-block-75" class="block block-block">
+  <div class="r1 t"></div><div class="r2"></div><div class="r3"></div><div class="r4"></div><div class="r5"></div>
+  <div class="content">
+        
+<div class="center topbox-small-2" style="text-align: center; width:305px; margin-bottom: 15px;"><h3>CONTEST RANKS</h3>
+</div>
+<div style="width:305px;" id="contest-ranks" >
+    <div style="text-align: center; margin:auto;">
+        Click <a href="/rankings/ACM16CHN">here</a> for the contest Ranks.
+    </div>
+</div>  </div>
+  <div class="r5"></div><div class="r4"></div><div class="r3"></div><div class="r2"></div><div class="r1 b"></div>
+</div>
+<div id="block-block-71" class="block block-block">
+  <div class="r1 t"></div><div class="r2"></div><div class="r3"></div><div class="r4"></div><div class="r5"></div>
+  <div class="content">
+        <link rel="stylesheet" href="../../../../_assets/9e/9e100b7a97c16c7d25d2b66ee11f12febaba1669.css">
+<link rel="stylesheet" href="../../../../_assets/d6/d6ef5ff33a7460ffe48f9c4f9298a6e8ee2e810c.css">
+<link rel="stylesheet" href="../../../../_assets/a4/a4cf2d618653f003f960342f634ee8ac2521087d.css">
+<style>
+    .generic-dialog-box .content{
+        max-width: 510px;
+        width: 510px;
+    }
+</style>
+<script>
+    setTimeout(function () {
+        invokeGenericModal(
+            {
+                message: "<div style='padding: 1.5rem;'><div class='ccl-margin-auto'><div class='ccl-align-c'><div class='ccl-font-h2 ccl-margin-s ' style='font-size:7rem;'> ☹</div><div class='ccl-font-h2 ccl-margin-s ccl-border-bottom ccl-padding-s'>This contest has ended</div><div><div class='ccl-font-p ccl-font-bold '>You can access the problems in the practice section <a href='/problems/easy'>here.</a></div><div class='ccl-font-p '>OR</div><div class='  cl-margin-s'></div><div class='ccl-font-p  ccl-font-bold  ccl-margin-s'>You can join in our hot &amp; sizzling contests below :</div><div class='ccl-clearfix ccl-margin-s ccl-mw-bar'><div class='ccl-float-left ccl-width-40 ccl-border-right-white'>Contest Name</div><div class='ccl-float-left ccl-width-35 ccl-border-right-white'> Date</div><div class='ccl-float-left ccl-width-25'> Duration</div></div><div style='padding:.5rem;' class='ccl-clearfix ccl-padding-m ccl-margin-s ccl-border-bottom  ccl-font-s'><div class='ccl-align-l ccl-float-left ccl-width-40 ccl-border-right'><a class='ccl-ellipsis' href='/ZCOPRAC' title='Past ZCO Problems'>Past ZCO Problems</a></div><div class='ccl-float-left ccl-width-35 ccl-border-right'>5th Nov 18, 12:00 AM IST</div><div class='ccl-float-left ccl-width-25' title='5 years 5 months 22ays days   '>48000 hours</div></div><div style='padding:.5rem;' class='ccl-clearfix ccl-padding-m ccl-margin-s ccl-border-bottom  ccl-font-s'><div class='ccl-align-l ccl-float-left ccl-width-40 ccl-border-right'><a class='ccl-ellipsis' href='/INOIPRAC' title='Past INOI Problems'>Past INOI Problems</a></div><div class='ccl-float-left ccl-width-35 ccl-border-right'>5th Jan 19, 12:00 AM IST</div><div class='ccl-float-left ccl-width-25' title='5 years 5 months 22ays days   '>48000 hours</div></div></div><div class='ccl-align-l ccl-font-p ccl-font-bold'><a href='/contests'>more... </a></div></div></div></div>",
+                oneTime: false,
+                id: 'upcoming-contest-generic-popup-id',
+                areAllAllowed: false,
+                isLoginRequired: false,
+                closeCross: true
+            })
+    }, 3000);
+</script>  </div>
+  <div class="r5"></div><div class="r4"></div><div class="r3"></div><div class="r2"></div><div class="r1 b"></div>
+</div>
+</div>
+                            </div>
+                          </div>                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </td>
+        </tr>
+      </table>
+    </center>
+  </center>
+  <footer id="cc-footer-div">
+      <style>
+    .center-desc {
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 11px !important;
+    }
+
+    #cc-footer-div {
+        background: #fff;
+        border-top: 2px solid #cbcbcb;
+        padding-top: 55px;
+        font-family: Arial, sans-serif !important;
+        text-align: left !important;
+    }
+
+    .horizontal-list {
+        display: flex;
+        margin-left: 0 !important;
+        padding: 0px !important;
+        margin-bottom: 20px;
+    }
+
+    .horizontal-list li {
+        list-style: none;
+        font-size: 11px !important;
+        padding: 0px 5px 0px 0px !important;
+        height: 12px !important;
+    }
+
+    .horizontal-list li a {
+        color: #4a4a4a !important;
+        font-size: 11px !important;
+        text-decoration: underline;
+    }
+
+    .horizontal-list li a:hover {
+        text-decoration: underline !important;
+    }
+
+    .li-hr {
+        height: 11px;
+        width: 1px;
+        background: #4a4a4a;
+        display: block;
+        align-self: center;
+        margin-right: 5px;
+        position: relative;
+        top: 0.2em;
+    }
+
+    .footer-row {
+        width: 100%;
+        margin: 0 auto;
+        max-width: 950px;
+    }
+
+    .flex-row-footer {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .flex-row-footer p {
+        font-size: 11px !important;
+        color: #4a4a4a !important;
+        margin-bottom: 5px !important;
+    }
+
+    .flex-row-footer p a {
+        color: #4a4a4a !important;
+        text-decoration: underline !important;
+    }
+
+    .flex-row-footer p a:hover {
+        text-decoration: underline !important;
+    }
+
+    .flex-row-footer span {
+        color: #4a4a4a !important;
+        font-size: 11px !important;
+    }
+
+    .footer-uniq-div {
+        color: #4a4a4a !important;
+        font-size: 11px !important;
+        text-align: right;
+    }
+
+    .para-div {
+        margin: 10px 0 0 0 !important;
+    }
+
+    .para-div article h6 {
+        font-weight: 700 !important;
+        font-size: 13px !important;
+        color: #666 !important;
+        margin-bottom: 0 !important;
+    }
+
+    .para-div article h6 a {
+        text-decoration: underline !important;
+        color: #666 !important;
+    }
+
+    .para-div article h6 a:hover {
+        text-decoration: underline !important;
+    }
+
+    .para-div article p {
+        font-size: 12px !important;
+        color: #777 !important;
+        text-align: justify !important;
+        margin-bottom: 5px;
+        line-height: 1.6 !important;
+    }
+
+    .footer-flex-list {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 10px !important;
+        width: 795px;
+    }
+
+    .footer-flex-list h6 {
+        font-size: 13px !important;
+        font-weight: 700 !important;
+        text-decoration: underline !important;
+        color: #777 !important;
+    }
+
+    .inner-footer-div ul li {
+        list-style: none !important;
+        line-height: 25px !important;
+        padding: 0 !important;
+    }
+
+    .inner-footer-div li a {
+        list-style: none !important;
+        font-size: 12px !important;
+        color: #666 !important;
+        padding: 0 0 5px 0 !important;
+        text-decoration: underline !important;
+    }
+
+    .inner-footer-div li a:hover {
+        text-decoration: underline !important;
+    }
+
+    .inner-footer-div ul {
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    .inner-footer-div {
+        margin-right: 20px;
+    }
+</style>
+
+<script language="javascript" type="text/javascript">
+    function savedServerOffset(ts) {
+        ts = ts * 1000;
+        now = Date.now();
+        offset = now - ts;
+        return offset;
+    }
+
+    function formatTime(offset) {
+        ts = Date.now() - offset;
+        now = new Date(ts);
+        localtime = new Date();
+        hour = now.getHours();
+        min = now.getMinutes();
+        sec = now.getSeconds();
+
+        if (min <= 9) {
+            min = "0" + min;
+        }
+        if (sec <= 9) {
+            sec = "0" + sec;
+        }
+        if (hour > 12) {
+            hour = hour - 12;
+            add = " PM";
+        } else {
+            hour = hour;
+            add = " AM";
+        }
+        if (hour == 12) {
+            add = " PM";
+        }
+        if (hour == 00) {
+            hour = "12";
+        }
+
+        $('#server-time').html(((hour <= 9) ? "0" + hour : hour) + ":" + min + ":" + sec + add);
+
+        nextSec = (now.getTime() + 1000);
+
+        setTimeout("formatTime(" + offset + ")", 1000);
+    }
+
+    function getDtTimeZone() {
+        var rightNow = new Date();
+        var toDay = new Date(rightNow.getFullYear(), 0, 1, 0, 0, 0, 0);
+        var temp = toDay.toGMTString();
+        var date2 = new Date(temp.substring(0, temp.lastIndexOf(" ") - 1));
+        var stdTime = (toDay - date2) / (1000 * 60 * 60);
+        return stdTime;
+    }
+
+</script>
+<div class="footer-row">
+    <p class="center-desc"><u>CodeChef is a competitive programming community</u></p>
+</div>
+<div class="footer-row flex-row-footer">
+    <div>
+        <ul class="horizontal-list">
+            <li><a href="/aboutus/">About CodeChef</a></li>
+            <div class="li-hr"></div>
+            <li><a href="/contactus">Contact Us</a></li>
+        </ul>
+        <p>CodeChef uses SPOJ &copy; by <a href="https://www.sphere-research.com" target="_blank">Sphere Research
+                Labs</a><br>In order to report copyright violations of any kind, send in an email to <a
+                    href="mailto:copyright@codechef.com">copyright@codechef.com</a></p>
+    </div>
+
+    <div>
+        <div class="footer-uniq-div">The time now is: <span id="server-time"></span><br/>
+            <span>Your IP: <span>54.236.35.159</span></span>
+            <script language='javascript'>formatTime(savedServerOffset('1604045896'));</script>        </div>
+    </div>
+</div>
+<div class="footer-row">
+    <div class="para-div">
+        <article>
+            <h6><a href="/">CodeChef</a> - A Platform for Aspiring Programmers</h6>
+            <p>CodeChef was created as a platform to help programmers make it big in the world of
+                <strong>algorithms</strong>, <strong>computer programming</strong>, and <strong>programming
+                    contests</strong>. At CodeChef we work hard to revive the geek in you by hosting a <strong>programming
+                    contest</strong> at the start of the month and two smaller programming challenges at the middle and
+                end of the month. We also aim to have training sessions and discussions related to
+                <strong>algorithms</strong>, <strong>binary search</strong>, technicalities like <strong>array
+                    size</strong> and the likes. Apart from providing a platform for <strong>programming
+                    competitions</strong>, CodeChef also has various algorithm tutorials and forum discussions to help
+                those who are new to the world of <strong>computer programming</strong>.</p>
+        </article>
+
+        <article>
+            <h6><a href="/problems/easy">Practice Section</a> - A Place to hone your 'Computer Programming Skills'</h6>
+            <p>Try your hand at one of our many practice problems and submit your solution in the language of your
+                choice. Our <strong>programming contest</strong> judge accepts solutions in over 55+ programming
+                languages. Preparing for coding contests were never this much fun! Receive points, and move up through
+                the CodeChef ranks. Use our practice section to better prepare yourself for the multiple <strong>programming
+                    challenges</strong> that take place through-out the month on CodeChef.</p>
+        </article>
+
+        <article>
+            <h6><a href="/contests">Compete</a> - Monthly Programming Contests, Cook-off and Lunchtime</h6>
+            <p>Here is where you can show off your <strong>computer programming skills</strong>. Take part in our 10
+                days long monthly coding contest and the shorter format Cook-off and Lunchtime <strong>coding
+                    contests</strong>. Put yourself up for recognition and win great prizes. Our <strong>programming
+                    contests</strong> have prizes worth up to INR 20,000 (for Indian Community), $700 (for Global
+                Community) and lots more CodeChef goodies up for grabs.</p>
+        </article>
+    </div>
+</div>
+
+<div class="footer-row">
+    <div class="footer-flex-list">
+        <div class="inner-footer-div">
+            <h6>Programming Tools</h6>
+            <ul>
+                <li><a href="/ide">Online IDE</a></li>
+                <li><a href="/contests#future-contests">Upcoming Coding Contests</a></li>
+                <li><a href="/hostyourcontest">Contest Hosting</a></li>
+                <li><a href="/problemsetting">Problem Setting</a></li>
+                <li><a href="/wiki/tutorials">CodeChef Tutorials</a></li>
+                <li><a href="/wiki">CodeChef Wiki</a></li>
+            </ul>
+        </div>
+
+        <div class="inner-footer-div">
+            <h6>Practice Problems</h6>
+            <ul>
+                <li><a href="/problems/easy">Easy</a></li>
+                <li><a href="/problems/medium">Medium</a></li>
+                <li><a href="/problems/hard">Hard</a></li>
+                <li><a href="/problems/challenge">Challenge</a></li>
+                <li><a href="/problems/extcontest">Peer</a></li>
+                <li><a href="/problems/school">School</a></li>
+                <li><a href="/wiki/faq">FAQ's</a></li>
+            </ul>
+        </div>
+
+        <div class="inner-footer-div">
+            <h6>Initiatives</h6>
+            <ul>
+                <li><a href="/goforgold">Go for Gold</a></li>
+                <li><a href="/school">CodeChef for Schools</a></li>
+                <li><a href="/campus_chapter">Campus Chapters</a></li>
+                <li><a href="https://business.codechef.com">CodeChef for Business</a></li>
+            </ul>
+        </div>
+
+        <div class="inner-footer-div">
+            <h6>Policy</h6>
+            <ul>
+                <li><a href="/terms">Terms of Service</a></li>
+                <li><a href="/privacy-policy">Privacy Policy</a></li>
+                <li><a href="/refund-policy">Refund Policy</a></li>
+                <li><a href="/codeofconduct">Code of Conduct</a></li>
+                <li><a href="/bug-bounty-program">Bug Bounty Program</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+<script type="text/javascript">
+    var _gaq = _gaq || [];
+    _gaq.push(['_setAccount', 'UA-53602-42']);
+    _gaq.push(['_trackPageview']);
+
+    (function () {
+        var ga = document.createElement('script');
+        ga.type = 'text/javascript';
+        ga.async = true;
+        ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+        var s = document.getElementsByTagName('script')[0];
+        s.parentNode.insertBefore(ga, s);
+    })();
+</script>
+
+<!-- Facebook Pixel Code -->
+<script>
+    !function (f, b, e, v, n, t, s) {
+        if (f.fbq) return;
+        n = f.fbq = function () {
+            n.callMethod ?
+                n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+        };
+        if (!f._fbq) f._fbq = n;
+        n.push = n;
+        n.loaded = !0;
+        n.version = '2.0';
+        n.queue = [];
+        t = b.createElement(e);
+        t.async = !0;
+        t.src = v;
+        s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '460995904241257');
+    fbq('track', 'PageView');
+
+</script>
+<noscript>
+    <img height="1" width="1" src="https://www.facebook.com/tr?id=460995904241257&ev=PageView
+   &noscript=1"/>
+</noscript>
+<!-- End Facebook Pixel Code -->
+
+<!-- Linkedin Code -->
+<script type="text/javascript">
+    _linkedin_data_partner_id = "93463";
+
+</script>
+<script type="text/javascript">
+    (function () {
+        var s = document.getElementsByTagName("script")[0];
+        var b = document.createElement("script");
+        b.type = "text/javascript";
+        b.async = true;
+        b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+        s.parentNode.insertBefore(b, s);
+    })();
+</script>
+<noscript><img height="1" width="1" style="display:none;" alt=""
+               src="../../../../_assets/50/50b30fd5f87c85fe5cba2635cb83316ca71250d7.gif"/></noscript>
+<!-- Linkedin Code End -->
+  </footer>
+    <script type="text/javascript">
+        _linkedin_data_partner_id = "93463";
+        </script><script type="text/javascript">
+        (function(){var s = document.getElementsByTagName("script")[0];
+        var b = document.createElement("script");
+        b.type = "text/javascript";b.async = true;
+        b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+        s.parentNode.insertBefore(b, s);})();
+        </script>
+        <noscript>
+        <img height="1" width="1" style="display:none;" alt="" src="../../../../_assets/50/50b30fd5f87c85fe5cba2635cb83316ca71250d7.gif" />
+        </noscript>
+        <script>
+    $(document).ready(function(){
+      var cookie_name = "i-love-cookies";
+      show_hide_cookie_notification(cookie_name);
+      $("#gdpr-i-love-cookies").click(function(){
+        cCookie(cookie_name,"yes",{expires:30,path:"/",secure: true});
+        show_hide_cookie_notification(cookie_name);
+      });
+
+      function show_hide_cookie_notification(cookie_name){
+        var value = cCookie(cookie_name);
+        if(value == "yes"){
+          $("#gdpr-cookie-notif").fadeOut();
+        }else{
+          $("#gdpr-cookie-notif").fadeIn();
+        }
+      }
+
+    });</script><div id="gdpr-cookie-notif" class="global--announcement" style="display: none;">
+    <div class="global--announcement__content">
+      <p>We use cookies to improve your experience and for analytical purposes.<br>Read our <a href="/privacy-policy">Privacy Policy</a> and <a href="/terms">Terms</a> to know more. You consent to our cookies if you continue to use our website.</p>
+    </div>
+    <div class="global--announcement__action">
+      <button id="gdpr-i-love-cookies" class="button grey tiny">Okay</button>
+    </div>
+  </div></body>
+</html>
