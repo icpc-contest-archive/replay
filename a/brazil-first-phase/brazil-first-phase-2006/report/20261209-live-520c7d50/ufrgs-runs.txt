@@ -1,0 +1,399 @@
+CSUS Programming Contest Control System
+Version 8.7 20051115 04 (November 15th, 2005 11:59pm)
+Date: Sat Sep 09 19:13:06 BRT 2006
+Report from site 1 (Site 1)
+Contest started Sat Sep 09 14:03:49 BRT 2006
+Contest running false
+Contest stopped Sat Sep 09 19:03:54 BRT 2006
+Contest elapsed 05:00:04
+Contest length  05:00:00
+
+Next Team ID      : 6
+Next Judge ID     : 3
+Next CJ ID        : 1
+Next Board ID     : 3
+Next Admin ID     : 2
+Next Run ID       : 32
+Next Clar ID      : 14
+Reset Contest ID  : SiteId20060909154356
+
+
+Contest Data (options) 
+ Stop Team View Run Time: 300
+            Show Judges : Team Numbers and Names
+
+
+-- Teams --
+
+1:1 :team1 :C--
+1:2 :team2 :Veni Vidi Duci
+1:3 :team3 :Taquaraço
+1:4 :team4 :Faccat
+1:5 :team5 :team5 INACTIVE
+-- Languages --
+Language 1
+   version      : 3
+   (Site Info)  : null:1
+   display name : C
+   compiler cmd : c:\pc2\doc.bat {:basename}
+   executble ext: {:basename}.exe
+   source exts  : 
+   EXE cmdline  : {:basename}.exe
+Language 2
+   version      : 3
+   (Site Info)  : null:2
+   display name : C++
+   compiler cmd : c:\pc2\docpp.bat {:basename}
+   executble ext: {:basename}.exe
+   source exts  : 
+   EXE cmdline  : {:basename}.exe
+Language 3
+   version      : 3
+   (Site Info)  : null:3
+   display name : Pascal
+   compiler cmd : c:\pc2\dopas.bat {:basename}
+   executble ext: {:basename}.exe
+   source exts  : 
+   EXE cmdline  : {:basename}.exe
+Language 4
+   version      : 5
+   (Site Info)  : null:4
+   display name : Java
+   compiler cmd : c:\pc2\dojava.bat {:basename}
+   executble ext: {:basename}.class
+   source exts  : 
+   EXE cmdline  : java {:basename}
+
+-- Problems --
+
+A Circuito Bioquímico Digital
+   revision       : 1
+   (Site Info)    : null:1
+   Balloon Color  : azul
+   goToChiefJudge : No
+   datafile       : circuito.in
+   ans filename   : circuito.sol
+   time out limit : 10 secs.
+   Scoring type   : Standard
+
+   Do validation  : true
+   Validator Prog : Validator.jar
+   Validator Cmd  : java -cp Validator.jar Validator {:infile} {:outfile} {:ansfile} {:resfile} -pc2 10 false
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : true
+   Using Ignore   : false 10
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : circuito.in
+   Path      1    : C:\Documents and Settings\aluno\Desktop\testset_maratona2006\circuito.in
+   MD5       1    : 71-68100-774703099-97-258831-127283-5210618117-73
+    Ans data 1    : circuito.sol
+   Path      1    : C:\Documents and Settings\aluno\Desktop\testset_maratona2006\circuito.sol
+   MD5       1    : 191390-1141376-70-8-8-93-4-73-1204-803-9-54-7327
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+B O Problema da Parada
+   revision       : 1
+   (Site Info)    : null:2
+   Balloon Color  : vermelho
+   goToChiefJudge : No
+   datafile       : parada.in
+   ans filename   : parada.sol
+   time out limit : 1 secs.
+   Scoring type   : Standard
+
+   Do validation  : true
+   Validator Prog : Validator.jar
+   Validator Cmd  : java -cp Validator.jar Validator {:infile} {:outfile} {:ansfile} {:resfile} -pc2 10 false
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : true
+   Using Ignore   : false 10
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : parada.in
+   Path      1    : C:\Documents and Settings\aluno\Desktop\testset_maratona2006\parada.in
+   MD5       1    : -73-64-14-952419-68-274684103-551081675-42-89-31-3191
+    Ans data 1    : parada.sol
+   Path      1    : C:\Documents and Settings\aluno\Desktop\testset_maratona2006\parada.sol
+   MD5       1    : -11975-10068-94-27-95-126-2-11323-6343111-4466-42-83-5670
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+C Países em Guerra
+   revision       : 1
+   (Site Info)    : null:3
+   Balloon Color  : verde
+   goToChiefJudge : No
+   datafile       : paises.in
+   ans filename   : paises.sol
+   time out limit : 2 secs.
+   Scoring type   : Standard
+
+   Do validation  : true
+   Validator Prog : Validator.jar
+   Validator Cmd  : java -cp Validator.jar Validator {:infile} {:outfile} {:ansfile} {:resfile} -pc2 10 false
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : true
+   Using Ignore   : false 10
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : paises.in
+   Path      1    : C:\Documents and Settings\aluno\Desktop\testset_maratona2006\paises.in
+   MD5       1    : -95-783588632135104-11-55-68-48-31104-22-128-11-53-102
+    Ans data 1    : paises.sol
+   Path      1    : C:\Documents and Settings\aluno\Desktop\testset_maratona2006\paises.sol
+   MD5       1    : 109-9121-117-97-65111-102-7936-8711632-17-97-9485-50-59-126
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+D Energia x Tempo
+   revision       : 1
+   (Site Info)    : null:4
+   Balloon Color  : amarelo
+   goToChiefJudge : No
+   datafile       : energia.in
+   ans filename   : energia.sol
+   time out limit : 2 secs.
+   Scoring type   : Standard
+
+   Do validation  : true
+   Validator Prog : Validator.jar
+   Validator Cmd  : java -cp Validator.jar Validator {:infile} {:outfile} {:ansfile} {:resfile} -pc2 10 false
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : true
+   Using Ignore   : false 10
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : energia.in
+   Path      1    : C:\Documents and Settings\aluno\Desktop\testset_maratona2006\energia.in
+   MD5       1    : 15-81111999-78-122-98-10969666569134-76-12-368826
+    Ans data 1    : energia.sol
+   Path      1    : C:\Documents and Settings\aluno\Desktop\testset_maratona2006\energia.sol
+   MD5       1    : -111-57-5817-109-72-15-2-1244556105-1139455-90-121-8712512
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+E MegaDamas
+   revision       : 1
+   (Site Info)    : null:5
+   Balloon Color  : branco
+   goToChiefJudge : No
+   datafile       : damas.in
+   ans filename   : damas.sol
+   time out limit : 2 secs.
+   Scoring type   : Standard
+
+   Do validation  : true
+   Validator Prog : Validator.jar
+   Validator Cmd  : java -cp Validator.jar Validator {:infile} {:outfile} {:ansfile} {:resfile} -pc2 10 false
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : true
+   Using Ignore   : false 10
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : damas.in
+   Path      1    : C:\Documents and Settings\aluno\Desktop\testset_maratona2006\damas.in
+   MD5       1    : 22-68-11898-126-99104-102-59-87-83-50-43127-102-49-110-103117
+    Ans data 1    : damas.sol
+   Path      1    : C:\Documents and Settings\aluno\Desktop\testset_maratona2006\damas.sol
+   MD5       1    : -119-99-59-172692-22-74-4-96-11296106-703640105-3-66109
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+F Copa do Mundo
+   revision       : 1
+   (Site Info)    : null:6
+   Balloon Color  : violeta
+   goToChiefJudge : No
+   datafile       : copa.in
+   ans filename   : copa.sol
+   time out limit : 2 secs.
+   Scoring type   : Standard
+
+   Do validation  : true
+   Validator Prog : Validator.jar
+   Validator Cmd  : java -cp Validator.jar Validator {:infile} {:outfile} {:ansfile} {:resfile} -pc2 10 false
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : true
+   Using Ignore   : false 10
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : copa.in
+   Path      1    : C:\Documents and Settings\aluno\Desktop\testset_maratona2006\copa.in
+   MD5       1    : -36-2-66-15-22-88105-114-29-14-1-12511310951-33-6-29-23-120
+    Ans data 1    : copa.sol
+   Path      1    : C:\Documents and Settings\aluno\Desktop\testset_maratona2006\copa.sol
+   MD5       1    : 12678861053051-21107012366119-82381014-1337667
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+G Rota Crítica
+   revision       : 1
+   (Site Info)    : null:7
+   Balloon Color  : marrom
+   goToChiefJudge : No
+   datafile       : rota.in
+   ans filename   : rota.sol
+   time out limit : 2 secs.
+   Scoring type   : Standard
+
+   Do validation  : true
+   Validator Prog : Validator.jar
+   Validator Cmd  : java -cp Validator.jar Validator {:infile} {:outfile} {:ansfile} {:resfile} -pc2 10 false
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : true
+   Using Ignore   : false 10
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : rota.in
+   Path      1    : C:\Documents and Settings\aluno\Desktop\testset_maratona2006\rota.in
+   MD5       1    : -361861-120651-113110-31-10458-11120-3768-15-63-101-17-76
+    Ans data 1    : rota.sol
+   Path      1    : C:\Documents and Settings\aluno\Desktop\testset_maratona2006\rota.sol
+   MD5       1    : 60-47-18122-94-34880108-100-276-11686-85118-21-9912423
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+H Amigos ou Inimigos?
+   revision       : 1
+   (Site Info)    : null:8
+   Balloon Color  : preto
+   goToChiefJudge : No
+   datafile       : amigos.in
+   ans filename   : amigos.sol
+   time out limit : 2 secs.
+   Scoring type   : Standard
+
+   Do validation  : true
+   Validator Prog : Validator.jar
+   Validator Cmd  : java -cp Validator.jar Validator {:infile} {:outfile} {:ansfile} {:resfile} -pc2 10 false
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : true
+   Using Ignore   : false 10
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : amigos.in
+   Path      1    : C:\Documents and Settings\aluno\Desktop\testset_maratona2006\amigos.in
+   MD5       1    : 48114-83-92-12618-978-5744847-97-118-93-8834-108-56127
+    Ans data 1    : amigos.sol
+   Path      1    : C:\Documents and Settings\aluno\Desktop\testset_maratona2006\amigos.sol
+   MD5       1    : -8-53104-4757116-12610092-7565-1139-19-4869-21-1776-122
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+
+-- Balloon Colors --
+color information for board1 from site 1
+color information for site 1
+board.prob1Color=azul
+board.prob2Color=vermelho
+board.prob3Color=verde
+board.prob4Color=amarelo
+board.prob5Color=branco
+board.prob6Color=violeta
+board.prob7Color=marrom
+board.prob8Color=preto
+color information for site 2
+no colors defined
+color information for site 3
+no colors defined
+color information for site 4
+no colors defined
+
+-- Judgements --
+There are 8 judgements names
+Judgement:0:Yes
+Judgement:1:No - Compilation Error
+Judgement:2:No - Run-time Error
+Judgement:3:No - Time-limit Exceeded
+Judgement:4:No - Wrong Answer
+Judgement:5:No - Excessive Output
+Judgement:6:No - Output Format Error
+Judgement:7:No - Other - Contact Staff
+
+-- Runs --
+run 1|site 1|proxy 0|team 1|Team1:C--|prob 1:Circuito Bioquímico Digital|lang 1:C|os Windows XP|tocj false|jc true|sel false|13|rid SiteId20060909154356|mmfr false|del? false|jt 15|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 2|site 1|proxy 0|team 1|Team1:C--|prob 1:Circuito Bioquímico Digital|lang 1:C|os Windows XP|tocj false|jc true|sel false|20|rid SiteId20060909154356|mmfr true|del? false|jt 20|jby Site 1 judge1|jci 0:Yes|
+run 3|site 1|proxy 0|team 3|Team3:Taquaraço|prob 1:Circuito Bioquímico Digital|lang 1:C|os Windows XP|tocj false|jc true|sel false|32|rid SiteId20060909154356|mmfr true|del? false|jt 32|jby Site 1 judge1|jci 0:Yes|
+run 4|site 1|proxy 0|team 3|Team3:Taquaraço|prob 6:Copa do Mundo|lang 1:C|os Windows XP|tocj false|jc true|sel false|41|rid SiteId20060909154356|mmfr true|del? false|jt 44|jby Site 1 judge1|jci 0:Yes|
+run 5|site 1|proxy 0|team 2|Team2:Veni Vidi Duci|prob 1:Circuito Bioquímico Digital|lang 2:C++|os Windows XP|tocj false|jc true|sel false|44|rid SiteId20060909154356|mmfr true|del? false|jt 44|jby Site 1 judge1|jci 0:Yes|
+run 6|site 1|proxy 0|team 1|Team1:C--|prob 6:Copa do Mundo|lang 1:C|os Windows XP|tocj false|jc true|sel false|49|rid SiteId20060909154356|mmfr false|del? false|jt 50|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 7|site 1|proxy 0|team 2|Team2:Veni Vidi Duci|prob 3:Países em Guerra|lang 2:C++|os Windows XP|tocj false|jc true|sel false|49|rid SiteId20060909154356|mmfr false|del? false|jt 51|jby Site 1 judge1|jci 3:No - Time-limit Exceeded|
+run 8|site 1|proxy 0|team 1|Team1:C--|prob 6:Copa do Mundo|lang 1:C|os Windows XP|tocj false|jc true|sel false|67|rid SiteId20060909154356|mmfr true|del? false|jt 68|jby Site 1 judge1|jci 0:Yes|
+run 9|site 1|proxy 0|team 1|Team1:C--|prob 3:Países em Guerra|lang 1:C|os Windows XP|tocj false|jc true|sel false|78|rid SiteId20060909154356|mmfr false|del? false|jt 80|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 10|site 1|proxy 0|team 1|Team1:C--|prob 3:Países em Guerra|lang 1:C|os Windows XP|tocj false|jc true|sel false|84|rid SiteId20060909154356|mmfr false|del? false|jt 88|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 11|site 1|proxy 0|team 1|Team1:C--|prob 3:Países em Guerra|lang 1:C|os Windows XP|tocj false|jc true|sel false|95|rid SiteId20060909154356|mmfr false|del? false|jt 96|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 12|site 1|proxy 0|team 2|Team2:Veni Vidi Duci|prob 6:Copa do Mundo|lang 2:C++|os Windows XP|tocj false|jc true|sel false|96|rid SiteId20060909154356|mmfr true|del? false|jt 96|jby Site 1 judge1|jci 0:Yes|
+run 13|site 1|proxy 0|team 1|Team1:C--|prob 3:Países em Guerra|lang 1:C|os Windows XP|tocj false|jc true|sel false|100|rid SiteId20060909154356|mmfr false|del? false|jt 104|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 14|site 1|proxy 0|team 1|Team1:C--|prob 3:Países em Guerra|lang 1:C|os Windows XP|tocj false|jc true|sel false|125|rid SiteId20060909154356|mmfr true|del? false|jt 126|jby Site 1 judge1|jci 0:Yes|
+run 15|site 1|proxy 0|team 2|Team2:Veni Vidi Duci|prob 4:Energia x Tempo|lang 2:C++|os Windows XP|tocj false|jc true|sel false|125|rid SiteId20060909154356|mmfr false|del? false|jt 127|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 16|site 1|proxy 0|team 2|Team2:Veni Vidi Duci|prob 4:Energia x Tempo|lang 2:C++|os Windows XP|tocj false|jc true|sel false|139|rid SiteId20060909154356|mmfr true|del? false|jt 140|jby Site 1 judge1|jci 0:Yes|
+run 17|site 1|proxy 0|team 3|Team3:Taquaraço|prob 7:Rota Crítica|lang 1:C|os Windows XP|tocj false|jc true|sel false|174|rid SiteId20060909154356|mmfr false|del? false|jt 175|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 18|site 1|proxy 0|team 3|Team3:Taquaraço|prob 7:Rota Crítica|lang 1:C|os Windows XP|tocj false|jc true|sel false|210|rid SiteId20060909154356|mmfr false|del? false|jt 211|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 19|site 1|proxy 0|team 3|Team3:Taquaraço|prob 7:Rota Crítica|lang 2:C++|os Windows XP|tocj false|jc true|sel false|218|rid SiteId20060909154356|mmfr false|del? false|jt 220|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 20|site 1|proxy 0|team 2|Team2:Veni Vidi Duci|prob 8:Amigos ou Inimigos?|lang 2:C++|os Windows XP|tocj false|jc true|sel false|248|rid SiteId20060909154356|mmfr false|del? false|jt 262|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 21|site 1|proxy 0|team 3|Team3:Taquaraço|prob 7:Rota Crítica|lang 1:C|os Windows XP|tocj false|jc true|sel false|254|rid SiteId20060909154356|mmfr false|del? false|jt 256|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 22|site 1|proxy 0|team 2|Team2:Veni Vidi Duci|prob 8:Amigos ou Inimigos?|lang 2:C++|os Windows XP|tocj false|jc true|sel false|257|rid SiteId20060909154356|mmfr true|del? false|jt 261|jby Site 1 judge1|jci 0:Yes|
+run 23|site 1|proxy 0|team 1|Team1:C--|prob 5:MegaDamas|lang 1:C|os Windows XP|tocj false|jc true|sel false|274|rid SiteId20060909154356|mmfr false|del? false|jt 300|jby Site 1 judge2|jci 4:No - Wrong Answer|
+run 24|site 1|proxy 0|team 3|Team3:Taquaraço|prob 3:Países em Guerra|lang 1:C|os Windows XP|tocj false|jc true|sel false|279|rid SiteId20060909154356|mmfr false|del? false|jt 296|jby Site 1 judge2|jci 2:No - Run-time Error|
+run 25|site 1|proxy 0|team 1|Team1:C--|prob 5:MegaDamas|lang 1:C|os Windows XP|tocj false|jc true|sel false|286|rid SiteId20060909154356|mmfr false|del? false|jt 300|jby Site 1 judge2|jci 4:No - Wrong Answer|
+run 26|site 1|proxy 0|team 2|Team2:Veni Vidi Duci|prob 3:Países em Guerra|lang 2:C++|os Windows XP|tocj false|jc true|sel false|287|rid SiteId20060909154356|mmfr false|del? false|jt 298|jby Site 1 judge2|jci 3:No - Time-limit Exceeded|
+run 27|site 1|proxy 0|team 1|Team1:C--|prob 5:MegaDamas|lang 1:C|os Windows XP|tocj false|jc true|sel false|295|rid SiteId20060909154356|mmfr false|del? false|jt 300|jby Site 1 judge2|jci 4:No - Wrong Answer|
+run 28|site 1|proxy 0|team 4|Team4:Faccat|prob 1:Circuito Bioquímico Digital|lang 1:C|os Windows XP|tocj false|jc true|sel false|295|rid SiteId20060909154356|mmfr false|del? false|jt 298|jby Site 1 judge2|jci 4:No - Wrong Answer|
+run 29|site 1|proxy 0|team 3|Team3:Taquaraço|prob 3:Países em Guerra|lang 1:C|os Windows XP|tocj false|jc true|sel false|298|rid SiteId20060909154356|mmfr false|del? false|jt 299|jby Site 1 judge2|jci 3:No - Time-limit Exceeded|
+run 30|site 1|proxy 0|team 3|Team3:Taquaraço|prob 7:Rota Crítica|lang 1:C|os Windows XP|tocj false|jc true|sel false|298|rid SiteId20060909154356|mmfr false|del? false|jt 299|jby Site 1 judge2|jci 4:No - Wrong Answer|
+run 31|site 1|proxy 0|team 3|Team3:Taquaraço|prob 7:Rota Crítica|lang 1:C|os Windows XP|tocj false|jc true|sel false|299|rid SiteId20060909154356|mmfr false|del? false|jt 300|jby Site 1 judge2|jci 4:No - Wrong Answer|
+
+Settings revised/changed 128 times. (DBL=13)
+Done at Sat Sep 09 19:13:07 BRT 2006
+Contact us at: pc2@ecs.csus.edu or http://www.ecs.csus.edu/pc2 
+

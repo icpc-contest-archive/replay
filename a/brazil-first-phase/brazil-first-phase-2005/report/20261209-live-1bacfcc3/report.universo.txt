@@ -1,0 +1,340 @@
+CSUS Programming Contest Control System
+Version 8.6 20050510 00 (May 10th, 2005 7:55pm)
+Date: Sat Sep 10 19:06:05 BRT 2005
+Report from site 1 (maratonajf)
+Contest started Sat Sep 10 14:04:40 BRT 2005
+Contest running false
+Contest stopped Sat Sep 10 19:05:02 BRT 2005
+Contest elapsed 05:00:22
+Contest length  05:00:00
+
+Next Team ID      : 4
+Next Judge ID     : 4
+Next CJ ID        : 1
+Next Board ID     : 2
+Next Admin ID     : 3
+Next Run ID       : 5
+Next Clar ID      : 1
+Reset Contest ID  : SiteId20050910170211
+
+
+Contest Data (options) 
+ Stop Team View Run Time: 300
+            Show Judges : Team Names only
+
+
+-- Teams -
+
+1:1 :team1 :Universo
+1:2 :team2 :Universo-Principal-Indicca
+1:3 :team3 :Universo-Microtools
+-- Languages --
+Language 1
+   version      : 2
+   (Site Info)  : null:1
+   display name : Pascal
+   compiler cmd : dcc32 {:mainfile}
+   executble ext: {:basename}.exe
+   source exts  : 
+   EXE cmdline  : {:basename}.exe
+Language 2
+   version      : 2
+   (Site Info)  : null:2
+   display name : C
+   compiler cmd : gcc {:mainfile} -o {:basename}
+   executble ext: {:basename}.exe
+   source exts  : 
+   EXE cmdline  : {:basename}.exe
+Language 3
+   version      : 2
+   (Site Info)  : null:3
+   display name : Java
+   compiler cmd : javac {:mainfile}
+   executble ext: {:basename}.class
+   source exts  : 
+   EXE cmdline  : java {:basename}
+Language 4
+   version      : 2
+   (Site Info)  : null:4
+   display name : C++
+   compiler cmd : g++-o {:basename} {:mainfile}
+   executble ext: {:basename}.exe
+   source exts  : 
+   EXE cmdline  : {:basename}.exe
+
+-- Problems --
+
+A Jogo do Bicho
+   revision       : 3
+   (Site Info)    : null:1
+   Balloon Color  : branco
+   goToChiefJudge : No
+   datafile       : bicho.in
+   ans filename   : bicho.out
+   time out limit : 1 secs.
+   Scoring type   : Standard
+
+   Do validation  : false
+   Validator Cmd  : <null>
+   Data from stdin: false
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : false
+   Using Ignore   : false 0
+
+   Test data 1    : bicho.in
+   Path      1    : C:\maratonajf\contest\bicho.in
+   MD5       1    : 47340-6260-49-11295-3112553-393934-77261177054-25
+    Ans data 1    : bicho.out
+   Path      1    : C:\maratonajf\solucao\bicho.out
+   MD5       1    : 122-34125-77011179-97-89-23-16-10669-127-106-6115651710
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+B Curso Universitário
+   revision       : 3
+   (Site Info)    : null:2
+   Balloon Color  : amarelo
+   goToChiefJudge : No
+   datafile       : curso.in
+   ans filename   : curso.out
+   time out limit : 2 secs.
+   Scoring type   : Standard
+
+   Do validation  : false
+   Validator Cmd  : <null>
+   Data from stdin: false
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : false
+   Using Ignore   : false 0
+
+   Test data 1    : curso.in
+   Path      1    : C:\maratonajf\contest\curso.in
+   MD5       1    : -41-46-14-110-95-70-96188-1081642118910551104-1204-110
+    Ans data 1    : curso.out
+   Path      1    : C:\maratonajf\solucao\curso.out
+   MD5       1    : 40347643-554891125-4086-233495662-9394-371261
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+C Redução de Pena
+   revision       : 3
+   (Site Info)    : null:3
+   Balloon Color  : rosa
+   goToChiefJudge : No
+   datafile       : pena.in
+   ans filename   : pena.out
+   time out limit : 10 secs.
+   Scoring type   : Standard
+
+   Do validation  : false
+   Validator Cmd  : <null>
+   Data from stdin: false
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : false
+   Using Ignore   : false 0
+
+   Test data 1    : pena.in
+   Path      1    : C:\maratonajf\contest\pena.in
+   MD5       1    : -3057-6971-4611229-9268-123-82-11380-71-54-1157157-54102
+    Ans data 1    : pena.out
+   Path      1    : C:\maratonajf\solucao\pena.out
+   MD5       1    : 117-88-44-85226112-31-283887-12458-21-13-126-106-1247581
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+D Cubos Coloridos
+   revision       : 3
+   (Site Info)    : null:4
+   Balloon Color  : laranja
+   goToChiefJudge : No
+   datafile       : cubos.in
+   ans filename   : cubos.out
+   time out limit : 1 secs.
+   Scoring type   : Standard
+
+   Do validation  : false
+   Validator Cmd  : <null>
+   Data from stdin: false
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : false
+   Using Ignore   : false 0
+
+   Test data 1    : cubos.in
+   Path      1    : C:\maratonajf\contest\cubos.in
+   MD5       1    : 62-112124875061888612258117-120-903958-74-115-11010
+    Ans data 1    : cubos.out
+   Path      1    : C:\maratonajf\solucao\cubos.out
+   MD5       1    : -2515119-54-10-511917336675-9771-546270-899-30-44
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+E Gerente do Espaço
+   revision       : 4
+   (Site Info)    : null:5
+   Balloon Color  : vermelho
+   goToChiefJudge : No
+   datafile       : espaco.in
+   ans filename   : espaco.out
+   time out limit : 10 secs.
+   Scoring type   : Standard
+
+   Do validation  : false
+   Validator Cmd  : <null>
+   Data from stdin: false
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : false
+   Using Ignore   : false 0
+
+   Test data 1    : espaco.in
+   Path      1    : C:\maratonajf\contest\espaco.in
+   MD5       1    : 1027262-101-11761-3427-11524-56-37-32-470410-72-96-101
+    Ans data 1    : espaco.out
+   Path      1    : C:\maratonajf\solucao\espaco.out
+   MD5       1    : 1437-211181077798-117-4219-7463-752910273-21-103125-87
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+F Tecle & Some
+   revision       : 4
+   (Site Info)    : null:6
+   Balloon Color  : azul
+   goToChiefJudge : No
+   datafile       : tecle.in
+   ans filename   : tecle.out
+   time out limit : 7 secs.
+   Scoring type   : Standard
+
+   Do validation  : false
+   Validator Cmd  : <null>
+   Data from stdin: false
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : false
+   Using Ignore   : false 0
+
+   Test data 1    : tecle.in
+   Path      1    : C:\maratonajf\contest\tecle.in
+   MD5       1    : -25-49-751-6-473378410878-6689-82-1117010211064-18
+    Ans data 1    : tecle.out
+   Path      1    : C:\maratonajf\solucao\tecle.out
+   MD5       1    : 3497916991524853-11029-33-28-1959-26-65-86118-979
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+G Regata de Cientistas
+   revision       : 4
+   (Site Info)    : null:7
+   Balloon Color  : verde
+   goToChiefJudge : No
+   datafile       : regata.in
+   ans filename   : regata.out
+   time out limit : 8 secs.
+   Scoring type   : Standard
+
+   Do validation  : false
+   Validator Cmd  : <null>
+   Data from stdin: false
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : false
+   Using Ignore   : false 0
+
+   Test data 1    : regata.in
+   Path      1    : C:\maratonajf\contest\regata.in
+   MD5       1    : -34123-107-75606-100-894412-38-79-1566-925877-1115330
+    Ans data 1    : regata.out
+   Path      1    : C:\maratonajf\solucao\regata.out
+   MD5       1    : -69100-1042314-93-9855-12714-71-96-103-1212133-27-45-89-108
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+H Piscina
+   revision       : 4
+   (Site Info)    : null:8
+   Balloon Color  : roxo
+   goToChiefJudge : No
+   datafile       : piscina.in
+   ans filename   : piscina.out
+   time out limit : 1 secs.
+   Scoring type   : Standard
+
+   Do validation  : false
+   Validator Cmd  : <null>
+   Data from stdin: false
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : false
+   Using Ignore   : false 0
+
+   Test data 1    : piscina.in
+   Path      1    : C:\maratonajf\contest\piscina.in
+   MD5       1    : 1348-8493-67-1095212358-96-2949116-824-1256468119-44
+    Ans data 1    : piscina.out
+   Path      1    : C:\maratonajf\solucao\piscina.out
+   MD5       1    : 7343-35-122113-312-37-113101-66-10956-119-107-437-119-12298
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+
+-- Balloon Colors --
+color information for board1 from site 1
+color information for site 1
+board.prob1Color=branco
+board.prob2Color=amarelo
+board.prob3Color=rosa
+board.prob4Color=laranja
+board.prob5Color=vermelho
+board.prob6Color=azul
+board.prob7Color=verde
+board.prob8Color=roxo
+
+-- Judgements --
+There are 8 judgements names
+Judgement:0:Yes
+Judgement:1:No - Compilation Error
+Judgement:2:No - Run-time Error
+Judgement:3:No - Time-limit Exceeded
+Judgement:4:No - Wrong Answer
+Judgement:5:No - Excessive Output
+Judgement:6:No - Output Format Error
+Judgement:7:No - Other - Contact Staff
+
+-- Runs --
+run 1|site 1|proxy 0|team 2|Team2:Universo-Principal-Indicca|prob 1:Jogo do Bicho|lang 1:Pascal|os Windows XP|tocj false|jc true|sel false|31|rid SiteId20050910170211|mmfr false|del? false|jt 35|jby 1|jci 1:No - Compilation Error|
+run 2|site 1|proxy 0|team 2|Team2:Universo-Principal-Indicca|prob 1:Jogo do Bicho|lang 1:Pascal|os Windows XP|tocj false|jc true|sel false|144|rid SiteId20050910170211|mmfr true|del? false|jt 155|jby 1|jci 0:Yes|
+run 3|site 1|proxy 0|team 1|Team1:Universo|prob 1:Jogo do Bicho|lang 1:Pascal|os Windows XP|tocj false|jc true|sel false|191|rid SiteId20050910170211|mmfr false|del? false|jt 200|jby 1|jci 1:No - Compilation Error|
+run 4|site 1|proxy 0|team 1|Team1:Universo|prob 1:Jogo do Bicho|lang 1:Pascal|os Windows XP|tocj false|jc true|sel false|208|rid SiteId20050910170211|mmfr true|del? false|jt 224|jby 1|jci 0:Yes|
+
+Settings revised/changed 128 times. (DBL=13)
+Done at Sat Sep 10 19:06:05 BRT 2005
+Contact us at: pc2@ecs.csus.edu or http://www.ecs.csus.edu/pc2 
+
