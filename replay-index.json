@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T17:58:04+00:00",
+ "generated": "2026-12-08T18:08:13+00:00",
  "shard": 1,
  "shards": {
   "1": "replay",
@@ -117778,6 +117778,27 @@
    "sha256_source": "7563027abe20c23011e0d6ccc1ab165c3598c775658755bfacf21df3ecf624bc"
   },
   {
+   "contest": "nwerc-1994",
+   "artifact": "problemset",
+   "shard": 1,
+   "repo": "replay",
+   "path": "a/nwerc/nwerc-1994/problemset/19980202-wayback-6c36bdfd/index.html",
+   "url": "http://www.acm.inf.ethz.ch/ProblemSetArchive/B_EU_NWRC/1994/index.html",
+   "fetched": "2026-11-02T15:39:45+00:00",
+   "sha256_source": "30285a75f55a819c8fa0f3986c421b56dbc0329f4e0a57561d200f487ab19be3"
+  },
+  {
+   "contest": "nwerc-1994",
+   "artifact": "report",
+   "shard": 1,
+   "repo": "replay",
+   "path": "a/nwerc/nwerc-1994/report/20261208-usenet-84c94803/message.txt",
+   "url": "news:36fda9$5i4@sparky.sterling.com",
+   "fetched": "2026-12-08T17:00:56+00:00",
+   "sha256_source": "d6bb79896dc9c6c1f05970f7a4f3cc1081d4d535f0dc3ded3bff828a4981c76c",
+   "at": "a/nwerc/nwerc-1994/report/20261208-usenet-84c94803/message.html"
+  },
+  {
    "contest": "nwerc-1995",
    "artifact": "report",
    "shard": 1,
@@ -145661,17 +145682,6 @@
    "fetched": "2026-12-08T17:00:56+00:00",
    "sha256_source": "f7f552cfb27c6a2b06fff0092eb23da3dfa6ba3ce1137da9fcd97cc2d270933b",
    "at": "a/werc/werc-1993/report/20261208-usenet-f0f26d44/message.html"
-  },
-  {
-   "contest": "nwerc-1994",
-   "artifact": "report",
-   "shard": 1,
-   "repo": "replay",
-   "path": "a/nwerc/nwerc-1994/report/20261208-usenet-84c94803/message.txt",
-   "url": "news:36fda9$5i4@sparky.sterling.com",
-   "fetched": "2026-12-08T17:00:56+00:00",
-   "sha256_source": "d6bb79896dc9c6c1f05970f7a4f3cc1081d4d535f0dc3ded3bff828a4981c76c",
-   "at": "a/nwerc/nwerc-1994/report/20261208-usenet-84c94803/message.html"
   },
   {
    "contest": "west-neerc-1998",
