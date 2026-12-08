@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T16:07:10+00:00",
+ "generated": "2026-12-08T16:29:21+00:00",
  "shard": 1,
  "shards": {
   "1": "replay",
@@ -3906,6 +3906,16 @@
    "url": "https://amritaicpc.in/final-rank-list",
    "fetched": "2026-04-15T09:52:33Z",
    "sha256_source": "3678c0bf40b306d24f94d5a798740bcd67ae5727edb5837387f8d44371efdad4"
+  },
+  {
+   "contest": "amritapuri-2024",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/amritapuri/amritapuri-2024/problemset/20261208-live-f723bfe6/page.html",
+   "url": "https://www.codechef.com/ICPCAMROS24",
+   "fetched": "2026-12-08T13:43:47+00:00",
+   "sha256_source": "6a4fda14fd61d77add843c65b7004dfcf70c49b4241d21f545f616de61a1eeb3"
   },
   {
    "contest": "amritapuri-2024",
@@ -8770,6 +8780,17 @@
    "artifact": "editorial",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/bapc-prelims/bapc-prelims-2016/editorial/20261115-live-254e3299/bapc2016-preliminaries-solutions.pdf",
+   "url": "https://2016.bapc.eu/media/filer_public/2016/09/30/bapc2016-preliminaries-solutions.pdf",
+   "fetched": "2026-11-16T05:46:32+00:00",
+   "sha256_source": "6b519b75ceb39da03d1410aebcca0bc7ac3f8f17150a2ab6901f9a184b5e16e1",
+   "at": "a/bapc-prelims/bapc-prelims-2016/editorial/20220122-wayback-8010ecce/bapc2016-preliminaries-solutions.pdf"
+  },
+  {
+   "contest": "bapc-prelims-2016",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/bapc-prelims/bapc-prelims-2016/editorial/20261125-live-254e3299/bapc2016-preliminaries-solutions.pdf",
    "url": "https://2016.bapc.eu/media/filer_public/2016/09/30/bapc2016-preliminaries-solutions.pdf",
    "fetched": "2026-11-25T19:41:25+00:00",
@@ -9288,6 +9309,27 @@
   },
   {
    "contest": "bapc-prelims-2023",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/bapc-prelims/bapc-prelims-2023/editorial/20231203-wayback-2c7a8cb7/prelims-solutions-web.pdf",
+   "url": "https://2023.bapc.eu/static/prelims-solutions-web.pdf",
+   "fetched": "2026-11-16T05:47:20+00:00",
+   "sha256_source": "bc0a5149be93b2578cf8221a4caa757605ab206636406dcb3a6ca3deea3a0e9a"
+  },
+  {
+   "contest": "bapc-prelims-2023",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/bapc-prelims/bapc-prelims-2023/editorial/20261115-live-52a09df3/prelims-solutions-web.pdf",
+   "url": "https://2023.bapc.eu/static/prelims-solutions-web.pdf",
+   "fetched": "2026-11-16T05:46:10+00:00",
+   "sha256_source": "bc0a5149be93b2578cf8221a4caa757605ab206636406dcb3a6ca3deea3a0e9a",
+   "at": "a/bapc-prelims/bapc-prelims-2023/editorial/20231203-wayback-2c7a8cb7/prelims-solutions-web.pdf"
+  },
+  {
+   "contest": "bapc-prelims-2023",
    "artifact": "judge-baekjoon",
    "shard": 4,
    "repo": "replay-4",
@@ -9385,6 +9427,16 @@
    "url": "https://open.kattis.com/problem-sources/Benelux%20Algorithm%20Programming%20Contest%20%28BAPC%29%20preliminaries%202024",
    "fetched": "2026-11-02T19:56:31+00:00",
    "sha256_source": "006508c361c8c1c08ba6c56b1ec7eb507261183cbfa1e8c89b28a9ab48134dd3"
+  },
+  {
+   "contest": "bapc-prelims-2024",
+   "artifact": "scoreboard",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/bapc-prelims/bapc-prelims-2024/scoreboard/20241104-wayback-1302b4d0/index.html",
+   "url": "https://2024.bapc.eu/prelims/merged-scoreboard/index.html",
+   "fetched": "2026-11-16T05:46:46+00:00",
+   "sha256_source": "9b3eda62db4c300c87798e94bb157feacaf528beed188b7edfbee75685718bb3"
   },
   {
    "contest": "bapc-prelims-2024",
@@ -14274,6 +14326,16 @@
    "url": "https://icpc.global/regionals/finder/South-America-Brazil-First-Phase-2012/standings",
    "fetched": "2026-04-26",
    "sha256_source": "f419a1015522c711fa0f65cbd256bc34404aa2f5dceb77cc7f7075c0f93ceff0"
+  },
+  {
+   "contest": "brazil-first-phase-2012",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/brazil-first-phase/brazil-first-phase-2012/editorial/20261115-live-27fee4a7/solucoes.pdf",
+   "url": "https://maratona.sbc.org.br/hist/2012/primeira-fase/solucoes.pdf",
+   "fetched": "2026-11-16T05:14:39+00:00",
+   "sha256_source": "aa71771b3b1953bf6f15527275fa01ac7c881fb95fbeb0bfef2e6dcf3a2b6a23"
   },
   {
    "contest": "brazil-first-phase-2012",
@@ -25382,6 +25444,17 @@
   },
   {
    "contest": "cerc-2019",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/cerc/cerc-2019/editorial/20261208-live-70d7694f/presentation.pdf",
+   "url": "https://contest.felk.cvut.cz/19cerc/solved/presentation.pdf",
+   "fetched": "2026-12-08T11:40:39+00:00",
+   "sha256_source": "836f983f461751ee02d306266dd27c48031d807c75232f581eb250fc081ac458",
+   "at": "a/cerc/cerc-2019/editorial/20261114-live-deeec612/tutorials_en.pdf"
+  },
+  {
+   "contest": "cerc-2019",
    "artifact": "external-standings",
    "shard": 2,
    "repo": "replay-2",
@@ -26797,6 +26870,16 @@
   },
   {
    "contest": "chennai-2015",
+   "artifact": "problemset",
+   "shard": 1,
+   "repo": "replay",
+   "path": "a/chennai/chennai-2015/problemset/20261208-live-8d925414/page.html",
+   "url": "https://www.codechef.com/ACM15CHN",
+   "fetched": "2026-12-08T15:59:18+00:00",
+   "sha256_source": "70bbb9b7ab480c8ae49a5f0140f7adac3213f4ce531695654c51b6387731ca27"
+  },
+  {
+   "contest": "chennai-2015",
    "artifact": "standings",
    "shard": 1,
    "repo": "replay",
@@ -26937,6 +27020,16 @@
   },
   {
    "contest": "chennai-2024",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/chennai/chennai-2024/problemset/20261208-live-246a47bf/page.html",
+   "url": "https://www.codechef.com/ICPCCHNOS24",
+   "fetched": "2026-12-08T13:43:47+00:00",
+   "sha256_source": "a1dda8159f8c3f808922d8d9d2627f1d6d1e7db2cc7da9187421429f4efde017"
+  },
+  {
+   "contest": "chennai-2024",
    "artifact": "standings",
    "shard": 3,
    "repo": "replay-3",
@@ -26997,6 +27090,16 @@
    "url": "https://www.codechef.com/ICPCCHNRP25",
    "fetched": "2026-12-06T02:31:16+00:00",
    "sha256_source": "3f006810c4459ced8cad2f026e43c5593ca457a48a38da26f5ef0e3a8e9a385c"
+  },
+  {
+   "contest": "chennai-2025",
+   "artifact": "problemset",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/chennai/chennai-2025/problemset/20261208-live-927e844e/page.html",
+   "url": "https://www.codechef.com/ICPCCHNOS25",
+   "fetched": "2026-12-08T13:43:47+00:00",
+   "sha256_source": "bdd29197e26b77c06b54b7300939154c29fd8a215b43087438822b4c7b45f5ef"
   },
   {
    "contest": "chennai-2025",
@@ -30400,10 +30503,32 @@
    "artifact": "editorial",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/ctuo/ctuo-2016/editorial/20180219-wayback-9d78704f/ctu2016-prez.pdf",
+   "url": "https://contest.felk.cvut.cz/16prg/solved/ctu2016-prez.pdf",
+   "fetched": "2026-12-08T12:03:38+00:00",
+   "sha256_source": "a0a49b72b2599eda2234afc69d585638d678bea39223fc175f609991cbc53f23"
+  },
+  {
+   "contest": "ctuo-2016",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/ctuo/ctuo-2016/editorial/20261123-live-409d9769/tutorials.pdf",
    "url": "https://icpcarchive.github.io/Europe/Central-Europe/CTU-Open-Contest/CTU-Open-Contest-2016/tutorials.pdf",
    "fetched": "2026-11-23T12:18:18+00:00",
-   "sha256_source": "a0a49b72b2599eda2234afc69d585638d678bea39223fc175f609991cbc53f23"
+   "sha256_source": "a0a49b72b2599eda2234afc69d585638d678bea39223fc175f609991cbc53f23",
+   "at": "a/ctuo/ctuo-2016/editorial/20180219-wayback-9d78704f/ctu2016-prez.pdf"
+  },
+  {
+   "contest": "ctuo-2016",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/ctuo/ctuo-2016/editorial/20261208-live-c3e5e143/ctu2016-prez.pdf",
+   "url": "https://contest.felk.cvut.cz/16prg/solved/ctu2016-prez.pdf",
+   "fetched": "2026-12-08T12:03:24+00:00",
+   "sha256_source": "a0a49b72b2599eda2234afc69d585638d678bea39223fc175f609991cbc53f23",
+   "at": "a/ctuo/ctuo-2016/editorial/20180219-wayback-9d78704f/ctu2016-prez.pdf"
   },
   {
    "contest": "ctuo-2016",
@@ -30668,6 +30793,17 @@
   },
   {
    "contest": "ctuo-2018",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/ctuo/ctuo-2018/editorial/20261208-live-e0cf0c48/presentation.pdf",
+   "url": "https://contest.felk.cvut.cz/18prg/solved/presentation.pdf",
+   "fetched": "2026-12-08T12:00:13+00:00",
+   "sha256_source": "e2af917ea8da201bf3e7beb8e81345390c03f0f0a9f97238604463952df46ba9",
+   "at": "a/ctuo/ctuo-2018/editorial/20261114-live-9f948f1a/tutorials_en.pdf"
+  },
+  {
+   "contest": "ctuo-2018",
    "artifact": "external-standings",
    "shard": 1,
    "repo": "replay",
@@ -30912,10 +31048,32 @@
    "artifact": "editorial",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/ctuo/ctuo-2021/editorial/20230314-wayback-50d12a61/presentation.pdf",
+   "url": "https://contest.felk.cvut.cz/21prg/solved/presentation.pdf",
+   "fetched": "2026-12-08T12:00:53+00:00",
+   "sha256_source": "bccfc684032c04b7a76bcd1d20af037ee2b1c80c480037f10af3539dda032f9a"
+  },
+  {
+   "contest": "ctuo-2021",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/ctuo/ctuo-2021/editorial/20261123-live-3e7282fb/tutorials.pdf",
    "url": "https://icpcarchive.github.io/Europe/Central-Europe/CTU-Open-Contest/CTU-Open-Contest-2021/tutorials.pdf",
    "fetched": "2026-11-23T12:18:19+00:00",
-   "sha256_source": "bccfc684032c04b7a76bcd1d20af037ee2b1c80c480037f10af3539dda032f9a"
+   "sha256_source": "bccfc684032c04b7a76bcd1d20af037ee2b1c80c480037f10af3539dda032f9a",
+   "at": "a/ctuo/ctuo-2021/editorial/20230314-wayback-50d12a61/presentation.pdf"
+  },
+  {
+   "contest": "ctuo-2021",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/ctuo/ctuo-2021/editorial/20261208-live-e770ac5a/presentation.pdf",
+   "url": "https://contest.felk.cvut.cz/21prg/solved/presentation.pdf",
+   "fetched": "2026-12-08T12:00:47+00:00",
+   "sha256_source": "bccfc684032c04b7a76bcd1d20af037ee2b1c80c480037f10af3539dda032f9a",
+   "at": "a/ctuo/ctuo-2021/editorial/20230314-wayback-50d12a61/presentation.pdf"
   },
   {
    "contest": "ctuo-2021",
@@ -31441,6 +31599,17 @@
    "url": "https://icpcarchive.github.io/Europe/Central-Europe/CTU-Open-Contest/CTU-Open-Contest-2025/tutorials_en.pdf",
    "fetched": "2026-11-14T11:23:24+00:00",
    "sha256_source": "5b5851e3e0303711a5a637cd6580502589bf43fec3bab0593cdfd92ca023ac76"
+  },
+  {
+   "contest": "ctuo-2025",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/ctuo/ctuo-2025/editorial/20261208-live-88436bc1/presentation.pdf",
+   "url": "https://contest.felk.cvut.cz/25prg/solved/presentation.pdf",
+   "fetched": "2026-12-08T12:00:50+00:00",
+   "sha256_source": "5b5851e3e0303711a5a637cd6580502589bf43fec3bab0593cdfd92ca023ac76",
+   "at": "a/ctuo/ctuo-2025/editorial/20261114-live-f9239ecc/tutorials_en.pdf"
   },
   {
    "contest": "ctuo-2025",
@@ -88015,10 +88184,32 @@
    "artifact": "editorial",
    "shard": 4,
    "repo": "replay-4",
+   "path": "a/nwerc/nwerc-2012/editorial/20150514-wayback-f21d0278/ProblemSet-presentation.pdf",
+   "url": "https://2012.nwerc.eu/media/ProblemSet-presentation.pdf",
+   "fetched": "2026-12-08T12:42:34+00:00",
+   "sha256_source": "3ee038db8026dea4ddab108c5a5bb501d53fd986b54dc264d7ae8f3da59f3d14"
+  },
+  {
+   "contest": "nwerc-2012",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
    "path": "a/nwerc/nwerc-2012/editorial/20261114-live-64103f88/tutorials_en.pdf",
    "url": "https://icpcarchive.github.io/Europe/Northwestern-Europe/The-2012-ICPC-Northwestern-Europe-Regional-Contest/tutorials_en.pdf",
    "fetched": "2026-11-14T11:25:01+00:00",
-   "sha256_source": "3ee038db8026dea4ddab108c5a5bb501d53fd986b54dc264d7ae8f3da59f3d14"
+   "sha256_source": "3ee038db8026dea4ddab108c5a5bb501d53fd986b54dc264d7ae8f3da59f3d14",
+   "at": "a/nwerc/nwerc-2012/editorial/20150514-wayback-f21d0278/ProblemSet-presentation.pdf"
+  },
+  {
+   "contest": "nwerc-2012",
+   "artifact": "editorial",
+   "shard": 4,
+   "repo": "replay-4",
+   "path": "a/nwerc/nwerc-2012/editorial/20261208-live-42dee10e/ProblemSet-presentation.pdf",
+   "url": "https://2012.nwerc.eu/media/ProblemSet-presentation.pdf",
+   "fetched": "2026-12-08T12:41:35+00:00",
+   "sha256_source": "3ee038db8026dea4ddab108c5a5bb501d53fd986b54dc264d7ae8f3da59f3d14",
+   "at": "a/nwerc/nwerc-2012/editorial/20150514-wayback-f21d0278/ProblemSet-presentation.pdf"
   },
   {
    "contest": "nwerc-2012",
@@ -100446,16 +100637,6 @@
    "sha256_source": "a99cf6f7f9d2e28f9fe54a6bc9ea77e63977d49044d3fcdd0fcbc4bd5c0f5c26"
   },
   {
-   "contest": "romania-2026",
-   "artifact": "standings",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/romania/romania-2026/standings/20261116-live-dbdf264e/page.html",
-   "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQYurJzZYJXoMKkCqNFS42BrDCGP1ec0DXTIcYoW87nt-a2QMSLZOwKt78JgtA5T0rlUKch98t6uPw_/pubhtml",
-   "fetched": "2026-11-16T19:10:07+00:00",
-   "sha256_source": "049c779d40a9442a6cf261624b178df91cf5a0c7ec84202abc1e30b0e7628d65"
-  },
-  {
    "contest": "saudi-arabia-2022",
    "artifact": "standings",
    "shard": 2,
@@ -105047,6 +105228,16 @@
    "sha256_source": "6427871930393993b94c64aa12460c6f662a72a06c07fc2e37c5fc8da79e55e1"
   },
   {
+   "contest": "seerc-2019",
+   "artifact": "web-mirror",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/seerc/seerc-2019/web-mirror/20261208-live-17579867/page.html",
+   "url": "https://seerc.icpc.global/2019/",
+   "fetched": "2026-12-08T15:24:08+00:00",
+   "sha256_source": "9a9b34164ba1759137127190b9abe5593ec0fe4d2ccbef1dcf38e98c9d0b3dad"
+  },
+  {
    "contest": "seerc-2020",
    "artifact": "editorial",
    "shard": 4,
@@ -105125,6 +105316,16 @@
    "url": "http://acm.ro/results.htm",
    "fetched": "2026-12-06T16:09:53+00:00",
    "sha256_source": "b514199acdf1d9e527ec56262fa771f09f8d02dce272f1284410455cb7163b95"
+  },
+  {
+   "contest": "seerc-2020",
+   "artifact": "web-mirror",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/seerc/seerc-2020/web-mirror/20261208-live-fc7a6a1a/page.html",
+   "url": "https://seerc.icpc.global/2020/",
+   "fetched": "2026-12-08T15:24:08+00:00",
+   "sha256_source": "9a9b34164ba1759137127190b9abe5593ec0fe4d2ccbef1dcf38e98c9d0b3dad"
   },
   {
    "contest": "seerc-2021",
@@ -105227,6 +105428,16 @@
    "sha256_source": "f629cbe0e238da0cc20910691fdf6215d5b52fae4b8cb5349767e923b3f2e797"
   },
   {
+   "contest": "seerc-2021",
+   "artifact": "web-mirror",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/seerc/seerc-2021/web-mirror/20261208-live-f4284679/page.html",
+   "url": "https://seerc.icpc.global/2021/",
+   "fetched": "2026-12-08T15:24:08+00:00",
+   "sha256_source": "ce13a72ce9f9cf0df8b1ea9e391e35a5ab789efd891a91a7b16e0c146c2cfec3"
+  },
+  {
    "contest": "seerc-2022",
    "artifact": "editorial",
    "shard": 4,
@@ -105307,6 +105518,16 @@
    "sha256_source": "1a42b6ac60817bec2408d29269d8f665c6c7e727822f10eaddb2e1002b1648c2"
   },
   {
+   "contest": "seerc-2022",
+   "artifact": "web-mirror",
+   "shard": 2,
+   "repo": "replay-2",
+   "path": "a/seerc/seerc-2022/web-mirror/20261208-live-eb4bac59/page.html",
+   "url": "https://seerc.icpc.global/2022/",
+   "fetched": "2026-12-08T15:24:08+00:00",
+   "sha256_source": "0203c2208b078a4de25927528a49273c9e5d3158d6dd33644360d56ba0acdd05"
+  },
+  {
    "contest": "seerc-2023",
    "artifact": "editorial",
    "shard": 4,
@@ -105385,6 +105606,16 @@
    "url": "https://icpc.global/regionals/finder/SEERC-2024/standings",
    "fetched": "2026-04-26",
    "sha256_source": "4a54e5f63d2a143ce64f9483c47b2ff1d0385b7d433707d00b21b5bc62c685f6"
+  },
+  {
+   "contest": "seerc-2023",
+   "artifact": "web-mirror",
+   "shard": 3,
+   "repo": "replay-3",
+   "path": "a/seerc/seerc-2023/web-mirror/20261208-live-dfc84607/page.html",
+   "url": "https://seerc.icpc.global/2023/",
+   "fetched": "2026-12-08T15:24:08+00:00",
+   "sha256_source": "0203c2208b078a4de25927528a49273c9e5d3158d6dd33644360d56ba0acdd05"
   },
   {
    "contest": "seerc-2024",
@@ -121421,16 +121652,6 @@
   },
   {
    "contest": "sudan-2020",
-   "artifact": "report",
-   "shard": 2,
-   "repo": "replay-2",
-   "path": "a/sudan/sudan-2020/report/20261123-live-ce03e1c2/page.html",
-   "url": "https://www.facebook.com/SudanCPC/videos/c-inventor-bjarne-stroustrup/750543612479177/",
-   "fetched": "2026-11-23T13:23:05+00:00",
-   "sha256_source": "863a79317e96d959973c7916f43325bae8e3e6c323d76cd6d1a28d46e6e2538d"
-  },
-  {
-   "contest": "sudan-2020",
    "artifact": "standings",
    "shard": 2,
    "repo": "replay-2",
@@ -121458,16 +121679,6 @@
    "url": "https://icpc.global/regionals/finder/SdCPC-2023/standings",
    "fetched": "2026-04-26",
    "sha256_source": "7e45e064bcbc8bd1772a8e1b200a1a647c03dd9b044abe1aea8e723e6127d9b9"
-  },
-  {
-   "contest": "sudan-2023",
-   "artifact": "web-mirror",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/sudan/sudan-2023/web-mirror/20261023-live-ce03e1c2/page.html",
-   "url": "https://www.facebook.com/SudanCPC/videos/c-inventor-bjarne-stroustrup/750543612479177/",
-   "fetched": "2026-10-23T20:06:30+00:00",
-   "sha256_source": "4988f1ecaabf95492eb7506071862851336f245a4cf7a7175157fb7be43b9651"
   },
   {
    "contest": "sweden-1996",
@@ -132037,16 +132248,6 @@
    "url": "https://codeforces.com/group/Rilx5irOux/contest/620530",
    "fetched": "2026-11-23T04:30:49+00:00",
    "sha256_source": "13ffe1da0e3bf5c63e866be3be7e6525df22afcc0b2ef0fe574d9a528711df0f"
-  },
-  {
-   "contest": "tunisia-2025",
-   "artifact": "report",
-   "shard": 3,
-   "repo": "replay-3",
-   "path": "a/tunisia/tunisia-2025/report/20261116-live-adace844/page.html",
-   "url": "https://www.facebook.com/EcolePolytechniqueSousse/videos/the-winner-of-tcpc-2025-tcpc-tunisian-collegiate-programming-contest/1728371414707763/",
-   "fetched": "2026-11-16T03:58:25+00:00",
-   "sha256_source": "71b669ae8e8a5c49b3c70388a212f5f121ecbc912b60dc852ca5cbcf1df2ea36"
   },
   {
    "contest": "tunisia-2025",
