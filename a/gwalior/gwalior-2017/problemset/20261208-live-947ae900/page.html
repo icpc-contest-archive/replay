@@ -1,0 +1,1146 @@
+<!DOCTYPE html><html lang="en" class="js"><head>
+<!-- baked by icpc-contest-archive/replay -->
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.codechef.com/GWR17ROL">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;
+color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9}
+#icpc-archive-banner a{color:#8fc1f0}</style>
+<meta charset="utf-8">
+  
+  <style>
+    .tokenForContest {
+      width: 150px;
+      margin:0 auto;
+      text-align: center;
+    }
+    .text-center{
+      text-align: center;
+    }
+    .top-bar-wrapper {
+        position: sticky;
+        width: 100%;
+        background: linear-gradient(to right, #E9EFFF 0%, #E9EFFF 50%, #FDD54A 50%, #FDD54A 100%);
+        cursor: pointer;
+    }
+
+    .top-bar-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: url(https://cdn.codechef.com/images/new-year-flash-sale/topbar-background.png) no-repeat 0px 0px;
+        max-width: 1440px;
+        margin: auto;
+        padding: 8px 56px;
+    }
+
+    .top-bar-left-content {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .speaker-icon {
+        width: 54px;
+        height: 49px;
+        background: url(https://cdn.codechef.com/images/new-year-flash-sale/topbar-speaker.svg) no-repeat 0px 0px;
+        background-size: cover;
+    }
+
+    .left-text-container {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .sale-text {
+        color: #32384B;
+        font-family: "Open Sans", sans-serif;
+        font-size: 20px;
+        font-weight: 700;
+        letter-spacing: 5px;
+        line-height: 1.4;
+    }
+
+    .sale-description {
+        color: #32384B;
+        font-family: "Open Sans", sans-serif;
+        font-size: 16px;
+        font-weight: 300;
+        line-height: 1.4;
+    }
+
+    .top-bar-right-content {
+        display: flex;
+        gap: 48px;
+        align-items: center;
+    }
+
+    .sale-offer {
+        color: #FD8180;
+        font-family: "Open Sans", sans-serif;
+        font-size: 34px;
+        font-weight: 700;
+        text-shadow: 2.6px 3px #32384B, 3.2px 3px #32384B, 2.3px 3px #32384B;
+        -webkit-text-stroke-width: 1px;
+        -webkit-text-stroke-color: #6075B2;
+    }
+
+    .timer-container-wrapper {
+        display: flex;
+        gap: 4px;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .timer-value-container {
+        border-radius: 5px;
+        border: 1px solid #6075B2;
+        background: #FFF;
+        width: 40px;
+        text-align: center;
+        padding: 2px 4px;
+    }
+
+    .timer-name {
+        color: #32384B;
+        font-family: "Open Sans", sans-serif;
+        font-size: 9px;
+        font-weight: 700;
+        line-height: 150%;
+        letter-spacing: 0.45px;
+        text-transform: uppercase;
+    }
+
+    .timer-value {
+        color: #49526D;
+        font-family: "Open Sans", sans-serif;
+        font-size: 19px;
+        font-weight: 400;
+        line-height: 150%;
+        letter-spacing: 0.95px;
+        text-transform: uppercase;
+    }
+
+    .timer-colon {
+        color: #32384B;
+        text-align: center;
+        font-family: "Open Sans", sans-serif;
+        font-size: 19px;
+        font-weight: 600;
+    }
+
+    @media (max-width: 960px) {
+        .top-bar-container {
+            padding: 8px 48px;
+        }
+        .top-bar-left-content {
+            gap: 14px;
+        }
+        .sale-text {
+            font-size: 18px;
+            letter-spacing: 3.75px;
+        }
+        .sale-offer {
+            font-size: 24px;
+        }
+        .top-bar-right-content {
+            gap: 18px;
+        }
+    }
+
+    @media (max-width: 720px) {
+        .speaker-icon {
+            width: 40px;
+            height: 40px;
+        }
+        .timer-container-wrapper {
+            display: none;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .top-bar-container {
+            padding: 8px 24px;
+        }
+        .speaker-icon {
+            display: none;
+        }
+        .sale-offer {
+            display: none;
+        }
+    }
+  </style>
+  <script async="" src="https://scripts.clarity.ms/0.8.78/clarity.js"></script><script async="" src="https://www.clarity.ms/tag/3wyy3fxv0y"></script><script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-C8RQQ7NY18&amp;cx=c&amp;gtm=4e6c41"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-TV5X2M"></script><script type="text/x-mathjax-config;executed=true">
+    MathJax.Hub.Config({
+      "HTML-CSS": {
+        preferredFont: "TeX",
+        availableFonts: ["STIX","TeX"],
+        linebreaks: { automatic:true },
+        EqnChunk: (MathJax.Hub.Browser.isMobile ? 10 : 50)
+      },
+      ShowMathMenu: false,
+      TeX: {
+        extensions: ["color.js"],
+        noUndefined: {
+          attributes: {
+            mathcolor: "red",
+            mathbackground: "#FFEEEE",
+            mathsize: "90%"
+          }
+        },
+        Macros: { href: "{}" }
+      },
+      tex2jax: {
+        inlineMath: [['$','$'], ['\\(','\\)']],
+        displayMath: [ ["$$","$$"], ["\\[", "\\]"] ],
+        multiline: true,
+        processEscapes: true,
+        ignoreClass: "[a-zA-Z1-9]*",
+        processClass: "mathjax-support"
+      },
+      menuSettings: {
+        context: "Browser"
+      },
+      messageStyle: "none"
+    });
+    </script>
+
+
+    <!-- Google Tag Manager -->
+        <script type="text/javascript">(
+            function(w,d,s,l,i){
+                w[l]=w[l]||[];
+                w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+                var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+                j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+                f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-TV5X2M');
+        </script>
+    <!-- End Google Tag Manager -->
+
+    
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.3/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+  </script>
+
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/showdown/1.8.6/showdown.min.js">
+  </script>
+  <link rel="dns-prefetch" href="//codechef_shared.s3.amazonaws.com">
+  <link rel="dns-prefetch" href="//static.ak.facebook.com">
+  <link rel="dns-prefetch" href="//fbcdn-profile-a.akamaihd.net">
+
+    <script type="text/javascript">
+    var _sf_startpt = (new Date()).getTime()
+  </script>
+  <title>ACM-ICPC Asia-Gwalior Onsite Replay Contest 2017 Coding Competition | CodeChef</title>
+  
+  <meta name="keywords" content="programming, language, algorithm, contest, contester, Java, C#, Pascal, C, C++, python, ruby, caml, ocaml, perl, haskell, lisp, prolog, fortran, assembler, asembler, functional, online, judge, problem, problemset, ACM">
+    <link rel="icon" href="https://www.codechef.com/favicon.ico" type="image/x-icon">
+    <script async="" src="https://apis.google.com/js/platform.js" defer="" gapi_processed="true" type="text/javascript"></script>
+    <script src="/em/libs/remove_prototype.js" type="text/javascript"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js" type="text/javascript"></script>
+    <script src="https://code.highcharts.com/highcharts.js" type="text/javascript"></script>
+    <script src="/sites/all/themes/abessive/js/contest-problem.js?v=9287a425c2206429926781a8c56b7c34" type="text/javascript"></script>
+    <link rel="stylesheet" href="/sites/all/themes/abessive/css/contest-problem.css?v=f3bebad580b1ca57e8461f1543799da9">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&amp;family=Fustat:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="/sites/all/themes/mallow/css/mallow-footer.css?v=698cf275bd5eae35446e32600153a573">
+<link rel="stylesheet" type="text/css" href="/sites/all/themes/mallow/css/mallow-header.css?v=e3ef9e866535d1366691377a1892079e"><link rel="canonical" href="https://www.codechef.com/GWR17ROL"><style type="text/css">.MathJax_Hover_Frame {border-radius: .25em; -webkit-border-radius: .25em; -moz-border-radius: .25em; -khtml-border-radius: .25em; box-shadow: 0px 0px 15px #83A; -webkit-box-shadow: 0px 0px 15px #83A; -moz-box-shadow: 0px 0px 15px #83A; -khtml-box-shadow: 0px 0px 15px #83A; border: 1px solid #A6D ! important; display: inline-block; position: absolute}
+.MathJax_Menu_Button .MathJax_Hover_Arrow {position: absolute; cursor: pointer; display: inline-block; border: 2px solid #AAA; border-radius: 4px; -webkit-border-radius: 4px; -moz-border-radius: 4px; -khtml-border-radius: 4px; font-family: 'Courier New',Courier; font-size: 9px; color: #F0F0F0}
+.MathJax_Menu_Button .MathJax_Hover_Arrow span {display: block; background-color: #AAA; border: 1px solid; border-radius: 3px; line-height: 0; padding: 4px}
+.MathJax_Hover_Arrow:hover {color: white!important; border: 2px solid #CCC!important}
+.MathJax_Hover_Arrow:hover span {background-color: #CCC!important}
+</style><style type="text/css">#MathJax_About {position: fixed; left: 50%; width: auto; text-align: center; border: 3px outset; padding: 1em 2em; background-color: #DDDDDD; color: black; cursor: default; font-family: message-box; font-size: 120%; font-style: normal; text-indent: 0; text-transform: none; line-height: normal; letter-spacing: normal; word-spacing: normal; word-wrap: normal; white-space: nowrap; float: none; z-index: 201; border-radius: 15px; -webkit-border-radius: 15px; -moz-border-radius: 15px; -khtml-border-radius: 15px; box-shadow: 0px 10px 20px #808080; -webkit-box-shadow: 0px 10px 20px #808080; -moz-box-shadow: 0px 10px 20px #808080; -khtml-box-shadow: 0px 10px 20px #808080; filter: progid:DXImageTransform.Microsoft.dropshadow(OffX=2, OffY=2, Color='gray', Positive='true')}
+#MathJax_About.MathJax_MousePost {outline: none}
+.MathJax_Menu {position: absolute; background-color: white; color: black; width: auto; padding: 5px 0px; border: 1px solid #CCCCCC; margin: 0; cursor: default; font: menu; text-align: left; text-indent: 0; text-transform: none; line-height: normal; letter-spacing: normal; word-spacing: normal; word-wrap: normal; white-space: nowrap; float: none; z-index: 201; border-radius: 5px; -webkit-border-radius: 5px; -moz-border-radius: 5px; -khtml-border-radius: 5px; box-shadow: 0px 10px 20px #808080; -webkit-box-shadow: 0px 10px 20px #808080; -moz-box-shadow: 0px 10px 20px #808080; -khtml-box-shadow: 0px 10px 20px #808080; filter: progid:DXImageTransform.Microsoft.dropshadow(OffX=2, OffY=2, Color='gray', Positive='true')}
+.MathJax_MenuItem {padding: 1px 2em; background: transparent}
+.MathJax_MenuArrow {position: absolute; right: .5em; padding-top: .25em; color: #666666; font-size: .75em}
+.MathJax_MenuActive .MathJax_MenuArrow {color: white}
+.MathJax_MenuArrow.RTL {left: .5em; right: auto}
+.MathJax_MenuCheck {position: absolute; left: .7em}
+.MathJax_MenuCheck.RTL {right: .7em; left: auto}
+.MathJax_MenuRadioCheck {position: absolute; left: .7em}
+.MathJax_MenuRadioCheck.RTL {right: .7em; left: auto}
+.MathJax_MenuLabel {padding: 1px 2em 3px 1.33em; font-style: italic}
+.MathJax_MenuRule {border-top: 1px solid #DDDDDD; margin: 4px 3px}
+.MathJax_MenuDisabled {color: GrayText}
+.MathJax_MenuActive {background-color: #606872; color: white}
+.MathJax_MenuDisabled:focus, .MathJax_MenuLabel:focus {background-color: #E8E8E8}
+.MathJax_ContextMenu:focus {outline: none}
+.MathJax_ContextMenu .MathJax_MenuItem:focus {outline: none}
+#MathJax_AboutClose {top: .2em; right: .2em}
+.MathJax_Menu .MathJax_MenuClose {top: -10px; left: -10px}
+.MathJax_MenuClose {position: absolute; cursor: pointer; display: inline-block; border: 2px solid #AAA; border-radius: 18px; -webkit-border-radius: 18px; -moz-border-radius: 18px; -khtml-border-radius: 18px; font-family: 'Courier New',Courier; font-size: 24px; color: #F0F0F0}
+.MathJax_MenuClose span {display: block; background-color: #AAA; border: 1.5px solid; border-radius: 18px; -webkit-border-radius: 18px; -moz-border-radius: 18px; -khtml-border-radius: 18px; line-height: 0; padding: 8px 0 6px}
+.MathJax_MenuClose:hover {color: white!important; border: 2px solid #CCC!important}
+.MathJax_MenuClose:hover span {background-color: #CCC!important}
+.MathJax_MenuClose:hover:focus {outline: none}
+</style><style type="text/css">.MathJax_Preview .MJXf-math {color: inherit!important}
+</style><style type="text/css">.MJX_Assistive_MathML {position: absolute!important; top: 0; left: 0; clip: rect(1px, 1px, 1px, 1px); padding: 1px 0 0 0!important; border: 0!important; height: 1px!important; width: 1px!important; overflow: hidden!important; display: block!important; -webkit-touch-callout: none; -webkit-user-select: none; -khtml-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none}
+.MJX_Assistive_MathML.MJX_Assistive_MathML_Block {width: 100%!important}
+</style><style type="text/css">#MathJax_Zoom {position: absolute; background-color: #F0F0F0; overflow: auto; display: block; z-index: 301; padding: .5em; border: 1px solid black; margin: 0; font-weight: normal; font-style: normal; text-align: left; text-indent: 0; text-transform: none; line-height: normal; letter-spacing: normal; word-spacing: normal; word-wrap: normal; white-space: nowrap; float: none; -webkit-box-sizing: content-box; -moz-box-sizing: content-box; box-sizing: content-box; box-shadow: 5px 5px 15px #AAAAAA; -webkit-box-shadow: 5px 5px 15px #AAAAAA; -moz-box-shadow: 5px 5px 15px #AAAAAA; -khtml-box-shadow: 5px 5px 15px #AAAAAA; filter: progid:DXImageTransform.Microsoft.dropshadow(OffX=2, OffY=2, Color='gray', Positive='true')}
+#MathJax_ZoomOverlay {position: absolute; left: 0; top: 0; z-index: 300; display: inline-block; width: 100%; height: 100%; border: 0; padding: 0; margin: 0; background-color: white; opacity: 0; filter: alpha(opacity=0)}
+#MathJax_ZoomFrame {position: relative; display: inline-block; height: 0; width: 0}
+#MathJax_ZoomEventTrap {position: absolute; left: 0; top: 0; z-index: 302; display: inline-block; border: 0; padding: 0; margin: 0; background-color: white; opacity: 0; filter: alpha(opacity=0)}
+</style><style type="text/css">.MathJax_Preview {color: #888}
+#MathJax_Message {position: fixed; left: 1em; bottom: 1.5em; background-color: #E6E6E6; border: 1px solid #959595; margin: 0px; padding: 2px 8px; z-index: 102; color: black; font-size: 80%; width: auto; white-space: nowrap}
+#MathJax_MSIE_Frame {position: absolute; top: 0; left: 0; width: 0px; z-index: 101; border: 0px; margin: 0px; padding: 0px}
+.MathJax_Error {color: #CC0000; font-style: italic}
+</style><script type="text/javascript" async="" src="https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16598187415/?random=1796737380677&amp;cv=11&amp;fst=1796737380677&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45je6c41v879754718za20ozb71598775zd71598775xecxf1&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=115616985~115938466~115938469~117776796~119318177~120213116~120385422~121284208~123322203~124324574~124324582~124689245&amp;u_w=1366&amp;u_h=900&amp;url=https%3A%2F%2Fwww.codechef.com%2FGWR17ROL&amp;rcb=15&amp;frm=0&amp;tiba=Contest%20Page%20%7C%20CodeChef&amp;hn=www.googleadservices.com&amp;npa=0&amp;pscdl=noapi&amp;auid=1499217298.1795965260&amp;uaa=arm&amp;uab=64&amp;uafvl=Chromium%3B158.0.8127.108%7CNot.A%252FBrand%3B24.0.0.0%7CGoogle%2520Chrome%3B158.0.8127.108&amp;uamb=0&amp;uam=&amp;uap=macOS&amp;uapv=27.2.1&amp;uaw=0&amp;data=event%3Dgtag.config&amp;ept=9&amp;rfmt=3&amp;fmt=4"></script><style type="text/css">.MJXp-script {font-size: .8em}
+.MJXp-right {-webkit-transform-origin: right; -moz-transform-origin: right; -ms-transform-origin: right; -o-transform-origin: right; transform-origin: right}
+.MJXp-bold {font-weight: bold}
+.MJXp-italic {font-style: italic}
+.MJXp-scr {font-family: MathJax_Script,'Times New Roman',Times,STIXGeneral,serif}
+.MJXp-frak {font-family: MathJax_Fraktur,'Times New Roman',Times,STIXGeneral,serif}
+.MJXp-sf {font-family: MathJax_SansSerif,'Times New Roman',Times,STIXGeneral,serif}
+.MJXp-cal {font-family: MathJax_Caligraphic,'Times New Roman',Times,STIXGeneral,serif}
+.MJXp-mono {font-family: MathJax_Typewriter,'Times New Roman',Times,STIXGeneral,serif}
+.MJXp-largeop {font-size: 150%}
+.MJXp-largeop.MJXp-int {vertical-align: -.2em}
+.MJXp-math {display: inline-block; line-height: 1.2; text-indent: 0; font-family: 'Times New Roman',Times,STIXGeneral,serif; white-space: nowrap; border-collapse: collapse}
+.MJXp-display {display: block; text-align: center; margin: 1em 0}
+.MJXp-math span {display: inline-block}
+.MJXp-box {display: block!important; text-align: center}
+.MJXp-box:after {content: " "}
+.MJXp-rule {display: block!important; margin-top: .1em}
+.MJXp-char {display: block!important}
+.MJXp-mo {margin: 0 .15em}
+.MJXp-mfrac {margin: 0 .125em; vertical-align: .25em}
+.MJXp-denom {display: inline-table!important; width: 100%}
+.MJXp-denom > * {display: table-row!important}
+.MJXp-surd {vertical-align: top}
+.MJXp-surd > * {display: block!important}
+.MJXp-script-box > *  {display: table!important; height: 50%}
+.MJXp-script-box > * > * {display: table-cell!important; vertical-align: top}
+.MJXp-script-box > *:last-child > * {vertical-align: bottom}
+.MJXp-script-box > * > * > * {display: block!important}
+.MJXp-mphantom {visibility: hidden}
+.MJXp-munderover {display: inline-table!important}
+.MJXp-over {display: inline-block!important; text-align: center}
+.MJXp-over > * {display: block!important}
+.MJXp-munderover > * {display: table-row!important}
+.MJXp-mtable {vertical-align: .25em; margin: 0 .125em}
+.MJXp-mtable > * {display: inline-table!important; vertical-align: middle}
+.MJXp-mtr {display: table-row!important}
+.MJXp-mtd {display: table-cell!important; text-align: center; padding: .5em 0 0 .5em}
+.MJXp-mtr > .MJXp-mtd:first-child {padding-left: 0}
+.MJXp-mtr:first-child > .MJXp-mtd {padding-top: 0}
+.MJXp-mlabeledtr {display: table-row!important}
+.MJXp-mlabeledtr > .MJXp-mtd:first-child {padding-left: 0}
+.MJXp-mlabeledtr:first-child > .MJXp-mtd {padding-top: 0}
+.MJXp-merror {background-color: #FFFF88; color: #CC0000; border: 1px solid #CC0000; padding: 1px 3px; font-style: normal; font-size: 90%}
+.MJXp-scale0 {-webkit-transform: scaleX(.0); -moz-transform: scaleX(.0); -ms-transform: scaleX(.0); -o-transform: scaleX(.0); transform: scaleX(.0)}
+.MJXp-scale1 {-webkit-transform: scaleX(.1); -moz-transform: scaleX(.1); -ms-transform: scaleX(.1); -o-transform: scaleX(.1); transform: scaleX(.1)}
+.MJXp-scale2 {-webkit-transform: scaleX(.2); -moz-transform: scaleX(.2); -ms-transform: scaleX(.2); -o-transform: scaleX(.2); transform: scaleX(.2)}
+.MJXp-scale3 {-webkit-transform: scaleX(.3); -moz-transform: scaleX(.3); -ms-transform: scaleX(.3); -o-transform: scaleX(.3); transform: scaleX(.3)}
+.MJXp-scale4 {-webkit-transform: scaleX(.4); -moz-transform: scaleX(.4); -ms-transform: scaleX(.4); -o-transform: scaleX(.4); transform: scaleX(.4)}
+.MJXp-scale5 {-webkit-transform: scaleX(.5); -moz-transform: scaleX(.5); -ms-transform: scaleX(.5); -o-transform: scaleX(.5); transform: scaleX(.5)}
+.MJXp-scale6 {-webkit-transform: scaleX(.6); -moz-transform: scaleX(.6); -ms-transform: scaleX(.6); -o-transform: scaleX(.6); transform: scaleX(.6)}
+.MJXp-scale7 {-webkit-transform: scaleX(.7); -moz-transform: scaleX(.7); -ms-transform: scaleX(.7); -o-transform: scaleX(.7); transform: scaleX(.7)}
+.MJXp-scale8 {-webkit-transform: scaleX(.8); -moz-transform: scaleX(.8); -ms-transform: scaleX(.8); -o-transform: scaleX(.8); transform: scaleX(.8)}
+.MJXp-scale9 {-webkit-transform: scaleX(.9); -moz-transform: scaleX(.9); -ms-transform: scaleX(.9); -o-transform: scaleX(.9); transform: scaleX(.9)}
+.MathJax_PHTML .noError {vertical-align: ; font-size: 90%; text-align: left; color: black; padding: 1px 3px; border: 1px solid}
+</style><style type="text/css">.alert-box p { font-size: 16px; }</style><meta name="description" content="Participate in the coding contest ACM-ICPC Asia-Gwalior Onsite Replay Contest 2017 to better your competitive programming skills. Compete now and improve your rankings."></head>
+<body class="sidebar-right">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b>
+ archived copy of <a href="https://www.codechef.com/GWR17ROL">https://www.codechef.com/GWR17ROL</a> (live fetch 2026-12-08)  catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/gwalior-2017.html">gwalior-2017</a>  <a href="https://web.archive.org/web/*/https://www.codechef.com/GWR17ROL">wayback</a>  <a href="https://www.codechef.com/GWR17ROL">live</a></div>
+<div id="MathJax_Message" style="display: none;"></div>
+<script type="text/javascript">window.csrfToken = '4851c0f4ad043212ab970ae4b805347f62cd309eb9d01ac38f6fa0d81707b548';</script><div id="ember-root" class="ember-application">
+    
+  <!--#application handlebars template-->
+
+  
+  <!--#contestPageRow handlebars template-->
+
+  
+  <!--#singleRow handlebars template-->
+
+  
+  <!--#contestPage handlebars template-->
+
+  
+  <!--#problemPage handlebars template-->
+<div id="ember256" class="ember-view">
+        <header class="m-header-one l-main-header">
+            <div class="l-header">
+                <div class="l-header__logo">
+                    <div class="l-header__image-2">
+                        <a href="https://www.codechef.com">
+                            <img class="m-header__image m-header__image--pc" src="https://cdn.codechef.com/images/cc-logo.svg" alt="CodeChef Logo">
+                            <img class="m-header__image m-header__image--mobile" src="https://cdn.codechef.com/images/cc-logo-mobile-1.svg" alt="CodeChef Logo">
+                        </a>
+                    </div>
+                    <div class="desktopNavigation">
+                        
+                            <div class="headerNavigation">
+                    <div class="navigationRow">
+                         <div class="navigationItem dropdownNavigationItem">
+                            <span class="navigationLink">Courses</span>
+                            <div class="l-username l-course">
+                    <div class="l-dropdown-container">
+                        <i class="i-course i-dropdown-down-1"></i>
+                    </div><div class="l-course-dropdown courseDropDownContainer desktopDropdown" style="display: none">
+                <div class="topLayout">
+                    <div class="leftColumn"><div class="categoryItem activeCategory" data-category="programming-dsa">
+                        <h3 class="categoryTitle">Programming and DSA</h3><p class="categoryDescription">Learn to think like a programmer. 
+                              Develop your problem-solving skills with essential data structures and algorithms.</p></div><div class="categoryItem" data-category="development">
+                        <h3 class="categoryTitle">Career Paths</h3><p class="categoryDescription">From beginner to job-ready. 
+                                Explore our curated career paths designed to help you succeed in the tech industry.</p></div><div class="categoryItem" data-category="other">
+                        <h3 class="categoryTitle">Other Courses</h3></div></div>
+                <div class="rightColumn">
+                    <h2 class="categoryHeader">Programming and DSA</h2>
+                <a class="courseListContainer" href="https://www.codechef.com/roadmap/python-dsa">
+                            <div class="courseList">
+                                <span class="topics">Learn Python</span>
+                                <span class="coursesCount">460k learners</span>
+                            </div>
+                        </a><a class="courseListContainer" href="https://www.codechef.com/roadmap/cpp-dsa">
+                            <div class="courseList">
+                                <span class="topics">Learn C++</span>
+                                <span class="coursesCount">285k learners</span>
+                            </div>
+                        </a><a class="courseListContainer" href="https://www.codechef.com/roadmap/java-dsa">
+                            <div class="courseList">
+                                <span class="topics">Learn Java</span>
+                                <span class="coursesCount">365.6k learners</span>
+                            </div>
+                        </a><a class="courseListContainer" href="https://www.codechef.com/roadmap/c-dsa">
+                            <div class="courseList">
+                                <span class="topics">Learn C</span>
+                                <span class="coursesCount">306k learners</span>
+                            </div>
+                        </a><a class="courseListContainer" href="https://www.codechef.com/roadmap/javascript-dsa">
+                            <div class="courseList">
+                                <span class="topics">Learn Javascript</span>
+                                <span class="coursesCount">196k learners</span>
+                            </div>
+                        </a><a class="courseListContainer" href="https://www.codechef.com/roadmap/data-structures-and-algorithms">
+                            <div class="courseList">
+                                <span class="topics">Data Structures &amp; Algorithms</span>
+                                <span class="coursesCount">80k learners</span>
+                            </div>
+                        </a><a class="courseListContainer" href="https://www.codechef.com/roadmap/become-5-star">
+                            <div class="courseList">
+                                <span class="topics">Competitive Programming</span>
+                                <span class="coursesCount">100.8k learners</span>
+                            </div>
+                        </a></div>
+                </div>
+                <div class="bottomLayout">
+                    <a class="completeCourseCta" href="/learn#header">
+                        Explore courses
+                        <span class="externalLink__iconContainer">
+                            <i class="externalLink__rightIcon"></i>
+                        </span>
+                    </a>
+                </div>
+            </div><div class="courseDropDownContainer mobileDropdown" style="display: none">
+                <div class="headingContainer">
+                    <h3 class="heading">Catalogue</h3>
+                    <i class="fa fa-close"></i>
+                </div>
+                <div class="mobileLayout topLayout"><div class="mobileSection">
+                    <div class="categoryItem mobileCategoryItem activeCategory" data-category="programming-dsa">
+                        <h3 class="categoryTitle">Programming and DSA</h3><p class="categoryDescription">Learn to think like a programmer. 
+                              Develop your problem-solving skills with essential data structures and algorithms.</p></div>
+                    <div class="mobileCourseList"><a class="courseListContainer mobileCourseListNoHover" href="https://www.codechef.com/roadmap/python-dsa">
+                                <div class="courseList">
+                                    <span class="topics">Learn Python</span>
+                                    <span class="coursesCount">460k learners</span>
+                                </div>
+                            </a><a class="courseListContainer mobileCourseListNoHover" href="https://www.codechef.com/roadmap/cpp-dsa">
+                                <div class="courseList">
+                                    <span class="topics">Learn C++</span>
+                                    <span class="coursesCount">285k learners</span>
+                                </div>
+                            </a><a class="courseListContainer mobileCourseListNoHover" href="https://www.codechef.com/roadmap/java-dsa">
+                                <div class="courseList">
+                                    <span class="topics">Learn Java</span>
+                                    <span class="coursesCount">365.6k learners</span>
+                                </div>
+                            </a><a class="courseListContainer mobileCourseListNoHover" href="https://www.codechef.com/roadmap/c-dsa">
+                                <div class="courseList">
+                                    <span class="topics">Learn C</span>
+                                    <span class="coursesCount">306k learners</span>
+                                </div>
+                            </a><a class="courseListContainer mobileCourseListNoHover" href="https://www.codechef.com/roadmap/javascript-dsa">
+                                <div class="courseList">
+                                    <span class="topics">Learn Javascript</span>
+                                    <span class="coursesCount">196k learners</span>
+                                </div>
+                            </a><a class="courseListContainer mobileCourseListNoHover" href="https://www.codechef.com/roadmap/data-structures-and-algorithms">
+                                <div class="courseList">
+                                    <span class="topics">Data Structures &amp; Algorithms</span>
+                                    <span class="coursesCount">80k learners</span>
+                                </div>
+                            </a><a class="courseListContainer mobileCourseListNoHover" href="https://www.codechef.com/roadmap/become-5-star">
+                                <div class="courseList">
+                                    <span class="topics">Competitive Programming</span>
+                                    <span class="coursesCount">100.8k learners</span>
+                                </div>
+                            </a></div>
+                </div><div class="mobileSection">
+                    <div class="categoryItem mobileCategoryItem" data-category="development">
+                        <h3 class="categoryTitle">Career Paths</h3><p class="categoryDescription">From beginner to job-ready. 
+                                Explore our curated career paths designed to help you succeed in the tech industry.</p></div>
+                    <div class="mobileCourseList"><a class="courseListContainer mobileCourseListNoHover" href="https://www.codechef.com/roadmap/react-developer">
+                                <div class="courseList">
+                                    <span class="topics">React JS Developer</span>
+                                    <span class="coursesCount">100.8k learners</span>
+                                </div>
+                            </a><a class="courseListContainer mobileCourseListNoHover" href="https://www.codechef.com/roadmap/full-stack-development">
+                                <div class="courseList">
+                                    <span class="topics">Full stack development</span>
+                                    <span class="coursesCount">50k learners</span>
+                                </div>
+                            </a><a class="courseListContainer mobileCourseListNoHover" href="https://www.codechef.com/roadmap/sql">
+                                <div class="courseList">
+                                    <span class="topics">SQL for Data Analysis</span>
+                                    <span class="coursesCount">293k learners</span>
+                                </div>
+                            </a><a class="courseListContainer mobileCourseListNoHover" href="https://www.codechef.com/roadmap/html">
+                                <div class="courseList">
+                                    <span class="topics">Frontend Developer</span>
+                                    <span class="coursesCount">82.5k learners</span>
+                                </div>
+                            </a><a class="courseListContainer mobileCourseListNoHover" href="https://www.codechef.com/roadmap/java-development">
+                                <div class="courseList">
+                                    <span class="topics">Java Backend Developer</span>
+                                    <span class="coursesCount">223k learners</span>
+                                </div>
+                            </a><a class="courseListContainer mobileCourseListNoHover" href="https://www.codechef.com/roadmap/data-analysis-using-python">
+                                <div class="courseList">
+                                    <span class="topics">Data Analysis using Python</span>
+                                    <span class="coursesCount">216k learners</span>
+                                </div>
+                            </a><a class="courseListContainer mobileCourseListNoHover" href="https://www.codechef.com/roadmap/python-development">
+                                <div class="courseList">
+                                    <span class="topics">Python Backend Developer</span>
+                                    <span class="coursesCount">325k learners</span>
+                                </div>
+                            </a><a class="courseListContainer mobileCourseListNoHover" href="https://www.codechef.com/roadmap/cpp-development">
+                                <div class="courseList">
+                                    <span class="topics">C++ Backend Developer</span>
+                                    <span class="coursesCount">170k learners</span>
+                                </div>
+                            </a><a class="courseListContainer mobileCourseListNoHover" href="https://www.codechef.com/roadmap/machine-learning-using-python">
+                                <div class="courseList">
+                                    <span class="topics">Machine Learning using Python</span>
+                                    <span class="coursesCount">50k learners</span>
+                                </div>
+                            </a></div>
+                </div><div class="mobileSection">
+                    <div class="categoryItem mobileCategoryItem" data-category="other">
+                        <h3 class="categoryTitle">Other Courses</h3></div>
+                    <div class="mobileCourseList"><a class="courseListContainer mobileCourseListNoHover" href="https://www.codechef.com/roadmap/c-sharp-dsa">
+                                <div class="courseList">
+                                    <span class="topics">Learn C#</span>
+                                    <span class="coursesCount">50k learners</span>
+                                </div>
+                            </a><a class="courseListContainer mobileCourseListNoHover" href="https://www.codechef.com/roadmap/go-dsa">
+                                <div class="courseList">
+                                    <span class="topics">Learn Go</span>
+                                    <span class="coursesCount">127.6k learners</span>
+                                </div>
+                            </a><a class="courseListContainer mobileCourseListNoHover" href="https://www.codechef.com/roadmap/rust-dsa">
+                                <div class="courseList">
+                                    <span class="topics">Learn Rust</span>
+                                    <span class="coursesCount">126.2k learners</span>
+                                </div>
+                            </a><a class="courseListContainer mobileCourseListNoHover" href="https://www.codechef.com/roadmap/php-dsa">
+                                <div class="courseList">
+                                    <span class="topics">Learn PHP</span>
+                                    <span class="coursesCount">125.4k learners</span>
+                                </div>
+                            </a><a class="courseListContainer mobileCourseListNoHover" href="https://www.codechef.com/learn/course/ux">
+                                <div class="courseList">
+                                    <span class="topics">UX for web developers</span>
+                                    <span class="coursesCount">4k learners</span>
+                                </div>
+                            </a><a class="courseListContainer mobileCourseListNoHover" href="https://www.codechef.com/learn/course/git-github">
+                                <div class="courseList">
+                                    <span class="topics">Git &amp; GitHub</span>
+                                    <span class="coursesCount">3.5k learners</span>
+                                </div>
+                            </a></div>
+                </div></div>
+                <div class="stickyBottomLayout bottomLayout">
+                    <a class="completeCourseCta" href="/learn#header">
+                        Explore courses
+                        <span class="externalLink__iconContainer">
+                            <i class="externalLink__rightIcon"></i>
+                        </span>
+                    </a>
+                </div>
+            </div></div>
+                         </div>
+                         <a class="navigationItem" href="/practice">
+                            <span class="navigationLink ">Practice</span>
+                         </a>
+                         <a class="navigationItem" href="/contests">
+                            <span class="navigationLink ">Compete</span>
+                         </a>
+                         <a class="navigationItem" href="/ide">
+                            <span class="navigationLink">Compiler</span>
+                        </a>             
+                    </div>
+                </div>
+                                        
+                    </div>
+                </div>
+                
+                    <div class="headerRightContainer">
+                        <div class="l-header__user-block">
+                            
+                                <a class="m-premium-text-container" href="/pro#header" target="_blank">
+                <i class="i-premium-icon"></i>
+                <span class="m-premium-text">Upgrade to Pro</span>
+            </a><hr class="m-divider--vertical">
+    <div class="m-login-container--desktop">
+        <button class="m-login-button m-login-button-no-border" onclick="window.open('https://www.codechef.com/login?destination=%2FGWR17ROL', '_self')">Login</button><button class="m-signup-button" onclick="window.open('https://www.codechef.com/signup?destination=%2FGWR17ROL', '_self')">Sign Up</button>
+    </div>
+    <div class="m-login-container--mobile">
+        <button class="m-login-button" onclick="window.open('https://www.codechef.com/login?destination=%2FGWR17ROL', '_self')">Login / Sign Up</button>
+    </div>                            
+                        </div>
+                    </div>
+                
+            </div>
+        </header>
+        
+        
+    <main class="contest-container content">
+      
+      <div>
+        <aside class="breadcrumbs">
+          <a href="/">Home</a>&nbsp;»&nbsp;<a href="/contests/">Compete</a>&nbsp;»&nbsp;ACM-ICPC Asia-Gwalior Onsite Replay Contest 2017
+        </aside>
+      </div>
+      <section class="content-area small-8 columns pl0">
+
+        <div class="banner plr15 mb10">
+          <img src="https://cdn.codechef.com/download/small-banner/GWR17ROL/1515179039.png" data-bindattr-273="273" alt="ACM-ICPC Asia-Gwalior Onsite Replay Contest 2017 - CodeChef" data-bindattr-274="274">
+        </div>
+        
+        <div class="row">
+          <div class="large-12 columns">
+            <div class="time-zone">
+              <span id="timezone_on">Ranklist froze 3243 days 17 hrs 43 mins 5 sec ago</span>
+            </div>
+          </div>
+        </div>
+        
+
+        
+
+        
+
+        
+        <div class="plr15">
+          
+
+          <div class="problem-table" id="problems-list">
+            <div id="ember309" class="ember-view"><div class="" data-bindattr-310="310">  </div><div class="table-component" style="position: relative;">    <div class="topBox">       </div>        <div class="table"><div class="left-nav nav" style="display: none;"><img class="nav-img" src="https://cdn.codechef.com/em/images/nav-left.png"></div><div class="right-nav nav" style="display: none;"><img class="nav-img" src="https://cdn.codechef.com/em/images/nav-right.png"></div>        <table class="dataTable">            <thead>            <tr>             <th>  <a id="ember333" class="ember-view" href="/GWR17ROL?order=asc&amp;page=1&amp;sortBy=name">                <div class="sortIcon both" data-bindattr-334="334"></div>                <div style="display: inline-block" title="Name" data-bindattr-335="335">                Name    </div>    </a>                  </th>                                <th>  <a id="ember337" class="ember-view" href="/GWR17ROL?order=asc&amp;page=1&amp;sortBy=code">                <div class="sortIcon both" data-bindattr-338="338"></div>                <div style="display: inline-block" title="Code" data-bindattr-339="339">                Code    </div>    </a>                  </th>                                <th>  <a id="ember341" class="ember-view" href="/GWR17ROL?order=asc&amp;page=1&amp;sortBy=successful_submissions">                <div class="sortIcon active-desc" data-bindattr-342="342"></div>                <div style="display: inline-block" title="Successful Submissions" data-bindattr-343="343">                Successful Submissions    </div>    </a>                  </th>                                <th>  <a id="ember345" class="ember-view" href="/GWR17ROL?order=asc&amp;page=1&amp;sortBy=accuracy">                <div class="sortIcon both" data-bindattr-346="346"></div>                <div style="display: inline-block" title="Accuracy" data-bindattr-347="347">                Accuracy    </div>    </a>                  </th>                                 </tr>             </thead><tbody>  <tr id="ember355" class="ember-view">
+    <td class="cc-problem-name">
+      
+          <div>
+            
+                <span><a href="/GWR17ROL/problems/COUPSYS" title="Coupon System" data-bindattr-357="357" target="_blank">Coupon System</a> </span>
+            
+          </div>
+      
+    </td>
+    <td>
+      
+      <div>COUPSYS</div>
+      
+    </td>
+    <td class="num">
+      <div><div data-tooltip="">198</div></div>
+    </td>
+    <td class="num">
+      <div><a href="/GWR17ROL/status/COUPSYS" data-bindattr-356="356">56.9</a></div>
+    </td>
+  </tr>  <tr id="ember359" class="ember-view">
+    <td class="cc-problem-name">
+      
+          <div>
+            
+                <span><a href="/GWR17ROL/problems/OPTCODE" title="Optimize The Slow Code" data-bindattr-361="361" target="_blank">Optimize The Slow Code</a> </span>
+            
+          </div>
+      
+    </td>
+    <td>
+      
+      <div>OPTCODE</div>
+      
+    </td>
+    <td class="num">
+      <div><div data-tooltip="">101</div></div>
+    </td>
+    <td class="num">
+      <div><a href="/GWR17ROL/status/OPTCODE" data-bindattr-360="360">27.69</a></div>
+    </td>
+  </tr>  <tr id="ember363" class="ember-view">
+    <td class="cc-problem-name">
+      
+          <div>
+            
+                <span><a href="/GWR17ROL/problems/TALESQUA" title="A Tale of Three Squares" data-bindattr-365="365" target="_blank">A Tale of Three Squares</a> </span>
+            
+          </div>
+      
+    </td>
+    <td>
+      
+      <div>TALESQUA</div>
+      
+    </td>
+    <td class="num">
+      <div><div data-tooltip="">42</div></div>
+    </td>
+    <td class="num">
+      <div><a href="/GWR17ROL/status/TALESQUA" data-bindattr-364="364">18.6</a></div>
+    </td>
+  </tr>  <tr id="ember367" class="ember-view">
+    <td class="cc-problem-name">
+      
+          <div>
+            
+                <span><a href="/GWR17ROL/problems/TRICHEF" title="Chef and Triangles" data-bindattr-369="369" target="_blank">Chef and Triangles</a> </span>
+            
+          </div>
+      
+    </td>
+    <td>
+      
+      <div>TRICHEF</div>
+      
+    </td>
+    <td class="num">
+      <div><div data-tooltip="">16</div></div>
+    </td>
+    <td class="num">
+      <div><a href="/GWR17ROL/status/TRICHEF" data-bindattr-368="368">11.81</a></div>
+    </td>
+  </tr>  <tr id="ember371" class="ember-view">
+    <td class="cc-problem-name">
+      
+          <div>
+            
+                <span><a href="/GWR17ROL/problems/TALETRI" title="A Tale of Two Right Angled Triangles" data-bindattr-373="373" target="_blank">A Tale of Two Right Angled Triangles</a> </span>
+            
+          </div>
+      
+    </td>
+    <td>
+      
+      <div>TALETRI</div>
+      
+    </td>
+    <td class="num">
+      <div><div data-tooltip="">13</div></div>
+    </td>
+    <td class="num">
+      <div><a href="/GWR17ROL/status/TALETRI" data-bindattr-372="372">26.53</a></div>
+    </td>
+  </tr>  <tr id="ember375" class="ember-view">
+    <td class="cc-problem-name">
+      
+          <div>
+            
+                <span><a href="/GWR17ROL/problems/QTRAGAIN" title="Queries on tree again" data-bindattr-377="377" target="_blank">Queries on tree again</a> </span>
+            
+          </div>
+      
+    </td>
+    <td>
+      
+      <div>QTRAGAIN</div>
+      
+    </td>
+    <td class="num">
+      <div><div data-tooltip="">8</div></div>
+    </td>
+    <td class="num">
+      <div><a href="/GWR17ROL/status/QTRAGAIN" data-bindattr-376="376">15.69</a></div>
+    </td>
+  </tr>  <tr id="ember379" class="ember-view">
+    <td class="cc-problem-name">
+      
+          <div>
+            
+                <span><a href="/GWR17ROL/problems/KALADIN" title="Proprietary Probabilistic Problem" data-bindattr-381="381" target="_blank">Proprietary Probabilistic Problem</a> </span>
+            
+          </div>
+      
+    </td>
+    <td>
+      
+      <div>KALADIN</div>
+      
+    </td>
+    <td class="num">
+      <div><div data-tooltip="">4</div></div>
+    </td>
+    <td class="num">
+      <div><a href="/GWR17ROL/status/KALADIN" data-bindattr-380="380">30.77</a></div>
+    </td>
+  </tr>  <tr id="ember383" class="ember-view">
+    <td class="cc-problem-name">
+      
+          <div>
+            
+                <span><a href="/GWR17ROL/problems/ZUBWALLT" title="Organize The Wallet" data-bindattr-385="385" target="_blank">Organize The Wallet</a> </span>
+            
+          </div>
+      
+    </td>
+    <td>
+      
+      <div>ZUBWALLT</div>
+      
+    </td>
+    <td class="num">
+      <div><div data-tooltip="">3</div></div>
+    </td>
+    <td class="num">
+      <div><a href="/GWR17ROL/status/ZUBWALLT" data-bindattr-384="384">23.53</a></div>
+    </td>
+  </tr>  <tr id="ember387" class="ember-view">
+    <td class="cc-problem-name">
+      
+          <div>
+            
+                <span><a href="/GWR17ROL/problems/LIGHTARE" title="Find Lighted Area" data-bindattr-389="389" target="_blank">Find Lighted Area</a> </span>
+            
+          </div>
+      
+    </td>
+    <td>
+      
+      <div>LIGHTARE</div>
+      
+    </td>
+    <td class="num">
+      <div><div data-tooltip="">0</div></div>
+    </td>
+    <td class="num">
+      <div><a href="/GWR17ROL/status/LIGHTARE" data-bindattr-388="388">0</a></div>
+    </td>
+  </tr> </tbody>         </table>     </div>       </div></div>
+          </div><!--.problem-table-->
+        </div>
+
+        <div class="cc-text-block">
+          
+
+          
+        </div>
+        
+        
+        
+
+          
+          
+
+          <div id="announcements" class="cc-text-block static-datatable announcements" data-bindattr-275="275">
+            <h2>Announcements</h2>
+            <div class="row">
+              <div class="large-12 columns">
+                <div class="content">No announcement</div>
+              </div>
+            </div>
+          </div><!--#announcements-->
+
+          
+
+          <div id="rules" class="cc-text-block static-datatable rules" data-bindattr-277="277">
+            <h2>ACM-ICPC Asia-Gwalior Onsite Replay Contest 2017 - Details</h2>
+            <div class="row">
+              <div class="large-12 columns">
+                <div class="content"><p><strong class="rules-heading">About the Contest:</strong></p>
+<div class="rules-body">
+<ul>
+<li><strong>Organiser: </strong>ACM ICPC Asia regionals Gwalior site<br>This contest is the replay contest of ACM ICPC Asia Gwalior Site Onsite Contest 2017.</li>
+<li>Contest Coordinator: Praveen Dhinwa</li>
+<li>Problem Setters: Utkarsh Saxena, Raghav Passi, Kazi Hasan Zubaer</li>
+</ul>
+</div>
+<p><strong class="rules-heading">Contest Details:</strong></p>
+<div class="rules-body">
+<ul>
+<li><strong>Duration: </strong>26 hours</li>
+<li><strong>Start time: </strong>20th January 2018, 0000 hrs IST</li>
+<li><strong>End time: </strong>21st&nbsp;January 2018, 0200 hrs IST<br>You may check your timezone <a href="https://www.timeanddate.com/worldclock/fixedtime.html?msg=ACM-ICPC+Asia-Gwalior+Onsite+Replay+Contest+2017&amp;iso=20180120T00&amp;p1=44" target="_blank" rel="nofollow noreferrer noopener">here</a>.</li>
+</ul>
+</div>
+<p><strong class="rules-heading">Registration:</strong></p>
+<p>This is a team contest, so a seperate registration is needed for the team to participate. Go through the following steps to register your team:</p>
+<div class="rules-body">
+<ul>
+<li>Login with your normal CodeChef user ID.</li>
+<li>Click on the <a href="../teams/register/GWR17ROL" target="_blank" rel="noreferrer noopener"><strong>Team Registration Link</strong></a> and register your team for the contest.</li>
+<li>Click logout in the top right corner and login using the Team Name and password you registered with.</li>
+<li>You can get more information about team contests <a href="../wiki/team-contests" target="_blank" rel="noreferrer noopener">here</a>.</li>
+<li>If you do not have a CodeChef ID create one <a href="../user/register" target="_blank" rel="noreferrer noopener"> here</a>.</li>
+</ul>
+</div>
+<p><strong class="rules-heading">Eligibility Criteria: </strong><span class="rules-heading">Anyone with a knack for Programming :)</span></p>
+<div class="rules-body">
+<p>Our contests are open to all the programmers across the globe. However, all the participants are expected to abide to <a href="http://discuss.codechef.com/questions/18662/does-codechef-have-any-code-of-conduct" target="_blank" rel="nofollow noreferrer noopener">CodeChef Code Of Conduct.</a></p>
+</div>
+<p><strong class="rules-heading">Rules and Regulations:</strong></p>
+<ul>
+<li>Allowed languages are C, C ++, JAVA and PYTHON.</li>
+<li>Please do not discuss strategy, suggestions or tips in the comments during a live contest. Posting questions clarifying the problem statement is ok. If you are unsure, email us.</li>
+<li>Discussing CodeChef's problems or any aspect of problem, on any other platform on web, on identification, could lead to disabling of respective account and banning from the community.</li>
+<li>Please contact <a href="../contact%20feedback@codechef.com" target="_blank" rel="noreferrer noopener">feedback@codechef.com</a> for any queries during the contest.</li>
+<li>Note: The contest ranks will freeze 60 mins (1 hour) before the contest ends.</li>
+</ul>
+<p><strong class="rules-heading">Judging Criteria:</strong></p>
+<ul>
+<li>You will receive one point for solving a problem (passing all test cases - no partial credit), regardless of the level of difficulty of that problem.</li>
+<li>Teams are ranked according to the most problems solved. Ties will be broken by the total time for each team in ascending order of time.</li>
+<li>The total time is the sum of the time consumed for each problem solved. The time consumed for a solved problem is the time elapsed from the beginning of the contest to the submittal of the first accepted run plus 20 penalty minutes for every previously rejected run for that problem. There is no time consumed for a problem that is not solved.</li>
+<li>Compilation error will not count towards the penalty.</li>
+<li>Each program will be tested based on our critical test data. However output and input should be exactly as specified in the samples provided.</li>
+<li>The decision of the organizers in declaring the results will be final. No queries in this regard will be entertained.</li>
+<li>Any participant found to be indulging in any form of malpractice will be immediately disqualified.</li>
+</ul>
+<div><strong>Note: You can now "Code, Compile, and Run" your codes on our newly launched <a href="../ide" target="_blank" rel="noreferrer noopener">Online IDE</a>.</strong><br>However, if you are using any other online development environment, make sure that other contestants don't have access to your code. As a contestant, you are responsible for making sure others don't access the code that you submit. If you use Ideone, make sure to mark your submission "private" (not secret)".</div></div>
+              </div>
+            </div>
+          </div><!--#rules-->
+
+      </section>
+      <!--.content-area-->
+
+      <aside class="sidebar small-4 columns pr0">
+        <div id="timer" class="widget pl0 pr0 seperate cc-visible" data-bindattr-280="280">
+          <p class="h4-style">Contest Ended</p><br>
+          <div id="contest-ended"><div class="content"><p class="text-center">Have a look at our upcoming contests:</p><table cellspacing="0"><thead><tr><th width="110">Contest</th><th width="90">Date</th><th>Duration</th></tr></thead><tbody><tr><td><a href="/START268" title="Starters 268">START268</a></td><td><small>9th Dec 2026 10:30 pm IST</small></td><td class="text-center"><small>2 Hrs</small></td></tr><tr><td><a href="/START269" title="Starters 269">START269</a></td><td><small>16th Dec 2026 10:30 pm IST</small></td><td class="text-center"><small>2 Hrs</small></td></tr></tbody></table><p class="text-right"><a href="/contests"><span class="text-10">see more</span></a></p><p class="text-left mt20">Want to learn how to solve problems of this contest or similar ones? Checkout our <a href="/learn">Learning paths</a></p></div></div>
+        </div>
+
+        <div id="manageURL" class="widget seperate cc-hidden" data-bindattr-282="282">
+          <h4>Manage</h4><br>
+          <a class="button fnone blue" data-bindattr-283="283">Manage Contest</a>
+        </div>
+
+        <div id="contestImportantLinks" class="widget seperate cc-hidden" data-bindattr-284="284">
+             <h4>Important links</h4><br>
+            <div id="contestIntroduction" class="seperate cc-hidden" data-bindattr-285="285">
+              <a class="font-size-13 fnone blue" href="" data-bindattr-286="286">Contest Introduction</a>
+              <br>
+            </div>
+            <div id="contestEditorials" class="seperate cc-hidden" data-bindattr-287="287">
+              <a class="font-size-13 fnone blue" href="" data-bindattr-288="288">Textual Problem Solutions</a>
+              <br>
+            </div>
+        </div>
+        
+            <a href="https://www.codechef.com/roadmap/data-structures-and-algorithms" class="widget seperate special-block cursor-pointer" target="_blank"><h4>Master DSA</h4><div><img class="special-block-img-container" src="https://cdn.codechef.com/codechef_banners/1732788016.png"></div></a>        
+        <div id="contest-reminder" class="widget seperate cc-hidden" data-bindattr-289="289">
+          <p class="h4-style">Contest Reminder</p>
+          <a class="button blue fnone contest-start-notification" data="GWR17ROL" data-bindattr-290="290">Set
+            Reminder for the contest</a>
+        </div>
+
+
+        
+
+         
+
+        
+        
+        <div id="contest-ranks" class="widget seperate cc-visible" data-bindattr-391="391">
+          <p class="h4-style">Contest Ranks</p>
+          
+          <a target="_blank" href="/rankings/GWR17ROL" data-bindattr-392="392" class="button blue fnone">Go to Contest
+            Ranks</a>
+        </div>
+        
+        
+      </aside>
+      <!--.sidebar-->
+      
+      <div class="clearfix"></div>
+    </main>
+    <!--.contest-container-->
+  
+    </div></div>
+<script type="text/javascript">
+    String.prototype.capitalize = function () {
+        return this.charAt(0).toUpperCase() + this.slice(1);
+    };
+
+    disconnectOauth = function (event, account, username) {
+        if (event != undefined) {
+            event.preventDefault();
+        }
+        disconnect = () => {
+            window.localStorage.clear();
+            $.ajax({
+                url: '/OAuth/' + account,
+                type: 'DELETE',
+                headers: {'x-csrf-token': window.csrfToken},
+                success: function () {
+                    window.location.reload();
+                },
+                error: function () {
+                    invokeGenericModal({
+                        message: "Couldn't complete your request. Please try again.",
+                        id: account + '-error-message'
+                    });
+                }
+            });
+        }
+        showDrupalConfirmBox(`Are you sure you want to disconnect ${account.capitalize()} account? <br /><br />
+            For hassle free login, please make sure you have
+            <a href='/users/${username}/edit#login_info' style='text-decoration: underline'> set a password</a>
+            before disconnecting.`,
+            disconnect
+        );
+    };
+
+    connectOauth = function (event, url) {
+        if (event != undefined) {
+            event.preventDefault();
+        }
+        cAjax({
+            url: url,
+            type: 'POST',
+            success: function (res) {
+                if (res.url) {
+                    window.location.href = res.url;
+                }
+            },
+            error: function (err) {
+                invokeGenericModal({
+                    areAllAllowed: true,
+                    message: err.message || "Couldn't complete your request. Please try again.",
+                    id: 'oauth-connect-error-message'
+                });
+            }
+        });
+    };
+</script>
+<footer class="l-footer">
+            <div class="l-footer__content m-footer__content">
+                <div class="m-footer-address">
+                    <div class="m-cc__image"></div>
+                    <div class="m-cc__address">
+                        <span class="cc-address">
+                        Bizzhub Workspaces, 6th Floor, MSR North Tower, Outer Ring Rd, Manayata Tech Park,
+                        Nagavara, Bengaluru, Karnataka 560045
+                        </span>
+                        <span class="cc-email-address"><a href="mailto:help@codechef.com">help@codechef.com</a></span>
+                        <span class="cc-phone-no">+91 95911 47880</span>
+                        <hr class="dotted-divider">  
+                    </div>
+                    <div class="l-social-media">
+                        <span class="cc-text">Find us online</span>
+                         <div class="l-footer__icons"><a class="m-social i-youtube-grey" href="//youtube.com/c/codechef1"></a><a class="m-social i-twitter-grey" href="//twitter.com/codechef"></a><a class="m-social i-linkedin-grey" href="//linkedin.com/company/codechef"></a><a class="m-social i-facebook-grey" href="//facebook.com/CodeChef"></a><a class="m-social i-instagram-grey" href="//instagram.com/codechef"></a><a class="m-social i-medium-grey" href="//medium.com/codechef-official"></a></div>
+                   </div>
+                </div>
+                 <div class="l-footer__links"><div class="l-footer__column"><div class="l-footer__head"><p class="m-footer__head">ROADMAPS</p></div><div class="l-footer__list"><div class="l-footer__link"><a href="https://www.codechef.com/roadmap/python-dsa" class="m-footer__link">Learn Python</a></div><div class="l-footer__link"><a href="https://www.codechef.com/roadmap/java-dsa" class="m-footer__link">Learn Java</a></div><div class="l-footer__link"><a href="https://www.codechef.com/roadmap/c-dsa" class="m-footer__link">Learn C</a></div><div class="l-footer__link"><a href="https://www.codechef.com/roadmap/cpp-dsa" class="m-footer__link">Learn C++</a></div><div class="l-footer__link"><a href="https://www.codechef.com/roadmap/data-structures-and-algorithms" class="m-footer__link">Data structures and Algorithms</a></div><div class="l-footer__link"><a href="https://www.codechef.com/roadmap/become-5-star" class="m-footer__link">Competitive Programming</a></div><div class="l-footer__link"><a href="https://www.codechef.com/roadmaps" class="m-footer__link">More Roadmaps</a></div></div></div><div class="l-footer__column"><div class="l-footer__head"><p class="m-footer__head">CAREER PATHS</p></div><div class="l-footer__list"><div class="l-footer__link"><a href="https://www.codechef.com/roadmap/react-developer" class="m-footer__link">React JS Developer</a></div><div class="l-footer__link"><a href="https://www.codechef.com/roadmap/full-stack-development" class="m-footer__link">Full stack Developer</a></div><div class="l-footer__link"><a href="https://www.codechef.com/roadmap/sql" class="m-footer__link">SQL for Data Analysis</a></div><div class="l-footer__link"><a href="https://www.codechef.com/roadmap/html" class="m-footer__link">Frontend Developer</a></div><div class="l-footer__link"><a href="https://www.codechef.com/roadmap/java-development" class="m-footer__link">Java Backend Developer</a></div><div class="l-footer__link"><a href="https://www.codechef.com/roadmap/data-analysis-using-python" class="m-footer__link">Data Analysis using Python</a></div><div class="l-footer__link"><a href="https://www.codechef.com/roadmap/python-development" class="m-footer__link">Python Backend Developer</a></div><div class="l-footer__link"><a href="https://www.codechef.com/roadmap/cpp-development" class="m-footer__link">C++ Developer</a></div><div class="l-footer__link"><a href="https://www.codechef.com/roadmap/machine-learning-using-python" class="m-footer__link">Machine Learning using Python</a></div></div></div><div class="l-footer__column"><div class="l-footer__head"><p class="m-footer__head">COMPILERS</p></div><div class="l-footer__list"><div class="l-footer__link"><a href="https://www.codechef.com/html-online-compiler" class="m-footer__link">HTML online compiler</a></div><div class="l-footer__link"><a href="https://www.codechef.com/cpp-online-compiler" class="m-footer__link">C++ online compiler</a></div><div class="l-footer__link"><a href="https://www.codechef.com/c-online-compiler" class="m-footer__link">C online compiler</a></div><div class="l-footer__link"><a href="https://www.codechef.com/java-online-compiler" class="m-footer__link">Java online compiler</a></div><div class="l-footer__link"><a href="https://www.codechef.com/python-online-compiler" class="m-footer__link">Python online compiler</a></div><div class="l-footer__link"><a href="https://www.codechef.com/sql-online-compiler" class="m-footer__link">SQL online compiler</a></div><div class="l-footer__link"><a href="https://www.codechef.com/javascript-online-compiler" class="m-footer__link">JavaScript online compiler</a></div><div class="l-footer__link"><a href="https://www.codechef.com/react-online-compiler" class="m-footer__link">React online compiler</a></div><div class="l-footer__link"><a href="https://www.codechef.com/ide" class="m-footer__link">More compilers</a></div></div></div><div class="l-footer__column"><div class="l-footer__head"><p class="m-footer__head">COMPANY</p></div><div class="l-footer__list"><div class="l-footer__link"><a href="https://www.codechef.com/aboutus" class="m-footer__link">About us</a></div><div class="l-footer__link"><a href="https://www.codechef.com/college-program" class="m-footer__link">For colleges</a></div><div class="l-footer__link"><a href="https://www.codechef.com/contests" class="m-footer__link">Coding Contests</a></div><div class="l-footer__link"><a href="https://www.codechef.com/blogs" class="m-footer__link">Blogs</a></div><div class="l-footer__link"><a href="https://jobboard.codechef.com" class="m-footer__link">Hire from us</a></div><div class="l-footer__link"><a href="https://www.codechef.com/contactus" class="m-footer__link">Contact us</a></div><div class="l-footer__link"><a href="https://www.codechef.com/privacy-policy" class="m-footer__link">Privacy Policy</a></div><div class="l-footer__link"><a href="https://www.codechef.com/faq" class="m-footer__link">Frequently Asked Questions</a></div></div></div></div>
+            </div>
+           <hr class="divider">  
+           <div class="cc-trademark">
+           <p class="cc-trademark-text">
+                 © 2026 CodeChef Inc. All rights reserved.
+            </p>
+           </div>
+      </footer><div id="gdpr-cookie-notif" class="global--announcement" style="display: none;">
+                <div class="global--announcement__content">
+                    <p>
+                        We use cookies to improve your experience and for analytical purposes.
+                        Read our <a href="https://www.codechef.com/privacy-policy">Privacy Policy</a>
+                        and <a href="https://www.codechef.com/terms">Terms</a> to know more.
+                        You consent to our cookies if you continue to use our website.
+                    </p>
+                </div>
+                <div class="global--announcement__action">
+                    <button id="gdpr-i-love-cookies" class="button grey tiny">Okay</button>
+                </div>
+            </div><script type="text/javascript">
+  var sscache = {};
+
+  function getPage(url, data, page) {
+    var cacheId = url + JSON.stringify(data);
+    var cache = sscache;
+    var success = function (data) {
+      cache[cacheId] = data;
+      $('#rankContentDiv').html(data['content']);
+      var newpage = page === undefined ? 1 : (parseInt(page) + 1);
+      var pageinfo = "<div align='center' class='pageinfo'> - </div>";
+      if (data['max_page'] > 0) {
+        pageinfo = "<div align='center' class='pageinfo'>" + newpage + " of " + data['max_page'] + "</div>";
+      }
+      $("#loader").html(pageinfo);
+
+    };
+
+    var error = function (request, errorType) {
+      try {
+        if (page === undefined) {
+          retryButton = '<input id="retryButton" type="button" value="Retry"/>';
+            $('#rankContentDiv').html(retryButton);
+            $('#retryButton').click(function () {
+                $('#rankContentDiv').html('<p align="center"><img src="https://cdn.codechef.com/sites/all/themes/abessive/images/ajax-loader.gif" /> Fetching content</p>');
+                getPage(url, data, page);
+            })
+        } else {
+          $("#loader").html("Oops! It couldn't load. Try again.");
+        }
+      } catch (e) {
+      }
+    };
+
+    if (cache.hasOwnProperty(cacheId)) {
+      success(cache[cacheId]);
+      return;
+    }
+
+    cAjax({
+      url: url,
+      type: "GET",
+      data: data,
+      cache: false,
+      timeout: 10000,
+      dataType: "json",
+      success: success,
+      error: error
+    });
+
+  }
+
+
+  function set_page(element) {
+    var page;
+
+    if (element == "prev")
+      page = $("#prev_p").val();
+    else if (element == "next")
+      page = $("#next_p").val();
+
+    return page;
+  }
+
+  function onload_getpage_ssubmissions(element) {
+    $('#loader').html('<p><img src="https://cdn.codechef.com/misc/ajax_loader_d.gif" style="width: 120px; height:15px;"/></p>');
+    var contest = "";
+    if ($("#ccode").length != 0) {
+      contest = '&ccode=' + $("#ccode").val();
+    }
+
+    var page = set_page(element);
+    var data = "page=" + page + "&pcode=" + $("#pcode").val() + contest;
+    var url = "/ssubmission/prob";
+    getPage(url, data, page);
+  }
+</script>
+
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;77024e52546647f9a933aafda26cc5ce&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+
+<script type="text/javascript" id="" charset="">(function(a,e,b,f,g,c,d){a[b]=a[b]||function(){(a[b].q=a[b].q||[]).push(arguments)};c=e.createElement(f);c.async=1;c.src="https://www.clarity.ms/tag/"+g;d=e.getElementsByTagName(f)[0];d.parentNode.insertBefore(c,d)})(window,document,"clarity","script","3wyy3fxv0y");</script><div style="top: 0px; left: 0px; position: fixed; display: none; place-items: center; height: 100vh; width: 100vw; z-index: 10000; line-height: 1.5; font-size: 16px; backdrop-filter: blur(2px); background: rgba(0, 0, 0, 0.1); box-sizing: border-box;"></div></body></html>
