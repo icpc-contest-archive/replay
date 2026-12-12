@@ -17,3 +17,9 @@ id (`SHARDS` in `tools/bake.py`): this repo holds contests up to 2018, `replay-2
 tool and the index of every shard. A contest never moves: when the last shard nears 1 GB, give it
 an end year and add a new one. Each asset is stored once per shard, under `a/_assets/`.
 Not published: problem sets, single problems, editorials, pages on online judges, reports.
+
+Websites (2026-12-12): `python3 tools/bake_sites.py --assign`, then `python3 tools/bake_sites.py` bakes
+the archive's website crawls into static copies under `s/<contest>/<crawl>/` in the website shards,
+`replay-5` on (`sites-shards.json`: the shard of every contest; `sites-state.json`: what is baked;
+`sites-index.json`: what is published, copied to `../contests/data/sites-index.json`). Pages, pictures
+and style sheets are published; documents, files, scripts and statement pages are not.

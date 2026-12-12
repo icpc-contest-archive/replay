@@ -30,6 +30,8 @@ ROOT = Path(__file__).resolve().parent.parent
 # Editorials (published from 2026-12-05) and online judges' pages that show a contest's problem list
 # (2026-12-06) are a shard of their own, every year in one: they fit none of the year shards, whose
 # contests never move. Its "last year" is None: it is not a year shard. Problem pages are never published.
+# Shards 5 on (replay-5 ...) are the website shards of tools/bake_sites.py (2026-12-12; sites-shards.json):
+# a new year shard takes the next number that is free there.
 SHARDS = ((1, "replay", 2018), (2, "replay-2", 2022), (3, "replay-3", 9999), (4, "replay-4", None))
 EDITORIAL_SHARD = (4, "replay-4")
 
