@@ -58,6 +58,7 @@ from resources import fmt_time, unwrap, wayback_link  # noqa: E402
 
 TOOL = "bake_sites.py/1.2"
 FIRST_SHARD = 5                 # replay-5: the year shards and the editorial shard are 1 to 4 (tools/bake.py SHARDS)
+YEAR_SHARDS = {10}              # numbers above FIRST_SHARD that are year shards of tools/bake.py (SHARDS), not website shards
 CAP_MB = 850                    # a Pages repository holds about 1 GB
 PUBLIC_ROLES = {"scoreboard", "frozen_scoreboard", "standings", "rankings", "winners", "teams", "report"}
 SITE_BASE = "https://icpc-contest-archive.github.io"
@@ -233,6 +234,8 @@ def assign(arch: Path) -> int:
         need = sum(sz for _k, _s, sz in per[c])
         if size.get(repo, 0) and size.get(repo, 0) + need > CAP_MB * 1e6:
             last += 1
+            while last in YEAR_SHARDS:   # a number a year shard of tools/bake.py took (replay-10, 2026-12-15)
+                last += 1
             repo = repo_name(last)
         state["contests"][c] = repo
         add(repo, per[c])

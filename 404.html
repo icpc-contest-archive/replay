@@ -7,6 +7,15 @@ link on an archived page pointing at a resource that was never captured.</p>
 <p>Try the <a id="wb" href="https://web.archive.org/">Wayback Machine</a>, or start from the
 <a href="https://icpc-contest-archive.github.io/contests/">ICPC contest catalogue</a>.</p>
 <script>
+// an address of a results page in the wrong year shard (a contest of 2010 to 2018 at its address of before
+// 2026-12-15, a hand-made link): forward to the shard its year belongs to
+var years = [["replay", 2009], ["replay-10", 2018], ["replay-2", 2022], ["replay-3", 9999]], m = location.pathname.match(/^\/([^\/]+)\/(a\/[^\/]+\/[^\/]*-(\d{4})\/([^\/]+)\/.*)$/);
+if (m && !/^(editorial|judge-)/.test(m[4])) {
+  var want = null;
+  for (var i = 0; i < years.length; i++) { if (+m[3] <= years[i][1]) { want = years[i][0]; break; } }
+  if (!want) want = years[years.length - 1][0];
+  if (want !== m[1] && !/[?&]moved=1/.test(location.search)) location.replace('/' + want + '/' + m[2] + '?moved=1');
+}
 if (document.referrer) { document.getElementById('wb').href =
   'https://web.archive.org/web/*/' + document.referrer; }
 </script></body></html>
