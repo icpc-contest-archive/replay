@@ -9,7 +9,7 @@ link on an archived page pointing at a resource that was never captured.</p>
 <script>
 // an address of a results page in the wrong year shard (a contest of 2010 to 2018 at its address of before
 // 2026-12-15, a hand-made link): forward to the shard its year belongs to
-var years = [["replay", 2009], ["replay-10", 2018], ["replay-2", 2022], ["replay-3", 9999]], m = location.pathname.match(/^\/([^\/]+)\/(a\/[^\/]+\/[^\/]*-(\d{4})\/([^\/]+)\/.*)$/);
+var years = [["replay", 2009], ["replay-10", 2018], ["replay-2", 2022], ["replay-3", 2024], ["replay-11", 9999]], m = location.pathname.match(/^\/([^\/]+)\/(a\/[^\/]+\/[^\/]*-(\d{4})\/([^\/]+)\/.*)$/);
 if (m && !/^(editorial|judge-)/.test(m[4])) {
   var want = null;
   for (var i = 0; i < years.length; i++) { if (+m[3] <= years[i][1]) { want = years[i][0]; break; } }

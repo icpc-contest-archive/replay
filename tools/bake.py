@@ -37,7 +37,11 @@ ROOT = Path(__file__).resolve().parent.parent
 # `replay-10` holds 2010 to 2018 (their pages were moved, not baked again; a 404 page of a shard forwards an address
 # to the shard its year belongs to). The one exception to "a contest never moves". The tuple is in year order, not
 # in the order of the numbers.
-SHARDS = ((1, "replay", 2009), (10, "replay-10", 2018), (2, "replay-2", 2022), (3, "replay-3", 9999), (4, "replay-4", None))
+# 2026-12-16: the last year shard, replay-3, stood at 950 MB with 80 MB waiting to be baked. As the rule above says,
+# it got an end year and a new last shard was added; since the waiting pages are of every year from 2023 on, the
+# contests of 2025 and 2026 moved with it (replay-3 keeps 2023 and 2024, `replay-11` holds 2025 on).
+SHARDS = ((1, "replay", 2009), (10, "replay-10", 2018), (2, "replay-2", 2022), (3, "replay-3", 2024), (11, "replay-11", 9999),
+          (4, "replay-4", None))
 EDITORIAL_SHARD = (4, "replay-4")
 
 
