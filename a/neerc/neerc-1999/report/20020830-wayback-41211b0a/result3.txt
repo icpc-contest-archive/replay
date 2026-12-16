@@ -1,0 +1,968 @@
+            ACM Northeastern European Regional Programming Contest             
+                          St. Petersburg, 23 Nov 1999                          
+
+                                 10:03..15:03                                  
+
+                              Printed at 16:00:01                              
+
+ N    Time   ID    Team                        Problem Result               Test
+
+  1)  10:11  S37   St Petersburg SU 1             A    Accepted            
+  2)  10:14  S06   Ural State University 3        A    Wrong answer            6
+  3)  10:16  S27   Moscow SU (Mech. & Math.) 3    C    Accepted            
+  4)  10:17  S51   Moscow SU (Mech. & Math.) 2    A    Accepted            
+  5)  10:18  S09   SPb Electrical Engin. U        F    Wrong answer            1
+  6)  10:18  S17   St Petersburg IFMO (TU) 2      A    Accepted            
+  7)  10:19  S55   Belarusian State Univ. 3       A    Accepted            
+  8)  10:19  S06   Ural State University 3        A    Wrong answer            9
+  9)  10:19  S13   Yaroslavl State University     A    Wrong answer            9
+ 10)  10:20  S09   SPb Electrical Engin. U        F    Accepted            
+ 11)  10:20  S48   Saratov State University 2     A    Accepted            
+ 12)  10:22  S24   Moscow SU (CMC) 1              A    Accepted            
+ 13)  10:22  S39   St Petersburg IFMO (TU) 1      A    Wrong answer           16
+ 14)  10:22  S18   Southern Ural SU               F    Wrong answer            1
+ 15)  10:22  S40   Ural State University 2        A    Wrong answer           16
+ 16)  10:23  S06   Ural State University 3        A    Accepted            
+ 17)  10:23  S14   St Petersburg SU 3             A    Accepted            
+ 18)  10:24  S02   Moscow Inst. Phys. Tech. 1     A    Accepted            
+ 19)  10:24  S37   St Petersburg SU 1             C    Accepted            
+ 20)  10:25  S13   Yaroslavl State University     A    Accepted            
+ 21)  10:26  S41   Petrozavodsk SU 2              F    Wrong answer            1
+ 22)  10:26  B13   Far Eastern State Univ.        F    Accepted            
+ 23)  10:26  S39   St Petersburg IFMO (TU) 1      A    Accepted            
+ 24)  10:27  S04   St Petersburg IFMO (TU) 3      A    Accepted            
+ 25)  10:27  S31   Belarusian State Univ. 1       F    Accepted            
+ 26)  10:28  B08   Novosibirsk State Univ. #1     A    Accepted            
+ 27)  10:28  S32   University of Tartu            A    Accepted            
+ 28)  10:30  S40   Ural State University 2        A    Accepted            
+ 29)  10:30  S54   Far-Eastern State Univ.        A    Wrong answer            9
+ 30)  10:31  S46   St Petersburg IFMO (TU) 4      A    Wrong answer           16
+ 31)  10:31  S27   Moscow SU (Mech. & Math.) 3    A    Accepted            
+ 32)  10:31  S03   St Petersburg SU 2             A    Accepted            
+ 33)  10:31  S11   Orel STU 1                     A    Accepted            
+ 34)  10:32  S06   Ural State University 3        F    Accepted            
+ 35)  10:33  S39   St Petersburg IFMO (TU) 1      F    Wrong answer            1
+ 36)  10:35  S37   St Petersburg SU 1             F    Accepted            
+ 37)  10:36  S23   South-Russian STU 2            F    Accepted            
+ 38)  10:36  B15   Tomsk State Univ. #1           F    Accepted            
+ 39)  10:36  S54   Far-Eastern State Univ.        A    Wrong answer            9
+ 40)  10:36  S35   Saratov State University 1     A    Wrong answer            9
+ 41)  10:37  S25   Belarusian SU of Transp. 1     A    Time limit exceeded    12
+ 42)  10:38  S01   Moscow SU (CMC) 4              A    Accepted            
+ 43)  10:38  S07   Samara State University 2      A    Time limit exceeded    16
+ 44)  10:38  S12   Orenburg State University      A    Accepted            
+ 45)  10:39  S31   Belarusian State Univ. 1       A    Accepted            
+ 46)  10:39  S36   Magnitogorsk STU               F    Wrong answer            4
+ 47)  10:39  S18   Southern Ural SU               A    Wrong answer            9
+ 48)  10:40  S54   Far-Eastern State Univ.        A    Accepted            
+ 49)  10:40  S39   St Petersburg IFMO (TU) 1      F    Wrong answer            5
+ 50)  10:40  S11   Orel STU 1                     F    Accepted            
+ 51)  10:40  S46   St Petersburg IFMO (TU) 4      A    Accepted            
+ 52)  10:40  B24   Tomsk State Univ. #2           A    Accepted            
+ 53)  10:41  B12   Khakas State Univ.             A    Wrong answer            9
+ 54)  10:41  S43   South-Russian STU 1            F    Wrong answer            1
+ 55)  10:41  B04   East-Siberian State TU         F    Wrong answer            1
+ 56)  10:42  B17   Altai State Univ. #1           F    Accepted            
+ 57)  10:42  S04   St Petersburg IFMO (TU) 3      F    Wrong answer            3
+ 58)  10:42  B03   Altai State Techn. Univ. #2    A    Wrong answer           11
+ 59)  10:42  S41   Petrozavodsk SU 2              A    Wrong answer            9
+ 60)  10:42  S10   Kostroma STU                   A    Wrong answer           16
+ 61)  10:44  B04   East-Siberian State TU         F    Wrong answer            3
+ 62)  10:44  S50   Perm State Technical Univ.     A    Wrong answer           11
+ 63)  10:45  B08   Novosibirsk State Univ. #1     F    Wrong answer            1
+ 64)  10:46  B23   Krasnoyarsk State Univ.        E    Wrong answer            9
+ 65)  10:46  S03   St Petersburg SU 2             F    Time limit exceeded     4
+ 66)  10:46  S15   Tbilisi State University       A    Accepted            
+ 67)  10:46  S01   Moscow SU (CMC) 4              F    Accepted            
+ 68)  10:47  S08   Belarusian State Univ. 2       A    Runtime error           1
+ 69)  10:48  S20   Ural STU 2                     F    Time limit exceeded     4
+ 70)  10:49  S30   Orel STU 2                     A    Accepted            
+ 71)  10:49  S18   Southern Ural SU               A    Accepted            
+ 72)  10:50  S29   Moscow Inst. Phys. Tech. 2     A    Runtime error           1
+ 73)  10:50  S05   Petrozavodsk SU 1              E    Time limit exceeded    11
+ 74)  10:50  B08   Novosibirsk State Univ. #1     C    Accepted            
+ 75)  10:51  S09   SPb Electrical Engin. U        A    Wrong answer            4
+ 76)  10:52  S43   South-Russian STU 1            F    Time limit exceeded     4
+ 77)  10:52  S09   SPb Electrical Engin. U        A    Wrong answer            4
+ 78)  10:52  B08   Novosibirsk State Univ. #1     F    Accepted            
+ 79)  10:53  S41   Petrozavodsk SU 2              F    Accepted            
+ 80)  10:53  S25   Belarusian SU of Transp. 1     A    Accepted            
+ 81)  10:54  S18   Southern Ural SU               C    Accepted            
+ 82)  10:54  S51   Moscow SU (Mech. & Math.) 2    F    Wrong answer            5
+ 83)  10:54  S54   Far-Eastern State Univ.        F    Accepted            
+ 84)  10:55  S19   Perm State University          C    Accepted            
+ 85)  10:55  S14   St Petersburg SU 3             F    Time limit exceeded     4
+ 86)  10:55  S07   Samara State University 2      A    Time limit exceeded    16
+ 87)  10:55  S55   Belarusian State Univ. 3       C    Accepted            
+ 88)  10:56  S04   St Petersburg IFMO (TU) 3      F    Wrong answer            3
+ 89)  10:56  S34   Moscow Power Engin. Inst.      A    Time limit exceeded    16
+ 90)  10:57  B25   Novosibirsk State Tech. Un.    F    Wrong answer            4
+ 91)  10:57  S31   Belarusian State Univ. 1       C    Accepted            
+ 92)  10:57  S29   Moscow Inst. Phys. Tech. 2     A    Accepted            
+ 93)  10:58  B13   Far Eastern State Univ.        A    Wrong answer           16
+ 94)  10:58  S08   Belarusian State Univ. 2       E    Accepted            
+ 95)  10:58  S01   Moscow SU (CMC) 4              C    Accepted            
+ 96)  10:59  S10   Kostroma STU                   A    Wrong answer           15
+ 97)  10:59  S25   Belarusian SU of Transp. 1     F    Accepted            
+ 98)  10:59  S03   St Petersburg SU 2             G    Wrong answer            1
+ 99)  10:59  S44   Samara State University 1      E    Wrong answer            9
+100)  10:59  S08   Belarusian State Univ. 2       A    Accepted            
+101)  10:59  B24   Tomsk State Univ. #2           F    Accepted            
+102)  11:00  B23   Krasnoyarsk State Univ.        E    Wrong answer            9
+103)  11:00  S18   Southern Ural SU               F    Accepted            
+104)  11:00  S24   Moscow SU (CMC) 1              E    Time limit exceeded     5
+105)  11:00  S39   St Petersburg IFMO (TU) 1      C    Accepted            
+106)  11:00  S13   Yaroslavl State University     F    Wrong answer            3
+107)  11:01  S06   Ural State University 3        E    Wrong answer            4
+108)  11:01  S33   Syktyvkar State University     A    Wrong answer            9
+109)  11:01  B03   Altai State Techn. Univ. #2    A    Accepted            
+110)  11:02  B18   Omsk State Techn. Univ.        E    Wrong answer            3
+111)  11:03  S46   St Petersburg IFMO (TU) 4      F    Wrong answer            1
+112)  11:03  S39   St Petersburg IFMO (TU) 1      F    Accepted            
+113)  11:03  S41   Petrozavodsk SU 2              A    Wrong answer            9
+114)  11:03  S35   Saratov State University 1     A    Wrong answer            9
+115)  11:04  S51   Moscow SU (Mech. & Math.) 2    F    Wrong answer            4
+116)  11:04  S55   Belarusian State Univ. 3       F    Wrong answer            4
+117)  11:04  S42   Belarusian SU of Transp. 2     F    Accepted            
+118)  11:04  S50   Perm State Technical Univ.     A    Accepted            
+119)  11:04  B02   Tyumen State Oil&Gas Un. #2    F    Accepted            
+120)  11:05  S03   St Petersburg SU 2             F    Wrong answer            1
+121)  11:05  S05   Petrozavodsk SU 1              E    Wrong answer            5
+122)  11:05  B10   Tyumen State Oil&Gas Un. #1    F    Accepted            
+123)  11:05  B17   Altai State Univ. #1           C    Wrong answer            1
+124)  11:05  B01   Novosibirsk State Ped. Univ    A    Wrong answer           14
+125)  11:05  S09   SPb Electrical Engin. U        A    Wrong answer            1
+126)  11:06  S04   St Petersburg IFMO (TU) 3      F    Wrong answer            3
+127)  11:07  B21   Krasnoyarsk State TU #2        A    Runtime error          14
+128)  11:07  B15   Tomsk State Univ. #1           A    Accepted            
+129)  11:07  S27   Moscow SU (Mech. & Math.) 3    E    Accepted            
+130)  11:07  S37   St Petersburg SU 1             G    Time limit exceeded     9
+131)  11:07  B12   Khakas State Univ.             A    Wrong answer            9
+132)  11:08  S40   Ural State University 2        F    Time limit exceeded     4
+133)  11:08  S40   Ural State University 2        F    Time limit exceeded     4
+134)  11:09  B13   Far Eastern State Univ.        A    Accepted            
+135)  11:09  B09   Kemerovo State Univ.           F    Wrong answer            4
+136)  11:09  S56   Mogilev State University       F    Accepted            
+137)  11:09  S21   Ural State University 1        A    Accepted            
+138)  11:10  S47   Ivanovo State Power Univ.      E    Wrong answer            5
+139)  11:10  S43   South-Russian STU 1            F    Accepted            
+140)  11:10  S22   Volgograd State University     G    Time limit exceeded     2
+141)  11:11  S46   St Petersburg IFMO (TU) 4      F    Accepted            
+142)  11:11  B18   Omsk State Techn. Univ.        E    Wrong answer            3
+143)  11:12  B14   Tomsk Univ. of Aut.Control     A    Time limit exceeded    16
+144)  11:13  S51   Moscow SU (Mech. & Math.) 2    C    Wrong answer            1
+145)  11:13  B23   Krasnoyarsk State Univ.        F    Wrong answer            1
+146)  11:13  S50   Perm State Technical Univ.     F    Accepted            
+147)  11:14  S09   SPb Electrical Engin. U        C    Time limit exceeded     1
+148)  11:15  S21   Ural State University 1        F    Wrong answer            4
+149)  11:16  B11   Altai State Techn. Univ. #1    F    Wrong answer            3
+150)  11:16  S13   Yaroslavl State University     C    Accepted            
+151)  11:17  S48   Saratov State University 2     C    Presentation error      1
+152)  11:17  S53   Ural STU 1                     A    Wrong answer            9
+153)  11:18  B15   Tomsk State Univ. #1           C    Accepted            
+154)  11:18  S10   Kostroma STU                   A    Accepted            
+155)  11:18  S55   Belarusian State Univ. 3       F    Wrong answer            4
+156)  11:19  S49   Izhevsk State Technical U      F    Accepted            
+157)  11:19  B17   Altai State Univ. #1           C    Accepted            
+158)  11:19  B23   Krasnoyarsk State Univ.        E    Accepted            
+159)  11:20  B12   Khakas State Univ.             A    Wrong answer            9
+160)  11:21  S35   Saratov State University 1     F    Runtime error           4
+161)  11:21  S52   Georgian Technical Univ.       C    Wrong answer            1
+162)  11:21  S13   Yaroslavl State University     F    Presentation error      3
+163)  11:21  S46   St Petersburg IFMO (TU) 4      E    Wrong answer            9
+164)  11:22  S22   Volgograd State University     C    Accepted            
+165)  11:22  S29   Moscow Inst. Phys. Tech. 2     F    Accepted            
+166)  11:22  S12   Orenburg State University      F    Accepted            
+167)  11:23  S24   Moscow SU (CMC) 1              F    Accepted            
+168)  11:23  S33   Syktyvkar State University     F    Accepted            
+169)  11:24  S06   Ural State University 3        E    Accepted            
+170)  11:24  S17   St Petersburg IFMO (TU) 2      F    Wrong answer            1
+171)  11:24  S05   Petrozavodsk SU 1              F    Time limit exceeded     4
+172)  11:24  B09   Kemerovo State Univ.           F    Wrong answer            4
+173)  11:24  S22   Volgograd State University     G    Time limit exceeded     9
+174)  11:25  S03   St Petersburg SU 2             F    Wrong answer            1
+175)  11:25  S28   Rybinsk SAAT                   C    Accepted            
+176)  11:25  S35   Saratov State University 1     A    Wrong answer           12
+177)  11:25  S19   Perm State University          A    Accepted            
+178)  11:25  S51   Moscow SU (Mech. & Math.) 2    F    Accepted            
+179)  11:26  B14   Tomsk Univ. of Aut.Control     F    Wrong answer            4
+180)  11:26  S44   Samara State University 1      F    Accepted            
+181)  11:26  S18   Southern Ural SU               H    Accepted            
+182)  11:27  B07   Novosibirsk State Univ. #3     A    Runtime error           1
+183)  11:27  B23   Krasnoyarsk State Univ.        F    Wrong answer            4
+184)  11:27  B19   Altai State Techn. Univ. #3    F    Wrong answer            4
+185)  11:28  B26   Novosibirsk State Univ. #2     E    Wrong answer            9
+186)  11:29  S03   St Petersburg SU 2             G    Wrong answer            1
+187)  11:29  S51   Moscow SU (Mech. & Math.) 2    C    Wrong answer            2
+188)  11:29  S36   Magnitogorsk STU               F    Wrong answer            3
+189)  11:29  S47   Ivanovo State Power Univ.      F    Wrong answer            4
+190)  11:29  S23   South-Russian STU 2            C    Accepted            
+191)  11:29  S15   Tbilisi State University       F    Presentation error      1
+192)  11:30  S41   Petrozavodsk SU 2              A    Accepted            
+193)  11:30  S32   University of Tartu            E    Wrong answer            8
+194)  11:31  S42   Belarusian SU of Transp. 2     A    Wrong answer            1
+195)  11:31  B25   Novosibirsk State Tech. Un.    F    Time limit exceeded     4
+196)  11:31  S33   Syktyvkar State University     A    Accepted            
+197)  11:32  S14   St Petersburg SU 3             E    Wrong answer            4
+198)  11:32  S09   SPb Electrical Engin. U        C    Time limit exceeded    10
+199)  11:32  S25   Belarusian SU of Transp. 1     C    Accepted            
+200)  11:33  S04   St Petersburg IFMO (TU) 3      C    Presentation error      1
+201)  11:33  S53   Ural STU 1                     A    Accepted            
+202)  11:34  S48   Saratov State University 2     C    Presentation error      2
+203)  11:34  B11   Altai State Techn. Univ. #1    A    Accepted            
+204)  11:34  S14   St Petersburg SU 3             F    Accepted            
+205)  11:34  B05   Kirgiz-Russian Slavic Un.#2    E    Wrong answer            9
+206)  11:35  B16   Altai State Univ. #2           F    Wrong answer            1
+207)  11:35  S22   Volgograd State University     A    Runtime error           1
+208)  11:35  S35   Saratov State University 1     F    Runtime error           4
+209)  11:35  S54   Far-Eastern State Univ.        E    Wrong answer            7
+210)  11:36  B22   Omsk State Univ.               C    Presentation error      2
+211)  11:36  B07   Novosibirsk State Univ. #3     A    Runtime error           1
+212)  11:36  S40   Ural State University 2        C    Presentation error      2
+213)  11:36  S22   Volgograd State University     G    Time limit exceeded     9
+214)  11:37  S34   Moscow Power Engin. Inst.      F    Presentation error      2
+215)  11:37  S27   Moscow SU (Mech. & Math.) 3    F    Wrong answer            1
+216)  11:37  S29   Moscow Inst. Phys. Tech. 2     E    Wrong answer            2
+217)  11:38  B20   Kirgiz-Russian Slavic U. #1    F    Accepted            
+218)  11:38  B19   Altai State Techn. Univ. #3    F    Accepted            
+219)  11:39  B14   Tomsk Univ. of Aut.Control     A    Time limit exceeded    16
+220)  11:40  B12   Khakas State Univ.             A    Wrong answer            9
+221)  11:41  S05   Petrozavodsk SU 1              C    Accepted            
+222)  11:42  S17   St Petersburg IFMO (TU) 2      F    Runtime error           4
+223)  11:42  B03   Altai State Techn. Univ. #2    F    Wrong answer            1
+224)  11:42  S37   St Petersburg SU 1             E    Wrong answer            2
+225)  11:42  S20   Ural STU 2                     F    Time limit exceeded     4
+226)  11:43  B21   Krasnoyarsk State TU #2        F    Accepted            
+227)  11:43  S03   St Petersburg SU 2             E    Accepted            
+228)  11:44  S16   Chelyabinsk State Univ.        C    Presentation error      1
+229)  11:44  S46   St Petersburg IFMO (TU) 4      E    Wrong answer            9
+230)  11:44  S27   Moscow SU (Mech. & Math.) 3    F    Wrong answer            3
+231)  11:45  S30   Orel STU 2                     F    Accepted            
+232)  11:45  S35   Saratov State University 1     A    Accepted            
+233)  11:45  B11   Altai State Techn. Univ. #1    F    Runtime error           4
+234)  11:46  B26   Novosibirsk State Univ. #2     E    Time limit exceeded    11
+235)  11:46  S08   Belarusian State Univ. 2       F    Wrong answer            1
+236)  11:46  S23   South-Russian STU 2            E    Wrong answer            3
+237)  11:47  B26   Novosibirsk State Univ. #2     E    Time limit exceeded    11
+238)  11:47  S05   Petrozavodsk SU 1              F    Time limit exceeded     4
+239)  11:47  S45   Novgorod State University      F    Wrong answer            4
+240)  11:48  S12   Orenburg State University      E    Wrong answer            2
+241)  11:48  S15   Tbilisi State University       F    Accepted            
+242)  11:48  B16   Altai State Univ. #2           F    Accepted            
+243)  11:48  B21   Krasnoyarsk State TU #2        A    Time limit exceeded    16
+244)  11:49  B04   East-Siberian State TU         A    Accepted            
+245)  11:49  S53   Ural STU 1                     F    Time limit exceeded     4
+246)  11:49  S03   St Petersburg SU 2             F    Accepted            
+247)  11:49  B09   Kemerovo State Univ.           C    Accepted            
+248)  11:49  S49   Izhevsk State Technical U      C    Accepted            
+249)  11:49  S20   Ural STU 2                     A    Wrong answer           15
+250)  11:50  S42   Belarusian SU of Transp. 2     C    Accepted            
+251)  11:50  S38   Ufa SU of Aviation Tech.       C    Accepted            
+252)  11:50  B07   Novosibirsk State Univ. #3     A    Time limit exceeded    16
+253)  11:51  S34   Moscow Power Engin. Inst.      A    Wrong answer            2
+254)  11:51  S40   Ural State University 2        F    Time limit exceeded     4
+255)  11:52  S55   Belarusian State Univ. 3       H    Wrong answer            2
+256)  11:52  S24   Moscow SU (CMC) 1              C    Accepted            
+257)  11:52  S22   Volgograd State University     F    Accepted            
+258)  11:52  S44   Samara State University 1      E    Wrong answer            1
+259)  11:53  S51   Moscow SU (Mech. & Math.) 2    C    Accepted            
+260)  11:53  S26   Grodno State University        A    Wrong answer            3
+261)  11:54  S13   Yaroslavl State University     F    Wrong answer            3
+262)  11:54  S32   University of Tartu            C    Wrong answer            1
+263)  11:54  S22   Volgograd State University     A    Wrong answer           11
+264)  11:54  S29   Moscow Inst. Phys. Tech. 2     C    Accepted            
+265)  11:54  S02   Moscow Inst. Phys. Tech. 1     F    Wrong answer            3
+266)  11:55  S01   Moscow SU (CMC) 4              E    Accepted            
+267)  11:55  S04   St Petersburg IFMO (TU) 3      F    Wrong answer            3
+268)  11:55  B25   Novosibirsk State Tech. Un.    F    Time limit exceeded     4
+269)  11:56  S04   St Petersburg IFMO (TU) 3      C    Presentation error      1
+270)  11:56  S14   St Petersburg SU 3             E    Accepted            
+271)  11:56  S54   Far-Eastern State Univ.        E    Wrong answer            7
+272)  11:56  S07   Samara State University 2      E    Wrong answer            3
+273)  11:57  S03   St Petersburg SU 2             G    Time limit exceeded     9
+274)  11:58  B27   Siberian State Industr. Un.    F    Time limit exceeded     4
+275)  11:58  B22   Omsk State Univ.               C    Time limit exceeded    16
+276)  11:58  S18   Southern Ural SU               G    Time limit exceeded    10
+277)  11:58  S25   Belarusian SU of Transp. 1     E    Wrong answer            3
+278)  11:59  S42   Belarusian SU of Transp. 2     A    Wrong answer            8
+279)  11:59  S47   Ivanovo State Power Univ.      F    Accepted            
+280)  11:59  B04   East-Siberian State TU         F    Wrong answer            1
+281)  11:59  B23   Krasnoyarsk State Univ.        F    Accepted            
+282)  11:59  B26   Novosibirsk State Univ. #2     A    Wrong answer            4
+283)  12:00  S08   Belarusian State Univ. 2       C    Presentation error      1
+284)  12:00  S35   Saratov State University 1     F    Accepted            
+285)  12:00  B18   Omsk State Techn. Univ.        F    Time limit exceeded     4
+286)  12:00  B28   Novokuznetsk Dep. of Kem.SU    F    Presentation error      4
+287)  12:00  B05   Kirgiz-Russian Slavic Un.#2    F    Wrong answer            4
+288)  12:01  S46   St Petersburg IFMO (TU) 4      E    Wrong answer            9
+289)  12:01  B04   East-Siberian State TU         F    Accepted            
+290)  12:03  S14   St Petersburg SU 3             C    Wrong answer            1
+291)  12:03  B16   Altai State Univ. #2           E    Wrong answer            3
+292)  12:03  S38   Ufa SU of Aviation Tech.       A    Runtime error          12
+293)  12:03  S52   Georgian Technical Univ.       C    Wrong answer            1
+294)  12:03  S09   SPb Electrical Engin. U        A    Wrong answer            1
+295)  12:05  S15   Tbilisi State University       C    Accepted            
+296)  12:05  S16   Chelyabinsk State Univ.        C    Presentation error      1
+297)  12:05  S44   Samara State University 1      C    Accepted            
+298)  12:05  B19   Altai State Techn. Univ. #3    A    Accepted            
+299)  12:06  B20   Kirgiz-Russian Slavic U. #1    C    Wrong answer            1
+300)  12:06  S17   St Petersburg IFMO (TU) 2      D    Accepted            
+301)  12:07  S08   Belarusian State Univ. 2       F    Wrong answer            1
+302)  12:07  S43   South-Russian STU 1            G    Wrong answer            1
+303)  12:09  B07   Novosibirsk State Univ. #3     C    Accepted            
+304)  12:09  S50   Perm State Technical Univ.     D    Time limit exceeded    11
+305)  12:09  S34   Moscow Power Engin. Inst.      F    Wrong answer            1
+306)  12:09  B14   Tomsk Univ. of Aut.Control     F    Wrong answer            4
+307)  12:10  S19   Perm State University          F    Wrong answer            1
+308)  12:10  B11   Altai State Techn. Univ. #1    C    Accepted            
+309)  12:10  B09   Kemerovo State Univ.           F    Wrong answer            4
+310)  12:11  S10   Kostroma STU                   E    Wrong answer            3
+311)  12:11  B03   Altai State Techn. Univ. #2    F    Wrong answer            4
+312)  12:12  S11   Orel STU 1                     C    Presentation error      1
+313)  12:13  B15   Tomsk State Univ. #1           E    Wrong answer            7
+314)  12:13  B12   Khakas State Univ.             F    Wrong answer            1
+315)  12:13  S09   SPb Electrical Engin. U        E    Wrong answer            1
+316)  12:13  B16   Altai State Univ. #2           F    Accepted            
+317)  12:13  S22   Volgograd State University     A    Wrong answer           11
+318)  12:14  S03   St Petersburg SU 2             C    Accepted            
+319)  12:14  S36   Magnitogorsk STU               C    Wrong answer            2
+320)  12:14  S40   Ural State University 2        C    Accepted            
+321)  12:17  S21   Ural State University 1        D    Time limit exceeded    11
+322)  12:17  S38   Ufa SU of Aviation Tech.       E    Wrong answer            6
+323)  12:17  B08   Novosibirsk State Univ. #1     E    Wrong answer            8
+324)  12:17  S13   Yaroslavl State University     E    Wrong answer            3
+325)  12:17  S05   Petrozavodsk SU 1              E    Wrong answer            9
+326)  12:17  S26   Grodno State University        A    Wrong answer            1
+327)  12:18  S28   Rybinsk SAAT                   F    Accepted            
+328)  12:18  S44   Samara State University 1      E    Wrong answer            9
+329)  12:18  S17   St Petersburg IFMO (TU) 2      F    Time limit exceeded     4
+330)  12:19  S07   Samara State University 2      C    Presentation error      5
+331)  12:19  S41   Petrozavodsk SU 2              C    Presentation error      1
+332)  12:20  S39   St Petersburg IFMO (TU) 1      D    Accepted            
+333)  12:21  S37   St Petersburg SU 1             H    Accepted            
+334)  12:21  S50   Perm State Technical Univ.     C    Presentation error      1
+335)  12:21  S04   St Petersburg IFMO (TU) 3      C    Presentation error      1
+336)  12:21  S45   Novgorod State University      F    Wrong answer            5
+337)  12:22  S08   Belarusian State Univ. 2       C    Wrong answer            1
+338)  12:22  S40   Ural State University 2        F    Wrong answer            4
+339)  12:23  B05   Kirgiz-Russian Slavic Un.#2    E    Wrong answer            1
+340)  12:23  S47   Ivanovo State Power Univ.      E    Wrong answer            5
+341)  12:24  S04   St Petersburg IFMO (TU) 3      C    Accepted            
+342)  12:24  S55   Belarusian State Univ. 3       H    Accepted            
+343)  12:25  S50   Perm State Technical Univ.     D    Time limit exceeded    11
+344)  12:25  S29   Moscow Inst. Phys. Tech. 2     E    Accepted            
+345)  12:25  S02   Moscow Inst. Phys. Tech. 1     G    Time limit exceeded     9
+346)  12:26  S08   Belarusian State Univ. 2       F    Wrong answer            3
+347)  12:26  S32   University of Tartu            F    Time limit exceeded     4
+348)  12:26  S05   Petrozavodsk SU 1              F    Wrong answer            4
+349)  12:26  S22   Volgograd State University     A    Wrong answer           16
+350)  12:27  S46   St Petersburg IFMO (TU) 4      E    Wrong answer            9
+351)  12:27  S12   Orenburg State University      E    Wrong answer            2
+352)  12:27  S26   Grodno State University        A    Wrong answer            3
+353)  12:27  S07   Samara State University 2      E    Wrong answer            3
+354)  12:27  S19   Perm State University          F    Wrong answer            1
+355)  12:28  S25   Belarusian SU of Transp. 1     E    Wrong answer            5
+356)  12:28  S37   St Petersburg SU 1             E    Accepted            
+357)  12:28  B16   Altai State Univ. #2           E    Wrong answer            3
+358)  12:28  S11   Orel STU 1                     C    Presentation error      1
+359)  12:28  S36   Magnitogorsk STU               C    Accepted            
+360)  12:29  B25   Novosibirsk State Tech. Un.    A    Time limit exceeded    12
+361)  12:29  S31   Belarusian State Univ. 1       E    Accepted            
+362)  12:30  S09   SPb Electrical Engin. U        E    Time limit exceeded     1
+363)  12:30  B13   Far Eastern State Univ.        G    Time limit exceeded    10
+364)  12:30  S38   Ufa SU of Aviation Tech.       A    Accepted            
+365)  12:30  S34   Moscow Power Engin. Inst.      F    Presentation error      2
+366)  12:31  S25   Belarusian SU of Transp. 1     E    Wrong answer            5
+367)  12:31  S53   Ural STU 1                     F    Accepted            
+368)  12:31  B22   Omsk State Univ.               A    Wrong answer            8
+369)  12:31  S32   University of Tartu            C    Accepted            
+370)  12:33  B22   Omsk State Univ.               C    Time limit exceeded    16
+371)  12:33  S07   Samara State University 2      F    Accepted            
+372)  12:34  S01   Moscow SU (CMC) 4              H    Presentation error      8
+373)  12:35  S56   Mogilev State University       E    Wrong answer            6
+374)  12:35  S16   Chelyabinsk State Univ.        A    Accepted            
+375)  12:36  S09   SPb Electrical Engin. U        C    Accepted            
+376)  12:37  B18   Omsk State Techn. Univ.        A    Time limit exceeded    16
+377)  12:37  B24   Tomsk State Univ. #2           E    Accepted            
+378)  12:37  S13   Yaroslavl State University     F    Wrong answer            3
+379)  12:38  B03   Altai State Techn. Univ. #2    C    Wrong answer            1
+380)  12:38  S09   SPb Electrical Engin. U        A    Wrong answer            1
+381)  12:39  S05   Petrozavodsk SU 1              E    Presentation error      1
+382)  12:39  B10   Tyumen State Oil&Gas Un. #1    E    Wrong answer            1
+383)  12:39  S18   Southern Ural SU               G    Time limit exceeded    10
+384)  12:39  S23   South-Russian STU 2            E    Accepted            
+385)  12:40  S38   Ufa SU of Aviation Tech.       E    Wrong answer            8
+386)  12:40  S24   Moscow SU (CMC) 1              E    Wrong answer            6
+387)  12:40  S41   Petrozavodsk SU 2              C    Accepted            
+388)  12:41  S04   St Petersburg IFMO (TU) 3      F    Wrong answer            3
+389)  12:41  B11   Altai State Techn. Univ. #1    F    Runtime error           4
+390)  12:41  S02   Moscow Inst. Phys. Tech. 1     F    Accepted            
+391)  12:41  S36   Magnitogorsk STU               A    Wrong answer            1
+392)  12:42  S42   Belarusian SU of Transp. 2     A    Accepted            
+393)  12:42  S08   Belarusian State Univ. 2       F    Runtime error           4
+394)  12:42  S27   Moscow SU (Mech. & Math.) 3    F    Wrong answer            5
+395)  12:42  B27   Siberian State Industr. Un.    C    Presentation error      2
+396)  12:43  S26   Grodno State University        F    Time limit exceeded     4
+397)  12:43  B01   Novosibirsk State Ped. Univ    E    Wrong answer            2
+398)  12:44  B07   Novosibirsk State Univ. #3     F    Wrong answer            3
+399)  12:44  S32   University of Tartu            F    Accepted            
+400)  12:45  S13   Yaroslavl State University     F    Accepted            
+401)  12:45  S17   St Petersburg IFMO (TU) 2      F    Time limit exceeded     4
+402)  12:45  S07   Samara State University 2      C    Presentation error      2
+403)  12:46  B22   Omsk State Univ.               F    Presentation error      3
+404)  12:46  S19   Perm State University          F    Presentation error      3
+405)  12:47  B26   Novosibirsk State Univ. #2     A    Accepted            
+406)  12:47  S10   Kostroma STU                   E    Wrong answer            4
+407)  12:47  S50   Perm State Technical Univ.     C    Presentation error      1
+408)  12:47  S43   South-Russian STU 1            C    Presentation error      1
+409)  12:48  S38   Ufa SU of Aviation Tech.       F    Runtime error           4
+410)  12:48  S06   Ural State University 3        G    Time limit exceeded     9
+411)  12:49  S12   Orenburg State University      E    Accepted            
+412)  12:50  S34   Moscow Power Engin. Inst.      C    Accepted            
+413)  12:51  S22   Volgograd State University     E    Wrong answer            8
+414)  12:52  S16   Chelyabinsk State Univ.        C    Wrong answer            1
+415)  12:52  S26   Grodno State University        A    Wrong answer            3
+416)  12:52  S25   Belarusian SU of Transp. 1     E    Wrong answer            5
+417)  12:52  S08   Belarusian State Univ. 2       C    Accepted            
+418)  12:52  B12   Khakas State Univ.             F    Runtime error           4
+419)  12:53  S22   Volgograd State University     A    Wrong answer           16
+420)  12:54  S39   St Petersburg IFMO (TU) 1      E    Wrong answer            2
+421)  12:55  S46   St Petersburg IFMO (TU) 4      E    Wrong answer            8
+422)  12:55  S07   Samara State University 2      A    Wrong answer            5
+423)  12:56  S01   Moscow SU (CMC) 4              H    Wrong answer            8
+424)  12:56  S20   Ural STU 2                     F    Accepted            
+425)  12:56  B20   Kirgiz-Russian Slavic U. #1    C    Presentation error      2
+426)  12:57  S09   SPb Electrical Engin. U        A    Wrong answer            1
+427)  12:57  S32   University of Tartu            E    Wrong answer            8
+428)  12:57  S24   Moscow SU (CMC) 1              E    Wrong answer            7
+429)  12:57  B05   Kirgiz-Russian Slavic Un.#2    F    Accepted            
+430)  12:58  B27   Siberian State Industr. Un.    F    Time limit exceeded     4
+431)  12:58  S33   Syktyvkar State University     C    Accepted            
+432)  12:58  S04   St Petersburg IFMO (TU) 3      G    Accepted            
+433)  12:58  B18   Omsk State Techn. Univ.        E    Wrong answer            8
+434)  12:59  B06   Krasnoyarsk State TU #1        G    Wrong answer            9
+435)  13:00  S51   Moscow SU (Mech. & Math.) 2    E    Wrong answer            8
+436)  13:00  S38   Ufa SU of Aviation Tech.       E    Accepted            
+437)  13:01  S43   South-Russian STU 1            G    Wrong answer            1
+438)  13:02  B05   Kirgiz-Russian Slavic Un.#2    C    Accepted            
+439)  13:02  S24   Moscow SU (CMC) 1              H    Accepted            
+440)  13:02  S21   Ural State University 1        G    Wrong answer            9
+441)  13:03  S08   Belarusian State Univ. 2       F    Wrong answer            4
+442)  13:03  B26   Novosibirsk State Univ. #2     C    Presentation error      9
+443)  13:03  B13   Far Eastern State Univ.        G    Time limit exceeded    10
+444)  13:03  S27   Moscow SU (Mech. & Math.) 3    F    Accepted            
+445)  13:03  S31   Belarusian State Univ. 1       H    Accepted            
+446)  13:03  S05   Petrozavodsk SU 1              E    Wrong answer            9
+447)  13:03  S17   St Petersburg IFMO (TU) 2      C    Accepted            
+448)  13:03  S03   St Petersburg SU 2             G    Wrong answer            9
+449)  13:04  S06   Ural State University 3        D    Time limit exceeded    11
+450)  13:06  S40   Ural State University 2        F    Time limit exceeded     4
+451)  13:06  B02   Tyumen State Oil&Gas Un. #2    C    Presentation error      1
+452)  13:07  B10   Tyumen State Oil&Gas Un. #1    A    Accepted            
+453)  13:07  B24   Tomsk State Univ. #2           C    Accepted            
+454)  13:07  S02   Moscow Inst. Phys. Tech. 1     C    Accepted            
+455)  13:07  B15   Tomsk State Univ. #1           E    Wrong answer            7
+456)  13:07  S14   St Petersburg SU 3             C    Accepted            
+457)  13:08  S26   Grodno State University        F    Wrong answer            4
+458)  13:08  S20   Ural STU 2                     A    Accepted            
+459)  13:08  S06   Ural State University 3        G    Time limit exceeded     9
+460)  13:08  S45   Novgorod State University      C    Accepted            
+461)  13:09  S48   Saratov State University 2     D    Wrong answer           11
+462)  13:10  S37   St Petersburg SU 1             G    Time limit exceeded     9
+463)  13:11  S17   St Petersburg IFMO (TU) 2      F    Time limit exceeded     4
+464)  13:12  S05   Petrozavodsk SU 1              F    Wrong answer            4
+465)  13:12  S30   Orel STU 2                     D    Time limit exceeded    11
+466)  13:13  B11   Altai State Techn. Univ. #1    E    Wrong answer            9
+467)  13:15  B25   Novosibirsk State Tech. Un.    A    Time limit exceeded    12
+468)  13:15  S50   Perm State Technical Univ.     C    Accepted            
+469)  13:15  B10   Tyumen State Oil&Gas Un. #1    E    Wrong answer            2
+470)  13:15  B03   Altai State Techn. Univ. #2    C    Accepted            
+471)  13:15  B18   Omsk State Techn. Univ.        F    Time limit exceeded     4
+472)  13:15  S08   Belarusian State Univ. 2       F    Wrong answer            5
+473)  13:15  B04   East-Siberian State TU         E    Accepted            
+474)  13:16  S07   Samara State University 2      C    Presentation error      2
+475)  13:16  S10   Kostroma STU                   E    Wrong answer           14
+476)  13:16  S39   St Petersburg IFMO (TU) 1      E    Wrong answer           11
+477)  13:16  S04   St Petersburg IFMO (TU) 3      F    Accepted            
+478)  13:16  B12   Khakas State Univ.             C    Presentation error      1
+479)  13:17  S32   University of Tartu            E    Wrong answer            9
+480)  13:17  S55   Belarusian State Univ. 3       F    Accepted            
+481)  13:18  B27   Siberian State Industr. Un.    A    Wrong answer            9
+482)  13:18  S21   Ural State University 1        G    Time limit exceeded    12
+483)  13:19  S37   St Petersburg SU 1             G    Time limit exceeded     9
+484)  13:19  S24   Moscow SU (CMC) 1              E    Accepted            
+485)  13:19  S48   Saratov State University 2     F    Accepted            
+486)  13:20  B11   Altai State Techn. Univ. #1    F    Runtime error           4
+487)  13:20  S09   SPb Electrical Engin. U        G    Runtime error           1
+488)  13:20  B05   Kirgiz-Russian Slavic Un.#2    F    Accepted            
+489)  13:20  S03   St Petersburg SU 2             G    Wrong answer            9
+490)  13:20  S25   Belarusian SU of Transp. 1     H    Time limit exceeded    10
+491)  13:21  S38   Ufa SU of Aviation Tech.       F    Wrong answer            5
+492)  13:22  S12   Orenburg State University      H    Wrong answer            9
+493)  13:23  S21   Ural State University 1        D    Accepted            
+494)  13:24  S48   Saratov State University 2     E    Wrong answer            8
+495)  13:24  S17   St Petersburg IFMO (TU) 2      F    Time limit exceeded     4
+496)  13:24  B13   Far Eastern State Univ.        E    Wrong answer            2
+497)  13:25  S15   Tbilisi State University       H    Wrong answer            8
+498)  13:25  B12   Khakas State Univ.             A    Wrong answer            4
+499)  13:26  S52   Georgian Technical Univ.       A    Wrong answer            4
+500)  13:26  S05   Petrozavodsk SU 1              A    Wrong answer            9
+501)  13:26  S11   Orel STU 1                     E    Wrong answer            2
+502)  13:27  S09   SPb Electrical Engin. U        E    Wrong answer            1
+503)  13:27  S47   Ivanovo State Power Univ.      A    Wrong answer           12
+504)  13:27  B02   Tyumen State Oil&Gas Un. #2    C    Accepted            
+505)  13:27  S36   Magnitogorsk STU               F    Accepted            
+506)  13:28  S22   Volgograd State University     A    Wrong answer           16
+507)  13:28  B19   Altai State Techn. Univ. #3    D    Wrong answer           18
+508)  13:28  B11   Altai State Techn. Univ. #1    E    Accepted            
+509)  13:28  S50   Perm State Technical Univ.     E    Runtime error           6
+510)  13:28  S26   Grodno State University        F    Wrong answer            4
+511)  13:29  S43   South-Russian STU 1            G    Runtime error           9
+512)  13:29  S13   Yaroslavl State University     E    Presentation error      1
+513)  13:29  S09   SPb Electrical Engin. U        G    Time limit exceeded     9
+514)  13:29  S29   Moscow Inst. Phys. Tech. 2     H    Wrong answer           12
+515)  13:31  S25   Belarusian SU of Transp. 1     H    Time limit exceeded    10
+516)  13:31  S55   Belarusian State Univ. 3       G    Time limit exceeded    12
+517)  13:31  S32   University of Tartu            E    Wrong answer            2
+518)  13:32  B15   Tomsk State Univ. #1           E    Accepted            
+519)  13:32  S21   Ural State University 1        F    Accepted            
+520)  13:32  B13   Far Eastern State Univ.        G    Wrong answer            9
+521)  13:32  S09   SPb Electrical Engin. U        E    Wrong answer            1
+522)  13:33  S41   Petrozavodsk SU 2              E    Accepted            
+523)  13:33  S09   SPb Electrical Engin. U        A    Wrong answer            1
+524)  13:34  S11   Orel STU 1                     C    Wrong answer            1
+525)  13:34  S47   Ivanovo State Power Univ.      A    Presentation error     12
+526)  13:35  S04   St Petersburg IFMO (TU) 3      E    Wrong answer            9
+527)  13:35  S40   Ural State University 2        H    Accepted            
+528)  13:36  S48   Saratov State University 2     E    Wrong answer            8
+529)  13:36  S05   Petrozavodsk SU 1              A    Wrong answer            9
+530)  13:36  S15   Tbilisi State University       E    Wrong answer            6
+531)  13:37  S16   Chelyabinsk State Univ.        F    Accepted            
+532)  13:38  S43   South-Russian STU 1            G    Wrong answer            9
+533)  13:38  S26   Grodno State University        F    Wrong answer            4
+534)  13:38  S40   Ural State University 2        F    Time limit exceeded     4
+535)  13:38  S48   Saratov State University 2     C    Accepted            
+536)  13:38  S27   Moscow SU (Mech. & Math.) 3    D    Presentation error      9
+537)  13:39  S14   St Petersburg SU 3             D    Accepted            
+538)  13:39  S22   Volgograd State University     A    Wrong answer           16
+539)  13:41  S13   Yaroslavl State University     E    Time limit exceeded    11
+540)  13:41  S51   Moscow SU (Mech. & Math.) 2    G    Accepted            
+541)  13:41  S08   Belarusian State Univ. 2       F    Time limit exceeded     4
+542)  13:41  S21   Ural State University 1        G    Accepted            
+543)  13:41  S12   Orenburg State University      H    Accepted            
+544)  13:42  S39   St Petersburg IFMO (TU) 1      E    Wrong answer           11
+545)  13:42  S48   Saratov State University 2     E    Wrong answer            8
+546)  13:42  B18   Omsk State Techn. Univ.        F    Time limit exceeded     4
+547)  13:42  B18   Omsk State Techn. Univ.        A    Time limit exceeded    16
+548)  13:42  S11   Orel STU 1                     E    Accepted            
+549)  13:43  B07   Novosibirsk State Univ. #3     A    Time limit exceeded    16
+550)  13:43  S29   Moscow Inst. Phys. Tech. 2     H    Wrong answer           12
+551)  13:43  B10   Tyumen State Oil&Gas Un. #1    E    Wrong answer            9
+552)  13:43  S16   Chelyabinsk State Univ.        C    Wrong answer            1
+553)  13:44  S22   Volgograd State University     E    Wrong answer            2
+554)  13:44  S53   Ural STU 1                     C    Accepted            
+555)  13:45  S35   Saratov State University 1     G    Wrong answer            9
+556)  13:46  S15   Tbilisi State University       H    Wrong answer            8
+557)  13:46  S05   Petrozavodsk SU 1              E    Accepted            
+558)  13:47  S32   University of Tartu            E    Runtime error          11
+559)  13:47  S06   Ural State University 3        G    Time limit exceeded     9
+560)  13:47  B22   Omsk State Univ.               A    Accepted            
+561)  13:47  S08   Belarusian State Univ. 2       F    Wrong answer            5
+562)  13:47  B23   Krasnoyarsk State Univ.        D    Presentation error      1
+563)  13:47  B27   Siberian State Industr. Un.    C    Presentation error      2
+564)  13:47  S15   Tbilisi State University       E    Wrong answer           14
+565)  13:48  S43   South-Russian STU 1            G    Wrong answer            9
+566)  13:48  S19   Perm State University          E    Wrong answer            8
+567)  13:48  S18   Southern Ural SU               E    Wrong answer            2
+568)  13:49  B26   Novosibirsk State Univ. #2     E    Time limit exceeded    11
+569)  13:49  S30   Orel STU 2                     C    Accepted            
+570)  13:49  B01   Novosibirsk State Ped. Univ    A    Presentation error     13
+571)  13:50  B07   Novosibirsk State Univ. #3     F    Wrong answer            3
+572)  13:50  S22   Volgograd State University     A    Wrong answer           16
+573)  13:50  S46   St Petersburg IFMO (TU) 4      E    Wrong answer            2
+574)  13:50  B16   Altai State Univ. #2           C    Presentation error      1
+575)  13:51  B25   Novosibirsk State Tech. Un.    C    Accepted            
+576)  13:51  B21   Krasnoyarsk State TU #2        E    Wrong answer            9
+577)  13:51  S48   Saratov State University 2     D    Accepted            
+578)  13:51  S05   Petrozavodsk SU 1              A    Wrong answer           11
+579)  13:51  B28   Novokuznetsk Dep. of Kem.SU    A    Wrong answer            4
+580)  13:51  S25   Belarusian SU of Transp. 1     E    Wrong answer            2
+581)  13:53  S07   Samara State University 2      C    Accepted            
+582)  13:53  S35   Saratov State University 1     H    Accepted            
+583)  13:54  B12   Khakas State Univ.             C    Presentation error      9
+584)  13:54  S06   Ural State University 3        D    Accepted            
+585)  13:54  B28   Novokuznetsk Dep. of Kem.SU    F    Wrong answer            4
+586)  13:55  S39   St Petersburg IFMO (TU) 1      H    Wrong answer           12
+587)  13:55  S47   Ivanovo State Power Univ.      A    Accepted            
+588)  13:55  S22   Volgograd State University     E    Accepted            
+589)  13:55  B11   Altai State Techn. Univ. #1    G    Time limit exceeded     9
+590)  13:55  S20   Ural STU 2                     C    Presentation error      1
+591)  13:55  S07   Samara State University 2      A    Wrong answer            4
+592)  13:56  S19   Perm State University          F    Presentation error      3
+593)  13:56  S29   Moscow Inst. Phys. Tech. 2     H    Wrong answer           12
+594)  13:56  S40   Ural State University 2        F    Time limit exceeded     4
+595)  13:56  S55   Belarusian State Univ. 3       G    Accepted            
+596)  13:57  B26   Novosibirsk State Univ. #2     C    Accepted            
+597)  13:57  S50   Perm State Technical Univ.     E    Time limit exceeded     6
+598)  13:58  B21   Krasnoyarsk State TU #2        A    Wrong answer            8
+599)  13:58  S45   Novgorod State University      F    Accepted            
+600)  13:58  B13   Far Eastern State Univ.        H    Wrong answer            8
+601)  14:00  S56   Mogilev State University       C    Accepted            
+602)  14:00  S05   Petrozavodsk SU 1              A    Accepted            
+603)  14:00  S01   Moscow SU (CMC) 4              H    Wrong answer           12
+604)  14:01  S20   Ural STU 2                     C    Wrong answer            1
+605)  14:02  B14   Tomsk Univ. of Aut.Control     C    Accepted            
+606)  14:02  B06   Krasnoyarsk State TU #1        C    Runtime error           1
+607)  14:02  S17   St Petersburg IFMO (TU) 2      F    Wrong answer            1
+608)  14:02  S16   Chelyabinsk State Univ.        E    Accepted            
+609)  14:02  S36   Magnitogorsk STU               A    Wrong answer            7
+610)  14:03  S19   Perm State University          E    Wrong answer            8
+611)  14:03  S40   Ural State University 2        F    Accepted            
+612)  14:04  S04   St Petersburg IFMO (TU) 3      E    Wrong answer            7
+613)  14:04  S39   St Petersburg IFMO (TU) 1      E    Wrong answer           11
+614)  14:04  S44   Samara State University 1      D    Time limit exceeded    11
+615)  14:05  B27   Siberian State Industr. Un.    A    Wrong answer            9
+616)  14:05  S31   Belarusian State Univ. 1       D    Accepted            
+617)  14:05  S05   Petrozavodsk SU 1              F    Accepted            
+618)  14:05  S35   Saratov State University 1     G    Time limit exceeded    10
+619)  14:06  B08   Novosibirsk State Univ. #1     D    Accepted            
+620)  14:06  S25   Belarusian SU of Transp. 1     E    Wrong answer            2
+621)  14:06  S46   St Petersburg IFMO (TU) 4      D    Wrong answer           17
+622)  14:06  B23   Krasnoyarsk State Univ.        D    Time limit exceeded    11
+623)  14:07  S43   South-Russian STU 1            G    Wrong answer            9
+624)  14:08  S52   Georgian Technical Univ.       F    Accepted            
+625)  14:08  S48   Saratov State University 2     E    Wrong answer            8
+626)  14:08  S20   Ural STU 2                     C    Wrong answer            1
+627)  14:08  B24   Tomsk State Univ. #2           G    Wrong answer            1
+628)  14:09  B12   Khakas State Univ.             F    Runtime error           4
+629)  14:09  B16   Altai State Univ. #2           C    Accepted            
+630)  14:09  S37   St Petersburg SU 1             D    Accepted            
+631)  14:10  B20   Kirgiz-Russian Slavic U. #1    E    Wrong answer            5
+632)  14:11  B14   Tomsk Univ. of Aut.Control     A    Accepted            
+633)  14:11  B09   Kemerovo State Univ.           F    Accepted            
+634)  14:11  B06   Krasnoyarsk State TU #1        F    Accepted            
+635)  14:12  S36   Magnitogorsk STU               A    Wrong answer            7
+636)  14:12  S46   St Petersburg IFMO (TU) 4      E    Wrong answer            4
+637)  14:12  S54   Far-Eastern State Univ.        E    Wrong answer            8
+638)  14:12  S50   Perm State Technical Univ.     G    Accepted            
+639)  14:13  S54   Far-Eastern State Univ.        E    Wrong answer            8
+640)  14:14  S30   Orel STU 2                     D    Wrong answer            6
+641)  14:14  B19   Altai State Techn. Univ. #3    C    Accepted            
+642)  14:14  S27   Moscow SU (Mech. & Math.) 3    G    Time limit exceeded    19
+643)  14:14  S28   Rybinsk SAAT                   A    Accepted            
+644)  14:15  S24   Moscow SU (CMC) 1              G    Wrong answer            9
+645)  14:15  B15   Tomsk State Univ. #1           B    Wrong answer           10
+646)  14:15  B13   Far Eastern State Univ.        G    Time limit exceeded     9
+647)  14:15  S52   Georgian Technical Univ.       A    Wrong answer           11
+648)  14:15  S30   Orel STU 2                     D    Time limit exceeded    11
+649)  14:15  B06   Krasnoyarsk State TU #1        G    Wrong answer            9
+650)  14:16  B05   Kirgiz-Russian Slavic Un.#2    E    Time limit exceeded    11
+651)  14:16  B06   Krasnoyarsk State TU #1        C    Wrong answer            1
+652)  14:16  B22   Omsk State Univ.               F    Time limit exceeded     4
+653)  14:17  S25   Belarusian SU of Transp. 1     H    Wrong answer           10
+654)  14:17  S54   Far-Eastern State Univ.        C    Presentation error      1
+655)  14:17  S15   Tbilisi State University       H    Wrong answer            8
+656)  14:19  S27   Moscow SU (Mech. & Math.) 3    D    Wrong answer            9
+657)  14:19  S09   SPb Electrical Engin. U        D    Accepted            
+658)  14:19  B21   Krasnoyarsk State TU #2        E    Wrong answer            8
+659)  14:19  S43   South-Russian STU 1            C    Wrong answer            5
+660)  14:19  S37   St Petersburg SU 1             G    Time limit exceeded     9
+661)  14:19  S12   Orenburg State University      D    Accepted            
+662)  14:20  S07   Samara State University 2      E    Accepted            
+663)  14:20  S54   Far-Eastern State Univ.        C    Presentation error      1
+664)  14:20  B28   Novokuznetsk Dep. of Kem.SU    A    Time limit exceeded    16
+665)  14:20  S46   St Petersburg IFMO (TU) 4      E    Wrong answer            4
+666)  14:20  S15   Tbilisi State University       E    Wrong answer           14
+667)  14:20  S28   Rybinsk SAAT                   D    Wrong answer            2
+668)  14:20  S22   Volgograd State University     A    Accepted            
+669)  14:20  S17   St Petersburg IFMO (TU) 2      F    Time limit exceeded     4
+670)  14:21  S24   Moscow SU (CMC) 1              G    Wrong answer            9
+671)  14:21  S06   Ural State University 3        C    Presentation error      9
+672)  14:21  S16   Chelyabinsk State Univ.        C    Accepted            
+673)  14:23  S44   Samara State University 1      D    Time limit exceeded    11
+674)  14:23  B25   Novosibirsk State Tech. Un.    F    Wrong answer            4
+675)  14:23  S18   Southern Ural SU               E    Wrong answer            9
+676)  14:23  S39   St Petersburg IFMO (TU) 1      H    Time limit exceeded    10
+677)  14:24  S48   Saratov State University 2     H    Wrong answer            8
+678)  14:24  B24   Tomsk State Univ. #2           G    Wrong answer            1
+679)  14:24  B04   East-Siberian State TU         C    Presentation error      2
+680)  14:25  S51   Moscow SU (Mech. & Math.) 2    E    Presentation error      1
+681)  14:25  S08   Belarusian State Univ. 2       F    Wrong answer            5
+682)  14:25  S01   Moscow SU (CMC) 4              D    Accepted            
+683)  14:25  B15   Tomsk State Univ. #1           B    Wrong answer           10
+684)  14:25  B13   Far Eastern State Univ.        E    Accepted            
+685)  14:26  S50   Perm State Technical Univ.     E    Time limit exceeded    11
+686)  14:26  S38   Ufa SU of Aviation Tech.       H    Time limit exceeded     7
+687)  14:27  S54   Far-Eastern State Univ.        C    Presentation error      1
+688)  14:27  S13   Yaroslavl State University     E    Wrong answer            8
+689)  14:28  S17   St Petersburg IFMO (TU) 2      F    Wrong answer            4
+690)  14:28  B19   Altai State Techn. Univ. #3    D    Wrong answer           18
+691)  14:28  B05   Kirgiz-Russian Slavic Un.#2    E    Time limit exceeded    13
+692)  14:28  S25   Belarusian SU of Transp. 1     H    Wrong answer           12
+693)  14:28  S34   Moscow Power Engin. Inst.      A    Runtime error          14
+694)  14:28  S38   Ufa SU of Aviation Tech.       D    Wrong answer            9
+695)  14:28  S26   Grodno State University        F    Time limit exceeded     4
+696)  14:29  B26   Novosibirsk State Univ. #2     F    Wrong answer            4
+697)  14:29  B06   Krasnoyarsk State TU #1        A    Presentation error      1
+698)  14:30  S11   Orel STU 1                     C    Accepted            
+699)  14:30  S18   Southern Ural SU               D    Wrong answer           11
+700)  14:31  S49   Izhevsk State Technical U      A    Wrong answer            8
+701)  14:31  S46   St Petersburg IFMO (TU) 4      C    Accepted            
+702)  14:31  B20   Kirgiz-Russian Slavic U. #1    E    Time limit exceeded    11
+703)  14:31  S43   South-Russian STU 1            G    Wrong answer           12
+704)  14:31  B27   Siberian State Industr. Un.    F    Wrong answer            1
+705)  14:32  S08   Belarusian State Univ. 2       F    Wrong answer            5
+706)  14:32  B27   Siberian State Industr. Un.    A    Wrong answer            9
+707)  14:32  S17   St Petersburg IFMO (TU) 2      F    Wrong answer            5
+708)  14:32  B22   Omsk State Univ.               C    Presentation error     16
+709)  14:32  S19   Perm State University          F    Accepted            
+710)  14:32  S22   Volgograd State University     H    Wrong answer            8
+711)  14:32  S50   Perm State Technical Univ.     D    Wrong answer            1
+712)  14:33  S13   Yaroslavl State University     E    Accepted            
+713)  14:33  S18   Southern Ural SU               E    Time limit exceeded    11
+714)  14:33  S48   Saratov State University 2     H    Wrong answer            8
+715)  14:33  B11   Altai State Techn. Univ. #1    H    Wrong answer            2
+716)  14:33  B28   Novokuznetsk Dep. of Kem.SU    A    Time limit exceeded    16
+717)  14:34  S09   SPb Electrical Engin. U        A    Wrong answer            1
+718)  14:34  B01   Novosibirsk State Ped. Univ    A    Wrong answer           13
+719)  14:34  S38   Ufa SU of Aviation Tech.       H    Wrong answer            8
+720)  14:34  B08   Novosibirsk State Univ. #1     H    Accepted            
+721)  14:34  S50   Perm State Technical Univ.     E    Wrong answer            1
+722)  14:34  S24   Moscow SU (CMC) 1              G    Wrong answer            9
+723)  14:34  B06   Krasnoyarsk State TU #1        C    Accepted            
+724)  14:34  B11   Altai State Techn. Univ. #1    F    Wrong answer            4
+725)  14:34  S39   St Petersburg IFMO (TU) 1      G    Wrong answer            8
+726)  14:35  S51   Moscow SU (Mech. & Math.) 2    E    Wrong answer            2
+727)  14:35  S56   Mogilev State University       A    Runtime error          14
+728)  14:35  B27   Siberian State Industr. Un.    C    Presentation error      2
+729)  14:36  B19   Altai State Techn. Univ. #3    G    Wrong answer            2
+730)  14:36  S09   SPb Electrical Engin. U        A    Wrong answer            1
+731)  14:36  S18   Southern Ural SU               G    Time limit exceeded    10
+732)  14:37  S09   SPb Electrical Engin. U        A    Wrong answer            1
+733)  14:37  S37   St Petersburg SU 1             G    Accepted            
+734)  14:37  S27   Moscow SU (Mech. & Math.) 3    G    Wrong answer            1
+735)  14:37  S25   Belarusian SU of Transp. 1     E    Wrong answer            5
+736)  14:37  B22   Omsk State Univ.               F    Time limit exceeded     4
+737)  14:37  S26   Grodno State University        F    Time limit exceeded     4
+738)  14:37  S35   Saratov State University 1     G    Time limit exceeded    10
+739)  14:38  S20   Ural STU 2                     C    Accepted            
+740)  14:38  S43   South-Russian STU 1            G    Wrong answer           12
+741)  14:38  S39   St Petersburg IFMO (TU) 1      E    Wrong answer            2
+742)  14:39  S18   Southern Ural SU               D    Accepted            
+743)  14:39  B06   Krasnoyarsk State TU #1        A    Presentation error      1
+744)  14:39  B14   Tomsk Univ. of Aut.Control     F    Accepted            
+745)  14:40  S12   Orenburg State University      G    Runtime error          12
+746)  14:41  B15   Tomsk State Univ. #1           B    Time limit exceeded    10
+747)  14:41  S39   St Petersburg IFMO (TU) 1      G    Wrong answer            8
+748)  14:41  S54   Far-Eastern State Univ.        C    Wrong answer            1
+749)  14:41  S40   Ural State University 2        E    Wrong answer            8
+750)  14:42  B04   East-Siberian State TU         C    Presentation error      1
+751)  14:42  S56   Mogilev State University       A    Runtime error          14
+752)  14:42  S07   Samara State University 2      A    Wrong answer            9
+753)  14:42  S50   Perm State Technical Univ.     D    Accepted            
+754)  14:42  S34   Moscow Power Engin. Inst.      A    Time limit exceeded    16
+755)  14:42  S27   Moscow SU (Mech. & Math.) 3    G    Wrong answer            9
+756)  14:42  S09   SPb Electrical Engin. U        E    Wrong answer           14
+757)  14:43  S41   Petrozavodsk SU 2              H    Accepted            
+758)  14:43  S39   St Petersburg IFMO (TU) 1      E    Wrong answer           11
+759)  14:43  S22   Volgograd State University     H    Wrong answer            8
+760)  14:43  S32   University of Tartu            D    Wrong answer           10
+761)  14:44  S27   Moscow SU (Mech. & Math.) 3    D    Presentation error      9
+762)  14:44  S40   Ural State University 2        E    Wrong answer            8
+763)  14:44  S21   Ural State University 1        C    Accepted            
+764)  14:44  S02   Moscow Inst. Phys. Tech. 1     G    Time limit exceeded     9
+765)  14:44  B26   Novosibirsk State Univ. #2     E    Wrong answer           14
+766)  14:44  B28   Novokuznetsk Dep. of Kem.SU    C    Presentation error      2
+767)  14:44  S04   St Petersburg IFMO (TU) 3      E    Wrong answer            2
+768)  14:44  S46   St Petersburg IFMO (TU) 4      E    Wrong answer            4
+769)  14:45  S52   Georgian Technical Univ.       A    Wrong answer            9
+770)  14:45  B08   Novosibirsk State Univ. #1     E    Wrong answer            8
+771)  14:46  S08   Belarusian State Univ. 2       F    Wrong answer            5
+772)  14:46  B12   Khakas State Univ.             A    Wrong answer            4
+773)  14:46  B19   Altai State Techn. Univ. #3    D    Wrong answer           18
+774)  14:46  S46   St Petersburg IFMO (TU) 4      D    Accepted            
+775)  14:47  S23   South-Russian STU 2            A    Wrong answer            9
+776)  14:47  B04   East-Siberian State TU         C    Presentation error      2
+777)  14:48  S38   Ufa SU of Aviation Tech.       D    Wrong answer           12
+778)  14:48  S44   Samara State University 1      D    Time limit exceeded    11
+779)  14:48  S03   St Petersburg SU 2             G    Accepted            
+780)  14:48  S24   Moscow SU (CMC) 1              G    Wrong answer            9
+781)  14:48  S25   Belarusian SU of Transp. 1     E    Wrong answer            5
+782)  14:48  B27   Siberian State Industr. Un.    F    Wrong answer            4
+783)  14:48  S27   Moscow SU (Mech. & Math.) 3    D    Runtime error           9
+784)  14:49  S12   Orenburg State University      G    Runtime error          12
+785)  14:49  S26   Grodno State University        F    Time limit exceeded     4
+786)  14:49  S01   Moscow SU (CMC) 4              B    Wrong answer            1
+787)  14:49  B13   Far Eastern State Univ.        G    Time limit exceeded     9
+788)  14:49  S51   Moscow SU (Mech. & Math.) 2    E    Wrong answer           11
+789)  14:49  S53   Ural STU 1                     E    Wrong answer            8
+790)  14:49  S43   South-Russian STU 1            G    Wrong answer           12
+791)  14:49  S27   Moscow SU (Mech. & Math.) 3    D    Wrong answer           12
+792)  14:49  S09   SPb Electrical Engin. U        A    Wrong answer            2
+793)  14:49  S01   Moscow SU (CMC) 4              B    Wrong answer            3
+794)  14:49  B06   Krasnoyarsk State TU #1        G    Time limit exceeded     9
+795)  14:50  S35   Saratov State University 1     G    Wrong answer            1
+796)  14:50  S34   Moscow Power Engin. Inst.      F    Presentation error      2
+797)  14:50  B09   Kemerovo State Univ.           E    Wrong answer            1
+798)  14:50  S03   St Petersburg SU 2             B    Presentation error      2
+799)  14:50  S32   University of Tartu            E    Accepted            
+800)  14:51  B10   Tyumen State Oil&Gas Un. #1    G    Wrong answer            9
+801)  14:51  S25   Belarusian SU of Transp. 1     G    Runtime error           1
+802)  14:51  S27   Moscow SU (Mech. & Math.) 3    G    Time limit exceeded    10
+803)  14:51  B05   Kirgiz-Russian Slavic Un.#2    E    Runtime error          11
+804)  14:51  S39   St Petersburg IFMO (TU) 1      G    Wrong answer            8
+805)  14:51  S24   Moscow SU (CMC) 1              G    Runtime error           2
+806)  14:52  B06   Krasnoyarsk State TU #1        A    Wrong answer            4
+807)  14:52  S54   Far-Eastern State Univ.        E    Wrong answer            4
+808)  14:52  S38   Ufa SU of Aviation Tech.       H    Time limit exceeded    10
+809)  14:52  S01   Moscow SU (CMC) 4              B    Wrong answer            3
+810)  14:52  S42   Belarusian SU of Transp. 2     H    Runtime error           9
+811)  14:52  B25   Novosibirsk State Tech. Un.    F    Wrong answer            4
+812)  14:52  S09   SPb Electrical Engin. U        E    Wrong answer           14
+813)  14:53  S54   Far-Eastern State Univ.        C    Accepted            
+814)  14:53  B11   Altai State Techn. Univ. #1    F    Wrong answer            4
+815)  14:53  S07   Samara State University 2      A    Wrong answer            9
+816)  14:53  S09   SPb Electrical Engin. U        G    Compilation error   
+817)  14:53  S50   Perm State Technical Univ.     E    Wrong answer            2
+818)  14:53  S43   South-Russian STU 1            G    Wrong answer           12
+819)  14:53  B27   Siberian State Industr. Un.    C    Presentation error      1
+820)  14:53  S25   Belarusian SU of Transp. 1     D    Runtime error           1
+821)  14:54  S56   Mogilev State University       A    Runtime error          14
+822)  14:54  S10   Kostroma STU                   G    Wrong answer            1
+823)  14:54  B22   Omsk State Univ.               E    Accepted            
+824)  14:55  S52   Georgian Technical Univ.       E    Time limit exceeded    11
+825)  14:55  S24   Moscow SU (CMC) 1              G    Wrong answer            9
+826)  14:55  S30   Orel STU 2                     D    Wrong answer           12
+827)  14:55  B05   Kirgiz-Russian Slavic Un.#2    D    Time limit exceeded    11
+828)  14:55  S09   SPb Electrical Engin. U        A    Wrong answer            2
+829)  14:55  S49   Izhevsk State Technical U      A    Wrong answer            8
+830)  14:56  S25   Belarusian SU of Transp. 1     E    Wrong answer            1
+831)  14:56  S34   Moscow Power Engin. Inst.      A    Wrong answer           12
+832)  14:56  B15   Tomsk State Univ. #1           B    Time limit exceeded    10
+833)  14:56  S48   Saratov State University 2     H    Wrong answer           11
+834)  14:56  S47   Ivanovo State Power Univ.      E    Wrong answer            5
+835)  14:56  S44   Samara State University 1      E    Wrong answer            9
+836)  14:57  S36   Magnitogorsk STU               A    Presentation error      4
+837)  14:57  S39   St Petersburg IFMO (TU) 1      E    Accepted            
+838)  14:57  S39   St Petersburg IFMO (TU) 1      E    Wrong answer            3
+839)  14:57  S08   Belarusian State Univ. 2       B    Compilation error   
+840)  14:57  S39   St Petersburg IFMO (TU) 1      E    Wrong answer            1
+841)  14:57  S53   Ural STU 1                     E    Wrong answer            2
+842)  14:57  S46   St Petersburg IFMO (TU) 4      E    Accepted            
+843)  14:57  S52   Georgian Technical Univ.       A    Wrong answer           11
+844)  14:57  B18   Omsk State Techn. Univ.        F    Accepted            
+845)  14:58  S34   Moscow Power Engin. Inst.      G    Wrong answer            2
+846)  14:58  S04   St Petersburg IFMO (TU) 3      E    Wrong answer            7
+847)  14:58  S38   Ufa SU of Aviation Tech.       D    Wrong answer            9
+848)  14:58  S48   Saratov State University 2     E    Wrong answer            8
+849)  14:58  S09   SPb Electrical Engin. U        A    Accepted            
+850)  14:58  S20   Ural STU 2                     D    Wrong answer            2
+851)  14:58  S12   Orenburg State University      G    Time limit exceeded    12
+852)  14:58  S17   St Petersburg IFMO (TU) 2      E    Wrong answer            9
+853)  14:58  S41   Petrozavodsk SU 2              G    Time limit exceeded     9
+854)  14:58  S56   Mogilev State University       E    Wrong answer            2
+855)  14:58  B16   Altai State Univ. #2           A    Wrong answer           14
+856)  14:59  S09   SPb Electrical Engin. U        G    Time limit exceeded     9
+857)  14:59  S50   Perm State Technical Univ.     E    Wrong answer            2
+858)  14:59  S03   St Petersburg SU 2             H    Time limit exceeded     1
+859)  14:59  S48   Saratov State University 2     E    Wrong answer            8
+860)  14:59  S24   Moscow SU (CMC) 1              G    Wrong answer            9
+861)  14:59  S31   Belarusian State Univ. 1       G    Time limit exceeded     2
+862)  14:59  S22   Volgograd State University     H    Wrong answer            8
+863)  14:59  S06   Ural State University 3        G    Accepted            
+864)  14:59  S17   St Petersburg IFMO (TU) 2      F    Wrong answer            5
+865)  14:59  S06   Ural State University 3        C    Wrong answer            1
+866)  15:00  B08   Novosibirsk State Univ. #1     E    Wrong answer            8
+867)  15:00  S29   Moscow Inst. Phys. Tech. 2     H    Wrong answer           12
+868)  15:00  B17   Altai State Univ. #1           E    Wrong answer            2
+869)  15:00  S36   Magnitogorsk STU               A    Runtime error           9
+870)  15:00  S35   Saratov State University 1     G    Wrong answer            8
+871)  15:00  S12   Orenburg State University      G    Time limit exceeded    12
+872)  15:00  S55   Belarusian State Univ. 3       D    Wrong answer            7
+873)  15:00  S27   Moscow SU (Mech. & Math.) 3    D    Wrong answer           12
+874)  15:00  S25   Belarusian SU of Transp. 1     E    Wrong answer            2
+875)  15:00  S48   Saratov State University 2     E    Wrong answer            1
+876)  15:00  S54   Far-Eastern State Univ.        E    Wrong answer            4
+877)  15:01  B07   Novosibirsk State Univ. #3     A    Wrong answer            1
+878)  15:01  S19   Perm State University          E    Wrong answer            8
+879)  15:01  S47   Ivanovo State Power Univ.      H    Time limit exceeded     1
+880)  15:01  S25   Belarusian SU of Transp. 1     B    Runtime error           1
+881)  15:01  S43   South-Russian STU 1            G    Wrong answer           12
+882)  15:01  S20   Ural STU 2                     D    Wrong answer            2
+883)  15:01  S19   Perm State University          E    Wrong answer            8
+884)  15:01  S42   Belarusian SU of Transp. 2     H    Runtime error           9
+885)  15:01  S56   Mogilev State University       A    Wrong answer            1
+886)  15:02  S40   Ural State University 2        D    Presentation error      1
+887)  15:02  S36   Magnitogorsk STU               A    Wrong answer           14
+888)  15:02  S09   SPb Electrical Engin. U        E    Wrong answer            1
+889)  15:02  S35   Saratov State University 1     G    Wrong answer            8
+890)  15:02  S19   Perm State University          E    Wrong answer            8
+891)  15:02  S14   St Petersburg SU 3             H    Wrong answer            8
+892)  15:02  B25   Novosibirsk State Tech. Un.    A    Time limit exceeded    13
+893)  15:02  S55   Belarusian State Univ. 3       D    Wrong answer            4
+894)  15:02  S01   Moscow SU (CMC) 4              B    Wrong answer            3
+895)  15:02  S24   Moscow SU (CMC) 1              G    Wrong answer            9
+896)  15:02  S17   St Petersburg IFMO (TU) 2      F    Wrong answer            4
+897)  15:02  S27   Moscow SU (Mech. & Math.) 3    G    Time limit exceeded    10
+898)  15:03  S37   St Petersburg SU 1             B    Wrong answer            2
+899)  15:03  S18   Southern Ural SU               E    Time limit exceeded     1
+900)  15:03  S48   Saratov State University 2     E    Wrong answer            1
+901)  15:03  S07   Samara State University 2      A    Runtime error           4
+902)  15:03  S09   SPb Electrical Engin. U        A    Accepted            
+903)  15:03  S17   St Petersburg IFMO (TU) 2      F    Wrong answer            4
+904)  15:03  S01   Moscow SU (CMC) 4              B    Wrong answer            3
+905)  15:03  S17   St Petersburg IFMO (TU) 2      F    Wrong answer            4
+906)  15:03  S24   Moscow SU (CMC) 1              G    Wrong answer            9
+907)  15:03  S51   Moscow SU (Mech. & Math.) 2    H    Wrong answer            1
+908)  15:03  B03   Altai State Techn. Univ. #2    F    Accepted            
+909)  15:03  S01   Moscow SU (CMC) 4              B    Wrong answer            3
+910)  15:03  S05   Petrozavodsk SU 1              H    Wrong answer            1
+911)  15:03  S54   Far-Eastern State Univ.        G    Wrong answer            1
+912)  15:03  S22   Volgograd State University     G    Time limit exceeded     9
+913)  15:03  S03   St Petersburg SU 2             B    Presentation error      2
+914)  15:03  S25   Belarusian SU of Transp. 1     E    Wrong answer            2
+915)  15:03  S44   Samara State University 1      A    Wrong answer            1
+916)  15:03  S17   St Petersburg IFMO (TU) 2      F    Wrong answer            4
+917)  15:04  S01   Moscow SU (CMC) 4              B    Wrong answer            3
+918)  15:04  S02   Moscow Inst. Phys. Tech. 1     E    Time limit exceeded    11
+919)  15:04  S48   Saratov State University 2     H    Wrong answer           11
+920)  15:04  B21   Krasnoyarsk State TU #2        E    Wrong answer            8
+921)  15:05  B13   Far Eastern State Univ.        H    Wrong answer            5
+922)  15:05  B21   Krasnoyarsk State TU #2        A    Runtime error          14
+923)  15:05  B12   Khakas State Univ.             F    Runtime error           4
+924)  15:05  B26   Novosibirsk State Univ. #2     F    Wrong answer            4
+925)  15:05  B11   Altai State Techn. Univ. #1    G    Accepted            
+926)  15:06  B22   Omsk State Univ.               F    Time limit exceeded     4
+927)  15:07  B11   Altai State Techn. Univ. #1    H    Wrong answer            2
+928)  15:07  B19   Altai State Techn. Univ. #3    G    Wrong answer            9
+929)  15:08  B27   Siberian State Industr. Un.    A    Wrong answer            9
+930)  15:08  B05   Kirgiz-Russian Slavic Un.#2    E    Runtime error          11
+931)  15:09  B06   Krasnoyarsk State TU #1        A    Wrong answer            4
+932)  15:09  B22   Omsk State Univ.               C    Presentation error     16
+933)  15:10  B02   Tyumen State Oil&Gas Un. #2    A    Time limit exceeded    16
+934)  15:10  B11   Altai State Techn. Univ. #1    H    Wrong answer            2
+935)  15:10  B28   Novokuznetsk Dep. of Kem.SU    A    Time limit exceeded     2
+936)  15:11  B17   Altai State Univ. #1           D    Accepted            
+937)  15:11  B10   Tyumen State Oil&Gas Un. #1    E    Wrong answer           11
+938)  15:11  B18   Omsk State Techn. Univ.        E    Time limit exceeded    11
+939)  15:11  B12   Khakas State Univ.             G    Time limit exceeded     2
+940)  15:11  B14   Tomsk Univ. of Aut.Control     E    Presentation error      1
+941)  15:12  B27   Siberian State Industr. Un.    C    Wrong answer            2
+942)  15:12  B12   Khakas State Univ.             A    Wrong answer            7
+943)  15:13  B24   Tomsk State Univ. #2           B    Wrong answer            3
+944)  15:14  B01   Novosibirsk State Ped. Univ    F    Wrong answer            6
+945)  15:14  B14   Tomsk Univ. of Aut.Control     E    Presentation error      1
+946)  15:14  B27   Siberian State Industr. Un.    F    Wrong answer            4
+947)  15:15  B28   Novokuznetsk Dep. of Kem.SU    F    Wrong answer            4
+948)  15:15  B09   Kemerovo State Univ.           E    Wrong answer            2
+949)  15:15  B11   Altai State Techn. Univ. #1    F    Wrong answer            4
+950)  15:16  B04   East-Siberian State TU         G    Time limit exceeded     9
+951)  15:16  B14   Tomsk Univ. of Aut.Control     E    Wrong answer            2
+952)  15:16  B04   East-Siberian State TU         C    Presentation error      2
+953)  15:16  B19   Altai State Techn. Univ. #3    D    Wrong answer           18
+954)  15:16  B05   Kirgiz-Russian Slavic Un.#2    D    Time limit exceeded    11
+955)  15:16  B20   Kirgiz-Russian Slavic U. #1    E    Wrong answer            1
+956)  15:16  B26   Novosibirsk State Univ. #2     E    Time limit exceeded    11
+957)  15:17  B12   Khakas State Univ.             G    Time limit exceeded     2
+958)  15:17  B08   Novosibirsk State Univ. #1     E    Wrong answer            8
+959)  15:17  B10   Tyumen State Oil&Gas Un. #1    G    Time limit exceeded    16

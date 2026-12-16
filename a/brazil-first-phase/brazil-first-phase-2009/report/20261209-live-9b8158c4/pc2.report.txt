@@ -1,0 +1,492 @@
+CSUS Programming Contest Control System
+Version 8.7 20081028 00 (October 28th, 2007 8:30pm)
+Date: Sat Sep 19 20:29:11 GMT-03:00 2009
+Report from site 1 (Site 1)
+Contest started Sat Sep 19 16:26:27 GMT-03:00 2009
+Contest running false
+Contest stopped Sat Sep 19 20:06:31 GMT-03:00 2009
+Contest elapsed 03:40:04
+Contest length  03:40:00
+
+Next Team ID      : 16
+Next Judge ID     : 3
+Next CJ ID        : 1
+Next Board ID     : 3
+Next Admin ID     : 2
+Next Run ID       : 147
+Next Clar ID      : 9
+Reset Contest ID  : ReSetId20090919190924
+
+
+Contest Data (options) 
+ Stop Team View Run Time: 300
+            Show Judges : Team Names only
+
+
+-- Teams --
+
+1:1 :team1 :TADS 2
+1:2 :team2 :IESAM 03
+1:3 :team3 :CESUPA #1
+1:4 :team4 :TADS
+1:5 :team5 :CESUPA #6
+1:6 :team6 :CESUPA #5
+1:7 :team7 :IESAM 01
+1:8 :team8 :CESUPA #4
+1:9 :team9 :IESAM 02
+1:10 :team10 :CESUPA #3
+1:11 :team11 :CESUPA #2
+1:12 :team12 :gogo40
+1:13 :team13 :IESAM 04
+1:14 :team14 :TADS 3
+1:15 :team15 :STAFF (reservado)
+-- Languages --
+Language 1
+   version      : 2
+   (Site Info)  : null:1
+   display name : Java
+   compiler cmd : javac {:mainfile}
+   executble ext: {:basename}.class
+   source exts  : 
+   EXE cmdline  : java {:basename}
+Language 2
+   version      : 2
+   (Site Info)  : null:2
+   display name : GNU C++
+   compiler cmd : g++ -lm -o {:basename} {:mainfile}
+   executble ext: {:basename}.exe
+   source exts  : 
+   EXE cmdline  : {:basename}.exe
+Language 3
+   version      : 2
+   (Site Info)  : null:3
+   display name : GNU C
+   compiler cmd : gcc -lm -o {:basename} {:mainfile}
+   executble ext: {:basename}.exe
+   source exts  : 
+   EXE cmdline  : {:basename}.exe
+
+-- Problems --
+
+A Ataque Fulminante
+   revision       : 3
+   (Site Info)    : null:1
+   Balloon Color  : Color1
+   goToChiefJudge : No
+   datafile       : ataque.in
+   ans filename   : ataque.sol
+   time out limit : 5 secs.
+   Scoring type   : Standard
+
+   Do validation  : true
+   Validator Prog : Validator.jar
+   Validator Cmd  : java -cp Validator.jar Validator {:infile} {:outfile} {:ansfile} {:resfile} -pc2 1 false
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : true
+   Using Ignore   : false 1
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : ataque.in
+   Path      1    : C:\Users\admin\Desktop\testset maratona 2009\ataque.in
+   MD5       1    : 11364116111-57-38-12173-14-48727533-65976410572-5937
+    Ans data 1    : ataque.sol
+   Path      1    : C:\Users\admin\Desktop\testset maratona 2009\ataque.sol
+   MD5       1    : 103-64-22-7965-9253119-84-248163-41-25-77112-108-116120-21
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+B Alarme Despertador
+   revision       : 6
+   (Site Info)    : null:2
+   Balloon Color  : Color2
+   goToChiefJudge : No
+   datafile       : alarme.in
+   ans filename   : alarme.sol
+   time out limit : 5 secs.
+   Scoring type   : Standard
+
+   Do validation  : true
+   Validator Prog : Validator.jar
+   Validator Cmd  : java -cp Validator.jar Validator {:infile} {:outfile} {:ansfile} {:resfile} -pc2 1 false
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : true
+   Using Ignore   : false 1
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : alarme.in
+   Path      1    : C:\Users\admin\Desktop\testset maratona 2009\alarme.in
+   MD5       1    : 1779-2448103-5720-5-1864-9011972109-63-60507940120
+    Ans data 1    : alarme.sol
+   Path      1    : C:\Users\admin\Desktop\testset maratona 2009\alarme.sol
+   MD5       1    : -47-76-8221-6189-10-537912496729433-268161-6-2-81
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+C Troca de Cartas
+   revision       : 3
+   (Site Info)    : null:3
+   Balloon Color  : Color3
+   goToChiefJudge : No
+   datafile       : troca.in
+   ans filename   : troca.sol
+   time out limit : 5 secs.
+   Scoring type   : Standard
+
+   Do validation  : true
+   Validator Prog : Validator.jar
+   Validator Cmd  : java -cp Validator.jar Validator {:infile} {:outfile} {:ansfile} {:resfile} -pc2 1 false
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : true
+   Using Ignore   : false 1
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : troca.in
+   Path      1    : C:\Users\admin\Desktop\testset maratona 2009\troca.in
+   MD5       1    : 81-9951-69-757286-22-601710494123-45-93-16-125-124122
+    Ans data 1    : troca.sol
+   Path      1    : C:\Users\admin\Desktop\testset maratona 2009\troca.sol
+   MD5       1    : -92-124-12756-9664141-68-13112113-111-1104815-48-43-6334
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+D Sub-prime
+   revision       : 2
+   (Site Info)    : null:4
+   Balloon Color  : Color4
+   goToChiefJudge : No
+   datafile       : subprime.in
+   ans filename   : subprime.sol
+   time out limit : 5 secs.
+   Scoring type   : Standard
+
+   Do validation  : true
+   Validator Prog : Validator.jar
+   Validator Cmd  : java -cp Validator.jar Validator {:infile} {:outfile} {:ansfile} {:resfile} -pc2 1 false
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : true
+   Using Ignore   : false 1
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : subprime.in
+   Path      1    : C:\Users\admin\Desktop\testset maratona 2009\subprime.in
+   MD5       1    : -43-10610-827185-109-71-10266-8-46-10215-40-53-902597117
+    Ans data 1    : subprime.sol
+   Path      1    : C:\Users\admin\Desktop\testset maratona 2009\subprime.sol
+   MD5       1    : -34-8216-7699391009823228610067163-30-509510887
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+E Dragster
+   revision       : 3
+   (Site Info)    : null:5
+   Balloon Color  : Color5
+   goToChiefJudge : No
+   datafile       : dragster.in
+   ans filename   : dragster.sol
+   time out limit : 40 secs.
+   Scoring type   : Standard
+
+   Do validation  : true
+   Validator Prog : Validator.jar
+   Validator Cmd  : java -cp Validator.jar Validator {:infile} {:outfile} {:ansfile} {:resfile} -pc2 1 false
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : true
+   Using Ignore   : false 1
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : dragster.in
+   Path      1    : C:\Users\admin\Desktop\testset maratona 2009\dragster.in
+   MD5       1    : -108-67-13-6672-39-6175334226-76-112-9747-123126-26-63
+    Ans data 1    : dragster.sol
+   Path      1    : C:\Users\admin\Desktop\testset maratona 2009\dragster.sol
+   MD5       1    : -7946-65-122-6-57-858869-1243999-12282-53-32-372518-44
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+F Torres de Telefonia Celular
+   revision       : 3
+   (Site Info)    : null:6
+   Balloon Color  : Color6
+   goToChiefJudge : No
+   datafile       : celular.in
+   ans filename   : celular.sol
+   time out limit : 40 secs.
+   Scoring type   : Standard
+
+   Do validation  : true
+   Validator Prog : Validator.jar
+   Validator Cmd  : java -cp Validator.jar Validator {:infile} {:outfile} {:ansfile} {:resfile} -pc2 1 false
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : true
+   Using Ignore   : false 1
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : celular.in
+   Path      1    : C:\Users\admin\Desktop\testset maratona 2009\celular.in
+   MD5       1    : -1268125-22794-2982-13653-75-8738846-106-2921-59
+    Ans data 1    : celular.sol
+   Path      1    : C:\Users\admin\Desktop\testset maratona 2009\celular.sol
+   MD5       1    : -86-123-59116-115-8699-36-19-122-115-83-122-121114-72-87-40-11577
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+G Registrador de Deslocamento
+   revision       : 5
+   (Site Info)    : null:7
+   Balloon Color  : Color7
+   goToChiefJudge : No
+   datafile       : registrador.in
+   ans filename   : registrador.sol
+   time out limit : 40 secs.
+   Scoring type   : Standard
+
+   Do validation  : true
+   Validator Prog : Validator.jar
+   Validator Cmd  : java -cp Validator.jar Validator {:infile} {:outfile} {:ansfile} {:resfile} -pc2 1 false
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : true
+   Using Ignore   : false 1
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : registrador.in
+   Path      1    : C:\Users\admin\Desktop\testset maratona 2009\registrador.in
+   MD5       1    : -78741244-9138-12-2879-8590-98-18-273-122157-107-41
+    Ans data 1    : registrador.sol
+   Path      1    : C:\Users\admin\Desktop\testset maratona 2009\registrador.sol
+   MD5       1    : 86-6810-90-9-14107-839-23-3158-29317899-53-7-44-10
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+H Escultura a Laser
+   revision       : 3
+   (Site Info)    : null:8
+   Balloon Color  : Color8
+   goToChiefJudge : No
+   datafile       : laser.in
+   ans filename   : laser.sol
+   time out limit : 5 secs.
+   Scoring type   : Standard
+
+   Do validation  : true
+   Validator Prog : Validator.jar
+   Validator Cmd  : java -cp Validator.jar Validator {:infile} {:outfile} {:ansfile} {:resfile} -pc2 1 false
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : true
+   Using Ignore   : false 1
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : laser.in
+   Path      1    : C:\Users\admin\Desktop\testset maratona 2009\laser.in
+   MD5       1    : -99-4-12-68-75930-106-1215498-9512-36-869371-75-48-54
+    Ans data 1    : laser.sol
+   Path      1    : C:\Users\admin\Desktop\testset maratona 2009\laser.sol
+   MD5       1    : -81-11620-109-1014-1025502011612-125984882-43-54-94-33
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+
+-- Balloon Colors --
+color information for board1 from site 1
+color information for site 1
+no colors defined
+color information for site 2
+no colors defined
+color information for site 3
+no colors defined
+color information for site 4
+no colors defined
+
+-- Judgements --
+There are 8 judgements names
+Judgement:0:Yes
+Judgement:1:No - Compilation Error
+Judgement:2:No - Run-time Error
+Judgement:3:No - Time-limit Exceeded
+Judgement:4:No - Wrong Answer
+Judgement:5:No - Excessive Output
+Judgement:6:No - Output Format Error
+Judgement:7:No - Other - Contact Staff
+
+-- Runs --
+run 1|site 1|proxy 0|team 11|Team11:CESUPA #2|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|90|rid ReSetId20090919190924|mmfr false|del? false|jt 93|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 2|site 1|proxy 0|team 11|Team11:CESUPA #2|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|90|rid ReSetId20090919190924|mmfr false|del? false|jt 93|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 5|site 1|proxy 0|team 11|Team11:CESUPA #2|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|91|rid ReSetId20090919190924|mmfr false|del? false|jt 93|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 6|site 1|proxy 0|team 4|Team4:TADS|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|92|rid ReSetId20090919190924|mmfr false|del? false|jt 93|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 8|site 1|proxy 0|team 10|Team10:CESUPA #3|prob 3:Troca de Cartas|lang 1:Java|os Windows XP|tocj false|jc true|sel false|92|rid ReSetId20090919190924|mmfr false|del? false|jt 93|jby Site 1 judge1|jci 3:No - Time-limit Exceeded|
+run 9|site 1|proxy 0|team 9|Team9:IESAM 02|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|92|rid ReSetId20090919190924|mmfr true|del? false|jt 94|jby Site 1 judge1|jci 0:Yes|
+run 11|site 1|proxy 0|team 4|Team4:TADS|prob 4:Sub-prime|lang 1:Java|os Windows XP|tocj false|jc true|sel false|92|rid ReSetId20090919190924|mmfr false|del? false|jt 94|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 12|site 1|proxy 0|team 2|Team2:IESAM 03|prob 2:Alarme Despertador|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|93|rid ReSetId20090919190924|mmfr false|del? false|jt 94|jby Site 1 judge1|jci 1:No - Compilation Error|
+run 15|site 1|proxy 0|team 11|Team11:CESUPA #2|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|94|rid ReSetId20090919190924|mmfr false|del? false|jt 94|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 16|site 1|proxy 0|team 11|Team11:CESUPA #2|prob 3:Troca de Cartas|lang 1:Java|os Windows XP|tocj false|jc true|sel false|94|rid ReSetId20090919190924|mmfr false|del? false|jt 94|jby Site 1 judge1|jci 3:No - Time-limit Exceeded|
+run 17|site 1|proxy 0|team 5|Team5:CESUPA #6|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|94|rid ReSetId20090919190924|mmfr false|del? false|jt 94|jby Site 1 judge1|jci 2:No - Run-time Error|
+run 22|site 1|proxy 0|team 10|Team10:CESUPA #3|prob 3:Troca de Cartas|lang 1:Java|os Windows XP|tocj false|jc true|sel false|97|rid ReSetId20090919190924|mmfr false|del? false|jt 94|jby Site 1 judge1|jci 3:No - Time-limit Exceeded|
+run 23|site 1|proxy 0|team 7|Team7:IESAM 01|prob 2:Alarme Despertador|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|99|rid ReSetId20090919190924|mmfr false|del? false|jt 94|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 25|site 1|proxy 0|team 13|Team13:IESAM 04|prob 3:Troca de Cartas|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|101|rid ReSetId20090919190924|mmfr true|del? false|jt 94|jby Site 1 judge1|jci 0:Yes|
+run 26|site 1|proxy 0|team 13|Team13:IESAM 04|prob 4:Sub-prime|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|101|rid ReSetId20090919190924|mmfr true|del? false|jt 94|jby Site 1 judge1|jci 0:Yes|
+run 31|site 1|proxy 0|team 4|Team4:TADS|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|103|rid ReSetId20090919190924|mmfr false|del? false|jt 94|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 34|site 1|proxy 0|team 5|Team5:CESUPA #6|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|106|rid ReSetId20090919190924|mmfr false|del? false|jt 94|jby Site 1 judge1|jci 2:No - Run-time Error|
+run 35|site 1|proxy 0|team 8|Team8:CESUPA #4|prob 3:Troca de Cartas|lang 1:Java|os Windows XP|tocj false|jc true|sel false|107|rid ReSetId20090919190924|mmfr false|del? false|jt 95|jby Site 1 judge1|jci 3:No - Time-limit Exceeded|
+run 36|site 1|proxy 0|team 12|Team12:gogo40|prob 3:Troca de Cartas|lang 2:GNU C++|os Windows XP|tocj false|jc true|sel false|108|rid ReSetId20090919190924|mmfr true|del? false|jt 95|jby Site 1 judge1|jci 0:Yes|
+run 38|site 1|proxy 0|team 4|Team4:TADS|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|110|rid ReSetId20090919190924|mmfr false|del? false|jt 95|jby Site 1 judge1|jci 2:No - Run-time Error|
+run 39|site 1|proxy 0|team 12|Team12:gogo40|prob 8:Escultura a Laser|lang 2:GNU C++|os Windows XP|tocj false|jc true|sel false|111|rid ReSetId20090919190924|mmfr true|del? false|jt 95|jby Site 1 judge1|jci 0:Yes|
+run 40|site 1|proxy 0|team 11|Team11:CESUPA #2|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|112|rid ReSetId20090919190924|mmfr false|del? false|jt 95|jby Site 1 judge1|jci 2:No - Run-time Error|
+run 41|site 1|proxy 0|team 4|Team4:TADS|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|112|rid ReSetId20090919190924|mmfr true|del? false|jt 95|jby Site 1 judge1|jci 0:Yes|
+run 42|site 1|proxy 0|team 8|Team8:CESUPA #4|prob 8:Escultura a Laser|lang 1:Java|os Windows XP|tocj false|jc true|sel false|113|rid ReSetId20090919190924|mmfr true|del? false|jt 95|jby Site 1 judge1|jci 0:Yes|
+run 43|site 1|proxy 0|team 13|Team13:IESAM 04|prob 8:Escultura a Laser|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|113|rid ReSetId20090919190924|mmfr false|del? false|jt 95|jby Site 1 judge1|jci 3:No - Time-limit Exceeded|
+run 44|site 1|proxy 0|team 12|Team12:gogo40|prob 7:Registrador de Deslocamento|lang 2:GNU C++|os Windows XP|tocj false|jc true|sel false|113|rid ReSetId20090919190924|mmfr false|del? false|jt 95|jby Site 1 judge1|jci 3:No - Time-limit Exceeded|
+run 45|site 1|proxy 0|team 11|Team11:CESUPA #2|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|115|rid ReSetId20090919190924|mmfr false|del? false|jt 95|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 46|site 1|proxy 0|team 7|Team7:IESAM 01|prob 2:Alarme Despertador|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|117|rid ReSetId20090919190924|mmfr false|del? false|jt 95|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 47|site 1|proxy 0|team 8|Team8:CESUPA #4|prob 3:Troca de Cartas|lang 1:Java|os Windows XP|tocj false|jc true|sel false|118|rid ReSetId20090919190924|mmfr false|del? false|jt 96|jby Site 1 judge1|jci 3:No - Time-limit Exceeded|
+run 48|site 1|proxy 0|team 12|Team12:gogo40|prob 2:Alarme Despertador|lang 2:GNU C++|os Windows XP|tocj false|jc true|sel false|9|rid ReSetId20090919190924|mmfr true|del? false|jt 126|jby Site 1 judge1|jci 0:Yes|
+run 49|site 1|proxy 0|team 13|Team13:IESAM 04|prob 2:Alarme Despertador|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|28|rid ReSetId20090919190924|mmfr true|del? false|jt 128|jby Site 1 judge1|jci 0:Yes|
+run 50|site 1|proxy 0|team 12|Team12:gogo40|prob 3:Troca de Cartas|lang 2:GNU C++|os Windows XP|tocj false|jc true|sel false|13|rid ReSetId20090919190924|mmfr true|del? false|jt 127|jby Site 1 judge1|jci 0:Yes|
+run 51|site 1|proxy 0|team 4|Team4:TADS|prob 4:Sub-prime|lang 1:Java|os Windows XP|tocj false|jc true|sel false|119|rid ReSetId20090919190924|mmfr false|del? false|jt 96|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 52|site 1|proxy 0|team 12|Team12:gogo40|prob 4:Sub-prime|lang 2:GNU C++|os Windows XP|tocj false|jc true|sel false|18|rid ReSetId20090919190924|mmfr true|del? false|jt 127|jby Site 1 judge1|jci 0:Yes|
+run 53|site 1|proxy 0|team 7|Team7:IESAM 01|prob 2:Alarme Despertador|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|120|rid ReSetId20090919190924|mmfr false|del? false|jt 96|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 54|site 1|proxy 0|team 11|Team11:CESUPA #2|prob 3:Troca de Cartas|lang 1:Java|os Windows XP|tocj false|jc true|sel false|121|rid ReSetId20090919190924|mmfr false|del? false|jt 96|jby Site 1 judge1|jci 3:No - Time-limit Exceeded|
+run 55|site 1|proxy 0|team 11|Team11:CESUPA #2|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|122|rid ReSetId20090919190924|mmfr false|del? false|jt 96|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 56|site 1|proxy 0|team 8|Team8:CESUPA #4|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|113|rid ReSetId20090919190924|mmfr true|del? false|jt 142|jby Site 1 judge1|jci 0:Yes|
+run 57|site 1|proxy 0|team 7|Team7:IESAM 01|prob 2:Alarme Despertador|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|125|rid ReSetId20090919190924|mmfr false|del? false|jt 97|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 58|site 1|proxy 0|team 8|Team8:CESUPA #4|prob 4:Sub-prime|lang 1:Java|os Windows XP|tocj false|jc true|sel false|66|rid ReSetId20090919190924|mmfr true|del? false|jt 141|jby Site 1 judge1|jci 0:Yes|
+run 59|site 1|proxy 0|team 3|Team3:CESUPA #1|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|32|rid ReSetId20090919190924|mmfr true|del? false|jt 128|jby Site 1 judge1|jci 0:Yes|
+run 60|site 1|proxy 0|team 3|Team3:CESUPA #1|prob 4:Sub-prime|lang 1:Java|os Windows XP|tocj false|jc true|sel false|82|rid ReSetId20090919190924|mmfr true|del? false|jt 143|jby Site 1 judge1|jci 0:Yes|
+run 61|site 1|proxy 0|team 3|Team3:CESUPA #1|prob 3:Troca de Cartas|lang 1:Java|os Windows XP|tocj false|jc true|sel false|87|rid ReSetId20090919190924|mmfr true|del? false|jt 143|jby Site 1 judge1|jci 0:Yes|
+run 62|site 1|proxy 0|team 10|Team10:CESUPA #3|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|88|rid ReSetId20090919190924|mmfr true|del? false|jt 140|jby Site 1 judge1|jci 0:Yes|
+run 63|site 1|proxy 0|team 10|Team10:CESUPA #3|prob 4:Sub-prime|lang 1:Java|os Windows XP|tocj false|jc true|sel false|72|rid ReSetId20090919190924|mmfr true|del? false|jt 140|jby Site 1 judge1|jci 0:Yes|
+run 64|site 1|proxy 0|team 11|Team11:CESUPA #2|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|135|rid ReSetId20090919190924|mmfr false|del? false|jt 97|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 65|site 1|proxy 0|team 4|Team4:TADS|prob 4:Sub-prime|lang 1:Java|os Windows XP|tocj false|jc true|sel false|135|rid ReSetId20090919190924|mmfr false|del? false|jt 99|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 66|site 1|proxy 0|team 3|Team3:CESUPA #1|prob 7:Registrador de Deslocamento|lang 1:Java|os Windows XP|tocj false|jc true|sel false|138|rid ReSetId20090919190924|mmfr false|del? false|jt 101|jby Site 1 judge1|jci 3:No - Time-limit Exceeded|
+run 67|site 1|proxy 0|team 11|Team11:CESUPA #2|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|139|rid ReSetId20090919190924|mmfr false|del? false|jt 101|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 68|site 1|proxy 0|team 13|Team13:IESAM 04|prob 8:Escultura a Laser|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|141|rid ReSetId20090919190924|mmfr false|del? false|jt 101|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 69|site 1|proxy 0|team 11|Team11:CESUPA #2|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|142|rid ReSetId20090919190924|mmfr false|del? false|jt 101|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 70|site 1|proxy 0|team 11|Team11:CESUPA #2|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|147|rid ReSetId20090919190924|mmfr false|del? false|jt 101|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 71|site 1|proxy 0|team 10|Team10:CESUPA #3|prob 8:Escultura a Laser|lang 1:Java|os Windows XP|tocj false|jc true|sel false|149|rid ReSetId20090919190924|mmfr false|del? false|jt 101|jby Site 1 judge1|jci 3:No - Time-limit Exceeded|
+run 72|site 1|proxy 0|team 8|Team8:CESUPA #4|prob 3:Troca de Cartas|lang 1:Java|os Windows XP|tocj false|jc true|sel false|151|rid ReSetId20090919190924|mmfr true|del? false|jt 101|jby Site 1 judge1|jci 0:Yes|
+run 73|site 1|proxy 0|team 10|Team10:CESUPA #3|prob 8:Escultura a Laser|lang 1:Java|os Windows XP|tocj false|jc true|sel false|156|rid ReSetId20090919190924|mmfr false|del? false|jt 101|jby Site 1 judge1|jci 3:No - Time-limit Exceeded|
+run 74|site 1|proxy 0|team 2|Team2:IESAM 03|prob 2:Alarme Despertador|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|157|rid ReSetId20090919190924|mmfr false|del? false|jt 101|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 75|site 1|proxy 0|team 11|Team11:CESUPA #2|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|160|rid ReSetId20090919190924|mmfr true|del? false|jt 102|jby Site 1 judge1|jci 0:Yes|
+run 76|site 1|proxy 0|team 13|Team13:IESAM 04|prob 8:Escultura a Laser|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|166|rid ReSetId20090919190924|mmfr false|del? false|jt 102|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 77|site 1|proxy 0|team 7|Team7:IESAM 01|prob 2:Alarme Despertador|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|171|rid ReSetId20090919190924|mmfr false|del? false|jt 102|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 78|site 1|proxy 0|team 7|Team7:IESAM 01|prob 2:Alarme Despertador|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|172|rid ReSetId20090919190924|mmfr false|del? false|jt 102|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 79|site 1|proxy 0|team 13|Team13:IESAM 04|prob 8:Escultura a Laser|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|176|rid ReSetId20090919190924|mmfr false|del? false|jt 102|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 80|site 1|proxy 0|team 4|Team4:TADS|prob 3:Troca de Cartas|lang 1:Java|os Windows XP|tocj false|jc true|sel false|189|rid ReSetId20090919190924|mmfr false|del? false|jt 102|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 81|site 1|proxy 0|team 10|Team10:CESUPA #3|prob 3:Troca de Cartas|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|189|rid ReSetId20090919190924|mmfr true|del? false|jt 103|jby Site 1 judge1|jci 0:Yes|
+run 82|site 1|proxy 0|team 3|Team3:CESUPA #1|prob 7:Registrador de Deslocamento|lang 1:Java|os Windows XP|tocj false|jc true|sel false|193|rid ReSetId20090919190924|mmfr false|del? false|jt 112|jby Site 1 judge1|jci 3:No - Time-limit Exceeded|
+run 83|site 1|proxy 0|team 11|Team11:CESUPA #2|prob 3:Troca de Cartas|lang 1:Java|os Windows XP|tocj false|jc true|sel false|193|rid ReSetId20090919190924|mmfr false|del? false|jt 112|jby Site 1 judge1|jci 3:No - Time-limit Exceeded|
+run 84|site 1|proxy 0|team 4|Team4:TADS|prob 3:Troca de Cartas|lang 1:Java|os Windows XP|tocj false|jc true|sel false|193|rid ReSetId20090919190924|mmfr false|del? false|jt 112|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 85|site 1|proxy 0|team 5|Team5:CESUPA #6|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|194|rid ReSetId20090919190924|mmfr false|del? false|jt 112|jby Site 1 judge1|jci 1:No - Compilation Error|
+run 86|site 1|proxy 0|team 3|Team3:CESUPA #1|prob 8:Escultura a Laser|lang 1:Java|os Windows XP|tocj false|jc true|sel false|196|rid ReSetId20090919190924|mmfr false|del? false|jt 112|jby Site 1 judge1|jci 2:No - Run-time Error|
+run 87|site 1|proxy 0|team 2|Team2:IESAM 03|prob 2:Alarme Despertador|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|196|rid ReSetId20090919190924|mmfr false|del? false|jt 112|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 88|site 1|proxy 0|team 6|Team6:CESUPA #5|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|197|rid ReSetId20090919190924|mmfr false|del? false|jt 115|jby Site 1 judge1|jci 1:No - Compilation Error|
+run 89|site 1|proxy 0|team 5|Team5:CESUPA #6|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|115|rid ReSetId20090919190924|mmfr false|del? false|jt 115|jby Site 1 judge1|jci 1:No - Compilation Error|
+run 90|site 1|proxy 0|team 11|Team11:CESUPA #2|prob 3:Troca de Cartas|lang 1:Java|os Windows XP|tocj false|jc true|sel false|117|rid ReSetId20090919190924|mmfr true|del? false|jt 118|jby Site 1 judge1|jci 0:Yes|
+run 91|site 1|proxy 0|team 3|Team3:CESUPA #1|prob 8:Escultura a Laser|lang 1:Java|os Windows XP|tocj false|jc true|sel false|118|rid ReSetId20090919190924|mmfr false|del? false|jt 119|jby Site 1 judge1|jci 2:No - Run-time Error|
+run 92|site 1|proxy 0|team 3|Team3:CESUPA #1|prob 7:Registrador de Deslocamento|lang 1:Java|os Windows XP|tocj false|jc true|sel false|119|rid ReSetId20090919190924|mmfr false|del? false|jt 121|jby Site 1 judge1|jci 3:No - Time-limit Exceeded|
+run 93|site 1|proxy 0|team 6|Team6:CESUPA #5|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|120|rid ReSetId20090919190924|mmfr false|del? false|jt 123|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 94|site 1|proxy 0|team 5|Team5:CESUPA #6|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|122|rid ReSetId20090919190924|mmfr false|del? false|jt 123|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 95|site 1|proxy 0|team 12|Team12:gogo40|prob 7:Registrador de Deslocamento|lang 2:GNU C++|os Windows XP|tocj false|jc true|sel false|122|rid ReSetId20090919190924|mmfr false|del? false|jt 125|jby Site 1 judge1|jci 3:No - Time-limit Exceeded|
+run 96|site 1|proxy 0|team 13|Team13:IESAM 04|prob 8:Escultura a Laser|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|128|rid ReSetId20090919190924|mmfr false|del? false|jt 130|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 97|site 1|proxy 0|team 4|Team4:TADS|prob 3:Troca de Cartas|lang 1:Java|os Windows XP|tocj false|jc true|sel false|131|rid ReSetId20090919190924|mmfr false|del? false|jt 132|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 98|site 1|proxy 0|team 5|Team5:CESUPA #6|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|133|rid ReSetId20090919190924|mmfr false|del? false|jt 133|jby Site 1 judge1|jci 6:No - Output Format Error|
+run 99|site 1|proxy 0|team 3|Team3:CESUPA #1|prob 7:Registrador de Deslocamento|lang 1:Java|os Windows XP|tocj false|jc true|sel false|133|rid ReSetId20090919190924|mmfr false|del? false|jt 135|jby Site 1 judge1|jci 3:No - Time-limit Exceeded|
+run 100|site 1|proxy 0|team 2|Team2:IESAM 03|prob 2:Alarme Despertador|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|136|rid ReSetId20090919190924|mmfr false|del? false|jt 137|jby Site 1 judge1|jci 3:No - Time-limit Exceeded|
+run 101|site 1|proxy 0|team 5|Team5:CESUPA #6|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|138|rid ReSetId20090919190924|mmfr false|del? false|jt 138|jby Site 1 judge1|jci 6:No - Output Format Error|
+run 102|site 1|proxy 0|team 5|Team5:CESUPA #6|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|139|rid ReSetId20090919190924|mmfr false|del? false|jt 139|jby Site 1 judge1|jci 5:No - Excessive Output|
+run 103|site 1|proxy 0|team 7|Team7:IESAM 01|prob 3:Troca de Cartas|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|141|rid ReSetId20090919190924|mmfr false|del? false|jt 141|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 104|site 1|proxy 0|team 10|Team10:CESUPA #3|prob 8:Escultura a Laser|lang 1:Java|os Windows XP|tocj false|jc true|sel false|141|rid ReSetId20090919190924|mmfr false|del? false|jt 142|jby Site 1 judge1|jci 2:No - Run-time Error|
+run 105|site 1|proxy 0|team 7|Team7:IESAM 01|prob 3:Troca de Cartas|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|149|rid ReSetId20090919190924|mmfr false|del? false|jt 149|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 106|site 1|proxy 0|team 3|Team3:CESUPA #1|prob 7:Registrador de Deslocamento|lang 1:Java|os Windows XP|tocj false|jc true|sel false|150|rid ReSetId20090919190924|mmfr false|del? false|jt 150|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 107|site 1|proxy 0|team 3|Team3:CESUPA #1|prob 7:Registrador de Deslocamento|lang 1:Java|os Windows XP|tocj false|jc true|sel false|152|rid ReSetId20090919190924|mmfr false|del? false|jt 152|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 108|site 1|proxy 0|team 7|Team7:IESAM 01|prob 3:Troca de Cartas|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|152|rid ReSetId20090919190924|mmfr false|del? false|jt 153|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 109|site 1|proxy 0|team 12|Team12:gogo40|prob 5:Dragster|lang 2:GNU C++|os Windows XP|tocj false|jc true|sel false|153|rid ReSetId20090919190924|mmfr false|del? false|jt 159|jby Site 1 judge1|jci 3:No - Time-limit Exceeded|
+run 110|site 1|proxy 0|team 3|Team3:CESUPA #1|prob 7:Registrador de Deslocamento|lang 1:Java|os Windows XP|tocj false|jc true|sel false|153|rid ReSetId20090919190924|mmfr false|del? false|jt 155|jby Site 1 judge1|jci 3:No - Time-limit Exceeded|
+run 111|site 1|proxy 0|team 3|Team3:CESUPA #1|prob 8:Escultura a Laser|lang 1:Java|os Windows XP|tocj false|jc true|sel false|154|rid ReSetId20090919190924|mmfr false|del? false|jt 155|jby Site 1 judge1|jci 2:No - Run-time Error|
+run 112|site 1|proxy 0|team 7|Team7:IESAM 01|prob 3:Troca de Cartas|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|155|rid ReSetId20090919190924|mmfr false|del? false|jt 156|jby Site 1 judge1|jci 2:No - Run-time Error|
+run 113|site 1|proxy 0|team 3|Team3:CESUPA #1|prob 8:Escultura a Laser|lang 1:Java|os Windows XP|tocj false|jc true|sel false|156|rid ReSetId20090919190924|mmfr false|del? false|jt 159|jby Site 1 judge1|jci 2:No - Run-time Error|
+run 114|site 1|proxy 0|team 4|Team4:TADS|prob 8:Escultura a Laser|lang 1:Java|os Windows XP|tocj false|jc true|sel false|157|rid ReSetId20090919190924|mmfr false|del? false|jt 159|jby Site 1 judge1|jci 2:No - Run-time Error|
+run 115|site 1|proxy 0|team 13|Team13:IESAM 04|prob 8:Escultura a Laser|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|158|rid ReSetId20090919190924|mmfr true|del? false|jt 160|jby Site 1 judge1|jci 0:Yes|
+run 116|site 1|proxy 0|team 2|Team2:IESAM 03|prob 2:Alarme Despertador|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|159|rid ReSetId20090919190924|mmfr true|del? false|jt 160|jby Site 1 judge1|jci 0:Yes|
+run 117|site 1|proxy 0|team 12|Team12:gogo40|prob 5:Dragster|lang 2:GNU C++|os Windows XP|tocj false|jc true|sel false|159|rid ReSetId20090919190924|mmfr false|del? false|jt 163|jby Site 1 judge1|jci 3:No - Time-limit Exceeded|
+run 118|site 1|proxy 0|team 7|Team7:IESAM 01|prob 3:Troca de Cartas|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|159|rid ReSetId20090919190924|mmfr false|del? false|jt 160|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 119|site 1|proxy 0|team 7|Team7:IESAM 01|prob 3:Troca de Cartas|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|163|rid ReSetId20090919190924|mmfr false|del? false|jt 166|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 120|site 1|proxy 0|team 10|Team10:CESUPA #3|prob 8:Escultura a Laser|lang 1:Java|os Windows XP|tocj false|jc true|sel false|166|rid ReSetId20090919190924|mmfr false|del? false|jt 167|jby Site 1 judge1|jci 2:No - Run-time Error|
+run 121|site 1|proxy 0|team 12|Team12:gogo40|prob 5:Dragster|lang 2:GNU C++|os Windows XP|tocj false|jc true|sel false|167|rid ReSetId20090919190924|mmfr false|del? false|jt 187|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 122|site 1|proxy 0|team 4|Team4:TADS|prob 8:Escultura a Laser|lang 1:Java|os Windows XP|tocj false|jc true|sel false|168|rid ReSetId20090919190924|mmfr false|del? false|jt 170|jby Site 1 judge1|jci 2:No - Run-time Error|
+run 123|site 1|proxy 0|team 4|Team4:TADS|prob 3:Troca de Cartas|lang 1:Java|os Windows XP|tocj false|jc true|sel false|170|rid ReSetId20090919190924|mmfr false|del? false|jt 171|jby Site 1 judge1|jci 6:No - Output Format Error|
+run 124|site 1|proxy 0|team 10|Team10:CESUPA #3|prob 8:Escultura a Laser|lang 1:Java|os Windows XP|tocj false|jc true|sel false|173|rid ReSetId20090919190924|mmfr false|del? false|jt 177|jby Site 1 judge1|jci 2:No - Run-time Error|
+run 125|site 1|proxy 0|team 5|Team5:CESUPA #6|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|173|rid ReSetId20090919190924|mmfr false|del? false|jt 179|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 126|site 1|proxy 0|team 4|Team4:TADS|prob 3:Troca de Cartas|lang 1:Java|os Windows XP|tocj false|jc true|sel false|173|rid ReSetId20090919190924|mmfr false|del? false|jt 179|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 127|site 1|proxy 0|team 9|Team9:IESAM 02|prob 8:Escultura a Laser|lang 1:Java|os Windows XP|tocj false|jc true|sel false|179|rid ReSetId20090919190924|mmfr true|del? false|jt 180|jby Site 1 judge1|jci 0:Yes|
+run 128|site 1|proxy 0|team 5|Team5:CESUPA #6|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|180|rid ReSetId20090919190924|mmfr false|del? false|jt 181|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 129|site 1|proxy 0|team 12|Team12:gogo40|prob 5:Dragster|lang 2:GNU C++|os Windows XP|tocj false|jc false|sel false|180|rid ReSetId20090919190924|mmfr false|del? false|jt 0|jby |<New>|
+run 130|site 1|proxy 0|team 6|Team6:CESUPA #5|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|180|rid ReSetId20090919190924|mmfr false|del? false|jt 181|jby Site 1 judge1|jci 2:No - Run-time Error|
+run 131|site 1|proxy 0|team 11|Team11:CESUPA #2|prob 4:Sub-prime|lang 1:Java|os Windows XP|tocj false|jc true|sel false|181|rid ReSetId20090919190924|mmfr false|del? false|jt 182|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 132|site 1|proxy 0|team 5|Team5:CESUPA #6|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|189|rid ReSetId20090919190924|mmfr false|del? false|jt 190|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 133|site 1|proxy 0|team 11|Team11:CESUPA #2|prob 4:Sub-prime|lang 1:Java|os Windows XP|tocj false|jc true|sel false|194|rid ReSetId20090919190924|mmfr false|del? false|jt 220|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 134|site 1|proxy 0|team 11|Team11:CESUPA #2|prob 4:Sub-prime|lang 1:Java|os Windows XP|tocj false|jc true|sel false|194|rid ReSetId20090919190924|mmfr false|del? false|jt 220|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 135|site 1|proxy 0|team 11|Team11:CESUPA #2|prob 4:Sub-prime|lang 1:Java|os Windows XP|tocj false|jc true|sel false|195|rid ReSetId20090919190924|mmfr true|del? false|jt 220|jby Site 1 judge1|jci 0:Yes|
+run 136|site 1|proxy 0|team 3|Team3:CESUPA #1|prob 8:Escultura a Laser|lang 1:Java|os Windows XP|tocj false|jc true|sel false|197|rid ReSetId20090919190924|mmfr false|del? false|jt 220|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 137|site 1|proxy 0|team 12|Team12:gogo40|prob 5:Dragster|lang 2:GNU C++|os Windows XP|tocj false|jc true|sel false|198|rid ReSetId20090919190924|mmfr false|del? false|jt 220|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 138|site 1|proxy 0|team 5|Team5:CESUPA #6|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|200|rid ReSetId20090919190924|mmfr false|del? false|jt 220|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 139|site 1|proxy 0|team 7|Team7:IESAM 01|prob 2:Alarme Despertador|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|204|rid ReSetId20090919190924|mmfr false|del? false|jt 220|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 140|site 1|proxy 0|team 10|Team10:CESUPA #3|prob 8:Escultura a Laser|lang 1:Java|os Windows XP|tocj false|jc true|sel false|206|rid ReSetId20090919190924|mmfr false|del? false|jt 220|jby Site 1 judge1|jci 3:No - Time-limit Exceeded|
+run 141|site 1|proxy 0|team 3|Team3:CESUPA #1|prob 7:Registrador de Deslocamento|lang 1:Java|os Windows XP|tocj false|jc true|sel false|208|rid ReSetId20090919190924|mmfr false|del? false|jt 220|jby Site 1 judge1|jci 3:No - Time-limit Exceeded|
+run 142|site 1|proxy 0|team 7|Team7:IESAM 01|prob 2:Alarme Despertador|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|210|rid ReSetId20090919190924|mmfr false|del? false|jt 220|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 143|site 1|proxy 0|team 7|Team7:IESAM 01|prob 3:Troca de Cartas|lang 3:GNU C|os Windows XP|tocj false|jc true|sel false|211|rid ReSetId20090919190924|mmfr false|del? false|jt 220|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 144|site 1|proxy 0|team 4|Team4:TADS|prob 3:Troca de Cartas|lang 1:Java|os Windows XP|tocj false|jc true|sel false|214|rid ReSetId20090919190924|mmfr false|del? false|jt 220|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 145|site 1|proxy 0|team 4|Team4:TADS|prob 4:Sub-prime|lang 1:Java|os Windows XP|tocj false|jc true|sel false|214|rid ReSetId20090919190924|mmfr false|del? false|jt 220|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 146|site 1|proxy 0|team 6|Team6:CESUPA #5|prob 2:Alarme Despertador|lang 1:Java|os Windows XP|tocj false|jc true|sel false|217|rid ReSetId20090919190924|mmfr false|del? false|jt 220|jby Site 1 judge1|jci 2:No - Run-time Error|
+Warning there are 1 unjudged runs.
+
+Settings revised/changed 88 times. (DBL=13)
+Done at Sat Sep 19 20:29:12 GMT-03:00 2009
+Contact us at: pc2@ecs.csus.edu or http://www.ecs.csus.edu/pc2 
+

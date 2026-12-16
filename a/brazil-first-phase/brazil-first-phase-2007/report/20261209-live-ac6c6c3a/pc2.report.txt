@@ -1,0 +1,787 @@
+CSUS Programming Contest Control System
+Version 8.7 20051115 04 (November 15th, 2005 11:59pm)
+Date: Sat Sep 22 19:49:24 VET 2007
+Report from site 1 (UNIRON)
+Contest started Sat Sep 22 18:17:53 VET 2007
+Contest running false
+Contest stopped Sat Sep 22 19:27:09 VET 2007
+Contest elapsed 05:00:12
+Contest length  05:00:00
+
+Next Team ID      : 5
+Next Judge ID     : 2
+Next CJ ID        : 1
+Next Board ID     : 2
+Next Admin ID     : 2
+Next Run ID       : 9
+Next Clar ID      : 5
+Reset Contest ID  : SiteId20070922182602
+
+
+Contest Data (options) 
+ Stop Team View Run Time: 300
+            Show Judges : Team Names only
+
+
+-- Teams --
+
+1:1 :team1 :Infouniron
+1:2 :team2 :Chernobyl
+1:3 :team3 :Java++
+1:4 :team4 :OsInformatas
+-- Languages --
+Language 1
+   version      : 2
+   (Site Info)  : null:1
+   display name : Java
+   compiler cmd : javac {:mainfile}
+   executble ext: {:basename}.class
+   source exts  : 
+   EXE cmdline  : java {:basename}
+Language 2
+   version      : 2
+   (Site Info)  : null:2
+   display name : GNU C
+   compiler cmd : gcc -lm -o {:basename} {:mainfile}
+   executble ext: {:basename}.exe
+   source exts  : 
+   EXE cmdline  : .\{:basename}.exe
+Language 3
+   version      : 2
+   (Site Info)  : null:3
+   display name : Free Pascal
+   compiler cmd : fpc {:mainfile}
+   executble ext: {:basename}.exe
+   source exts  : 
+   EXE cmdline  : .\{:basename}.exe
+Language 4
+   version      : 2
+   (Site Info)  : null:4
+   display name : C++
+   compiler cmd : bcc32 {:mainfile}
+   executble ext: {:basename}.exe
+   source exts  : 
+   EXE cmdline  : {:basename}.exe
+
+-- Problems --
+
+A Volei
+   revision       : 1
+   (Site Info)    : null:1
+   Balloon Color  : Rosa
+   goToChiefJudge : No
+   datafile       : volei.in
+   ans filename   : volei.sol
+   time out limit : 120 secs.
+   Scoring type   : Standard
+
+   Do validation  : false
+   Validator Cmd  : <null>
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : false
+   Using Ignore   : false 0
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : volei.in
+   Path      1    : C:\Documents and Settings\Administrador\Desktop\arquivos de entrada\volei.in
+   MD5       1    : 102-12038-111108-73-4438-83-1179361349485-78291015226
+    Ans data 1    : volei.sol
+   Path      1    : C:\Documents and Settings\Administrador\Desktop\problemas\volei.sol
+   MD5       1    : 11114-11417-72805-95-330-841202760-5014-21-9066-75
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+B Rouba
+   revision       : 1
+   (Site Info)    : null:2
+   Balloon Color  : Verde Claro
+   goToChiefJudge : No
+   datafile       : rouba.in
+   ans filename   : rouba.sol
+   time out limit : 120 secs.
+   Scoring type   : Standard
+
+   Do validation  : false
+   Validator Cmd  : <null>
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : false
+   Using Ignore   : false 0
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : rouba.in
+   Path      1    : C:\Documents and Settings\Administrador\Desktop\arquivos de entrada\rouba.in
+   MD5       1    : 1589994388-95115-8839-21-27-82-55572-126-6189-71-76
+    Ans data 1    : rouba.sol
+   Path      1    : C:\Documents and Settings\Administrador\Desktop\problemas\rouba.sol
+   MD5       1    : -99-125-116022179-81-103-35102-124-9650-43110-96121-49
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+C Tubos
+   revision       : 1
+   (Site Info)    : null:3
+   Balloon Color  : Laranja
+   goToChiefJudge : No
+   datafile       : tubos.in
+   ans filename   : tubos.sol
+   time out limit : 120 secs.
+   Scoring type   : Standard
+
+   Do validation  : false
+   Validator Cmd  : <null>
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : false
+   Using Ignore   : false 0
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : tubos.in
+   Path      1    : C:\Documents and Settings\Administrador\Desktop\arquivos de entrada\tubos.in
+   MD5       1    : -11757-49-129-91-412468121-37-63-93470-108-55-33-24-57
+    Ans data 1    : tubos.sol
+   Path      1    : C:\Documents and Settings\Administrador\Desktop\problemas\tubos.sol
+   MD5       1    : -1778-721-1581987719-22-1041106437110-12111357084
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+D Mario
+   revision       : 1
+   (Site Info)    : null:4
+   Balloon Color  : Amarelo
+   goToChiefJudge : No
+   datafile       : mario.in
+   ans filename   : mario.sol
+   time out limit : 120 secs.
+   Scoring type   : Standard
+
+   Do validation  : false
+   Validator Cmd  : <null>
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : false
+   Using Ignore   : false 0
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : mario.in
+   Path      1    : C:\Documents and Settings\Administrador\Desktop\arquivos de entrada\mario.in
+   MD5       1    : 14-119-117-122124-8-62102-25-24-105282576-92111-111366286
+    Ans data 1    : mario.sol
+   Path      1    : C:\Documents and Settings\Administrador\Desktop\problemas\mario.sol
+   MD5       1    : -56-44-113-119-114-1021163064-118748193104-34109-1274072-104
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+E Historico
+   revision       : 1
+   (Site Info)    : null:5
+   Balloon Color  : Verde Escuro
+   goToChiefJudge : No
+   datafile       : historico.in
+   ans filename   : historico.sol
+   time out limit : 120 secs.
+   Scoring type   : Standard
+
+   Do validation  : false
+   Validator Cmd  : <null>
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : false
+   Using Ignore   : false 0
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : historico.in
+   Path      1    : C:\Documents and Settings\Administrador\Desktop\arquivos de entrada\historico.in
+   MD5       1    : 12192410720114-901001256398-4935-117-24721126389-81
+    Ans data 1    : historico.sol
+   Path      1    : C:\Documents and Settings\Administrador\Desktop\problemas\historico.sol
+   MD5       1    : 53117-923-88-1157125-66-73-108-15-7311196-101112-1004021
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+F Caixas
+   revision       : 1
+   (Site Info)    : null:6
+   Balloon Color  : Azul Escuro
+   goToChiefJudge : No
+   datafile       : caixas.in
+   ans filename   : caixas.sol
+   time out limit : 120 secs.
+   Scoring type   : Standard
+
+   Do validation  : false
+   Validator Cmd  : <null>
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : false
+   Using Ignore   : false 0
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : caixas.in
+   Path      1    : C:\Documents and Settings\Administrador\Desktop\arquivos de entrada\caixas.in
+   MD5       1    : 88-107-3799-1128024-84-25-55-6-90-1-5479-1171133-62101
+    Ans data 1    : caixas.sol
+   Path      1    : C:\Documents and Settings\Administrador\Desktop\problemas\caixas.sol
+   MD5       1    : -40-502299120-19-880-75-91-124-27-120-79-8-24-8359-17-74
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+G Bolhas
+   revision       : 1
+   (Site Info)    : null:7
+   Balloon Color  : Branco
+   goToChiefJudge : No
+   datafile       : bolhas.in
+   ans filename   : bolhas.sol
+   time out limit : 120 secs.
+   Scoring type   : Standard
+
+   Do validation  : false
+   Validator Cmd  : <null>
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : false
+   Using Ignore   : false 0
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : bolhas.in
+   Path      1    : C:\Documents and Settings\Administrador\Desktop\arquivos de entrada\bolhas.in
+   MD5       1    : 4094-5711016-119-995412681-46-6272-50-57-35-8541123-107
+    Ans data 1    : bolhas.sol
+   Path      1    : C:\Documents and Settings\Administrador\Desktop\problemas\bolhas.sol
+   MD5       1    : 2024-1448-14-55-33-64-84891024371-57-48-10147-12898127
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+H Varetas
+   revision       : 1
+   (Site Info)    : null:8
+   Balloon Color  : Vermelho
+   goToChiefJudge : No
+   datafile       : varetas.in
+   ans filename   : varetas.sol
+   time out limit : 120 secs.
+   Scoring type   : Standard
+
+   Do validation  : false
+   Validator Cmd  : <null>
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : false
+   Using Ignore   : false 0
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : varetas.in
+   Path      1    : C:\Documents and Settings\Administrador\Desktop\arquivos de entrada\varetas.in
+   MD5       1    : 7-64120-101-6658-76-9912376-64-9783-17-69-35-93-31-33-53
+    Ans data 1    : varetas.sol
+   Path      1    : C:\Documents and Settings\Administrador\Desktop\problemas\varetas.sol
+   MD5       1    : 11741-45-291212319363611710752-97-704612039-12437100
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+I Zak
+   revision       : 1
+   (Site Info)    : null:9
+   Balloon Color  : Cinza
+   goToChiefJudge : No
+   datafile       : zak.in
+   ans filename   : zak.sol
+   time out limit : 120 secs.
+   Scoring type   : Standard
+
+   Do validation  : false
+   Validator Cmd  : <null>
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : false
+   Using Ignore   : false 0
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : zak.in
+   Path      1    : C:\Documents and Settings\Administrador\Desktop\arquivos de entrada\zak.in
+   MD5       1    : -67106-72-41767781014-92-127-45126122-7448110-3384-100
+    Ans data 1    : zak.sol
+   Path      1    : C:\Documents and Settings\Administrador\Desktop\problemas\zak.sol
+   MD5       1    : -34-12159-3335-44-1064-781-61-11872-80-545-649518-111
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+J Olimp
+   revision       : 1
+   (Site Info)    : null:10
+   Balloon Color  : Azul Claro
+   goToChiefJudge : No
+   datafile       : olimp.in
+   ans filename   : olimp.sol
+   time out limit : 120 secs.
+   Scoring type   : Standard
+
+   Do validation  : false
+   Validator Cmd  : <null>
+   Data from stdin: true
+   svtj           : true
+   Using Int      : false
+   Using PC^2     : false
+   Using Ignore   : false 0
+   Show Compare   : true
+   Hiding Output  : false
+
+   Test data 1    : olimp.in
+   Path      1    : C:\Documents and Settings\Administrador\Desktop\arquivos de entrada\olimp.in
+   MD5       1    : 12496109-76-646686115-2741103-629-75-588779-73-5952
+    Ans data 1    : olimp.sol
+   Path      1    : C:\Documents and Settings\Administrador\Desktop\problemas\olimp.sol
+   MD5       1    : -116-2672-8438-3711645-2061-109-19114881017412528112
+
+   Aux  data      : none defined
+
+      Id : 1 Cat Name: MMFR Weight : 0
+       Judgement type: Boolean Range [ 0 - 1]
+
+
+-- Balloon Colors --
+color information for board1 from site 1
+color information for site 1
+board.prob1Color=Rosa
+board.prob2Color=Verde Claro
+board.prob3Color=Laranja
+board.prob4Color=Amarelo
+board.prob5Color=Verde Escuro
+board.prob6Color=Azul Escuro
+board.prob7Color=Branco
+board.prob8Color=Vermelho
+board.prob9Color=Cinza
+board.prob10Color=Azul Claro
+
+-- Judgements --
+There are 8 judgements names
+Judgement:0:Yes
+Judgement:1:No - Compilation Error
+Judgement:2:No - Run-time Error
+Judgement:3:No - Time-limit Exceeded
+Judgement:4:No - Wrong Answer
+Judgement:5:No - Excessive Output
+Judgement:6:No - Output Format Error
+Judgement:7:No - Other - Contact Staff
+
+-- Runs --
+run 1|site 1|proxy 0|team 3|Team3:Java++|prob 8:Varetas|lang 1:Java|os Windows XP|tocj false|jc true|sel false|66|rid SiteId20070922182602|mmfr true|del? false|jt 68|jby Site 1 judge1|jci 0:Yes|
+run 2|site 1|proxy 0|team 4|Team4:OsInformatas|prob 8:Varetas|lang 2:GNU C|os Windows XP|tocj false|jc true|sel false|106|rid SiteId20070922182602|mmfr false|del? false|jt 107|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 3|site 1|proxy 0|team 4|Team4:OsInformatas|prob 8:Varetas|lang 2:GNU C|os Windows XP|tocj false|jc true|sel false|204|rid SiteId20070922182602|mmfr false|del? false|jt 205|jby Site 1 judge1|jci 6:No - Output Format Error|
+run 4|site 1|proxy 0|team 4|Team4:OsInformatas|prob 8:Varetas|lang 2:GNU C|os Windows XP|tocj false|jc true|sel false|210|rid SiteId20070922182602|mmfr true|del? false|jt 211|jby Site 1 judge1|jci 0:Yes|
+run 5|site 1|proxy 0|team 1|Team1:Infouniron|prob 5:Historico|lang 3:Free Pascal|os Windows XP|tocj false|jc true|sel false|265|rid SiteId20070922182602|mmfr false|del? false|jt 265|jby Site 1 judge1|jci 2:No - Run-time Error|
+run 6|site 1|proxy 0|team 2|Team2:Chernobyl|prob 8:Varetas|lang 2:GNU C|os Windows XP|tocj false|jc true|sel false|285|rid SiteId20070922182602|mmfr true|del? false|jt 286|jby Site 1 judge1|jci 0:Yes|
+run 7|site 1|proxy 0|team 4|Team4:OsInformatas|prob 5:Historico|lang 2:GNU C|os Windows XP|tocj false|jc true|sel false|289|rid SiteId20070922182602|mmfr false|del? false|jt 290|jby Site 1 judge1|jci 4:No - Wrong Answer|
+run 8|site 1|proxy 0|team 2|Team2:Chernobyl|prob 2:Rouba|lang 2:GNU C|os Windows XP|tocj false|jc true|sel false|292|rid SiteId20070922182602|mmfr false|del? false|jt 293|jby Site 1 judge1|jci 4:No - Wrong Answer|
+
+Submissions by Language Report
+
+
+Language Java
+           1 teams: 3
+           1 submissions solved problems
+           0 submissions did not solve problems
+           1 submissions total
+
+
+Language GNU C
+           2 teams: 2,4
+           2 submissions solved problems
+           4 submissions did not solve problems
+           6 submissions total
+
+
+Language Free Pascal
+           1 teams: 1
+           0 submissions solved problems
+           1 submissions did not solve problems
+           1 submissions total
+
+
+Language C++
+           0 submissions solved problems
+           0 submissions did not solve problems
+           0 submissions total
+
+
+Submissions by Language Report
+
+
+Language Java
+           1 teams. 
+           3 - Java++ (Site 1)
+
+           1 submissions solved problems
+           0 submissions did not solve problems
+           1 submissions total
+
+
+Language GNU C
+           2 teams. 
+           2 - Chernobyl (Site 1)
+           4 - OsInformatas (Site 1)
+
+           2 submissions solved problems
+           4 submissions did not solve problems
+           6 submissions total
+
+
+Language Free Pascal
+           1 teams. 
+           1 - Infouniron (Site 1)
+
+           0 submissions solved problems
+           1 submissions did not solve problems
+           1 submissions total
+
+
+Language C++
+           0 submissions solved problems
+           0 submissions did not solve problems
+           0 submissions total
+
+
+Number of teams that solved each problem Report
+
+  0 of 5 teams (  0.00%) solved Problem A ("Volei")
+  0 of 5 teams (  0.00%) solved Problem B ("Rouba")
+  0 of 5 teams (  0.00%) solved Problem C ("Tubos")
+  0 of 5 teams (  0.00%) solved Problem D ("Mario")
+  0 of 5 teams (  0.00%) solved Problem E ("Historico")
+  0 of 5 teams (  0.00%) solved Problem F ("Caixas")
+  0 of 5 teams (  0.00%) solved Problem G ("Bolhas")
+  3 of 5 teams ( 60.00%) solved Problem H ("Varetas")
+  0 of 5 teams (  0.00%) solved Problem I ("Zak")
+  0 of 5 teams (  0.00%) solved Problem J ("Olimp")
+
+Number of correct and incorrect solutions by problem Report
+
+Incorrect  Correct  Total   %    Problem Description
+--------- --------- ----- ------ -------------------
+     0        0        0   0.00% A Volei
+     1        0        1   0.00% B Rouba
+     0        0        0   0.00% C Tubos
+     0        0        0   0.00% D Mario
+     2        0        2   0.00% E Historico
+     0        0        0   0.00% F Caixas
+     0        0        0   0.00% G Bolhas
+     2        3        5  60.00% H Varetas
+     0        0        0   0.00% I Zak
+     0        0        0   0.00% J Olimp
+--------- --------- ----- ------ -------------------
+     5        3        8  37.50%  Totals
+--------- --------- ----- ------ -------------------
+
+Balloon Summary Report
+
+Site Team Name       # Balloons Colors
+---- ---- ---------- ---------  -------------------------
+
+  1    2  Chernobyl       1     Vermelho
+
+  1    3  Java++          1     Vermelho
+
+  1    4  OsInform..      1     Vermelho
+
+---- ---- ---------- ---------  -------------------------
+
+Total Balloons by Color
+  3   Vermelho   (H - "Varetas") 
+
+Total balloons: 3
+
+** End of Report **
+
+
+Balloon Detail Report
+
+-- Team 1 - Site 1 - Infouniron
+-- Team 2 - Site 1 - Chernobyl
+  Solved H ("Varetas")  Color: Vermelho
+==  Balloons for team 2 are: Vermelho 
+
+-- Team 3 - Site 1 - Java++
+  Solved H ("Varetas")  Color: Vermelho
+==  Balloons for team 3 are: Vermelho 
+
+-- Team 4 - Site 1 - OsInformatas
+  Solved H ("Varetas")  Color: Vermelho
+==  Balloons for team 4 are: Vermelho 
+
+
+** End of Report **
+
+
+Run submissions summary, solutions, times by team/problem Report
+
+Team 1 (Site 1) - Infouniron
+       Solved no problems.
+
+       A
+       B
+       C
+       D
+       E       Not solved  1 submissions
+       F
+       G
+       H
+       I
+       J
+
+Team 2 (Site 1) - Chernobyl
+       Solved 1 problems. (Team2 Site1)
+
+       A
+       B       Not solved  1 submissions
+       C
+       D
+       E
+       F
+       G
+       H           SOLVED  1 submissions, 285 minutes
+       I
+       J
+
+Team 3 (Site 1) - Java++
+       Solved 1 problems. (Team3 Site1)
+
+       A
+       B
+       C
+       D
+       E
+       F
+       G
+       H           SOLVED  1 submissions, 66 minutes
+       I
+       J
+
+Team 4 (Site 1) - OsInformatas
+       Solved 1 problems. (Team4 Site1)
+
+       A
+       B
+       C
+       D
+       E       Not solved  1 submissions
+       F
+       G
+       H           SOLVED  3 submissions, 210 minutes
+       I
+       J
+
+detail6 - Warning - could not find clientData for 4
+
+Runs list per team by problem Report
+
+
+-- Team 1 - Infouniron
+
+** Team 1
+
+       Problem A ("Volei")
+            No submissions 
+
+       Problem B ("Rouba")
+            No submissions 
+
+       Problem C ("Tubos")
+            No submissions 
+
+       Problem D ("Mario")
+            No submissions 
+
+       Problem E ("Historico")
+            #  5 265 mins No - Run-time Error
+
+       Problem F ("Caixas")
+            No submissions.
+
+       Problem G ("Bolhas")
+            No submissions.
+
+       Problem H ("Varetas")
+            No submissions.
+
+       Problem I ("Zak")
+            No submissions.
+
+       Problem J ("Olimp")
+            No submissions.
+
+-- Team 2 - Chernobyl
+
+** Team 2
+
+       Problem A ("Volei")
+            No submissions 
+
+       Problem B ("Rouba")
+            #  8 292 mins No - Wrong Answer
+
+       Problem C ("Tubos")
+            No submissions 
+
+       Problem D ("Mario")
+            No submissions 
+
+       Problem E ("Historico")
+            No submissions 
+
+       Problem F ("Caixas")
+            No submissions 
+
+       Problem G ("Bolhas")
+            No submissions 
+
+       Problem H ("Varetas")
+            #  6 285 mins Yes
+
+       Problem I ("Zak")
+            No submissions.
+
+       Problem J ("Olimp")
+            No submissions.
+
+-- Team 3 - Java++
+
+** Team 3
+
+       Problem A ("Volei")
+            No submissions 
+
+       Problem B ("Rouba")
+            No submissions 
+
+       Problem C ("Tubos")
+            No submissions 
+
+       Problem D ("Mario")
+            No submissions 
+
+       Problem E ("Historico")
+            No submissions 
+
+       Problem F ("Caixas")
+            No submissions 
+
+       Problem G ("Bolhas")
+            No submissions 
+
+       Problem H ("Varetas")
+            #  1  66 mins Yes
+
+       Problem I ("Zak")
+            No submissions.
+
+       Problem J ("Olimp")
+            No submissions.
+
+-- Team 4 - OsInformatas
+
+** Team 4
+
+       Problem A ("Volei")
+            No submissions 
+
+       Problem B ("Rouba")
+            No submissions 
+
+       Problem C ("Tubos")
+            No submissions 
+
+       Problem D ("Mario")
+            No submissions 
+
+       Problem E ("Historico")
+            #  7 289 mins No - Wrong Answer
+
+       Problem F ("Caixas")
+            No submissions 
+
+       Problem G ("Bolhas")
+            No submissions 
+
+       Problem H ("Varetas")
+            #  2 106 mins No - Wrong Answer
+            #  3 204 mins No - Output Format Error
+            #  4 210 mins Yes
+
+Problem, solution, attempts grid Report
+
+
+--------|------|------|------|------|------|------|------|------|------|------|
+Problem | A/1  | B/2  | C/3  | D/4  | E/5  | F/6  | G/7  | H/8  | I/9  | J/10 |
+--------|------|------|------|------|------|------|------|------|------|------|
+Team1   |      |      |      |      | 1/ --|      |      |      |      |      |
+Team2   |      | 1/ --|      |      |      |      |      | 1/285|      |      |
+Team3   |      |      |      |      |      |      |      | 1/ 66|      |      |
+Team4   |      |      |      |      | 1/ --|      |      | 3/210|      |      |
+--------|------|------|------|------|------|------|------|------|------|------|
+Problem | A/1  | B/2  | C/3  | D/4  | E/5  | F/6  | G/7  | H/8  | I/9  | J/10 |
+Trys    |      |   1  |      |      |   2  |      |      |   5  |      |      |
+Yes     |      |      |      |      |      |      |      |   3  |      |      |
+Fastest |      |      |      |      |      |      |      |  66  |      |      |
+--------|------|------|------|------|------|------|------|------|------|------|
+
+
+Fastest to solve problems Report
+
+
+Problem H ("Varetas")
+Rank  Elapsed   Team 
+   1       66   Java++ (Java)
+   2      210   OsInformatas (GNU C)
+   3      285   Chernobyl (GNU C)
+
+Settings revised/changed 68 times. (DBL=13)
+Done at Sat Sep 22 19:49:25 VET 2007
+Contact us at: pc2@ecs.csus.edu or http://www.ecs.csus.edu/pc2 
+
