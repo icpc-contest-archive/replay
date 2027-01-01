@@ -461,6 +461,11 @@ def main() -> int:
         if cap.get("artifact") in excluded and cap["path"] not in by_role:
             stats["excluded artifact: " + cap["artifact"]] = stats.get("excluded artifact: " + cap["artifact"], 0) + 1
             continue
+        if "//dl.acm.org/" in (cap.get("url") or "") and not cap["path"].endswith((".html", ".htm")):
+            # a paper from ACM's Digital Library (the SIGCSE 1983 paper on the South Central contest, 2027-01-01):
+            # ACM's to publish, not ours; the source links to it
+            stats["not published: a paper of ACM's Digital Library"] = stats.get("not published: a paper of ACM's Digital Library", 0) + 1
+            continue
         src = arch / cap["path"]
         if not src.exists():
             print(f"missing in archive: {cap['path']}", file=sys.stderr)
